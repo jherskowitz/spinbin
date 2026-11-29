@@ -3,216 +3,653 @@
   <info>https://wfmu.org/playlists/</info>
   <creator>wfmu.org</creator>
   <image>https://jherskowitz.github.io/spinbin/logos/wfmu.svg</image>
-  <date>2026-11-28T17:54:43+00:00</date>
+  <date>2026-11-29T18:26:59+00:00</date>
   <trackList>
     <track>
-      <title>Cry To Me</title>
+      <title>Tatas-Matoes</title>
+      <creator>The Roscoe Mitchell Art Ensemble</creator>
+      <album>Congliptious</album>
+    </track>
+    <track>
+      <title>Occam River XI for bassoon and cello</title>
+      <creator>Éliane Radigue</creator>
+      <album>Occam XIII, Occam River XI, Occam V</album>
+    </track>
+    <track>
+      <title>Midnight Sun</title>
+      <creator>Nate Wooley &amp; Seymour Wright</creator>
+      <album>About Saxophone and Trumpet</album>
+    </track>
+    <track>
+      <title>later on with constellations - mas tarde con las constelaciones</title>
+      <creator>Phillip Greenlief &amp; Amanda Irarrazabal</creator>
+      <album>la verdad es la verdad</album>
+    </track>
+    <track>
+      <title>Owl of Cranston</title>
+      <creator>Kieran Daly &amp; Sam Weinberg</creator>
+      <album>Plays PM</album>
+    </track>
+    <track>
+      <title>Reflections</title>
+      <creator>Charles Rumback</creator>
+      <album>Cartoons</album>
+    </track>
+    <track>
+      <title>Trance Dance</title>
+      <creator>Peter Lenz</creator>
+      <album>Lithium</album>
+    </track>
+    <track>
+      <title>Enough</title>
+      <creator>Peter Lenz Lithium</creator>
+      <album>E</album>
+    </track>
+    <track>
+      <title>Eleanor</title>
+      <creator>Peter Lenz</creator>
+      <album>Breathe - Music for Large Ensembles</album>
+    </track>
+    <track>
+      <title>Waiting For Marni</title>
+      <creator>Endangered Blood</creator>
+      <album>Don't Freak Out</album>
+    </track>
+    <track>
+      <title>For No One</title>
+      <creator>Emmylou Harris</creator>
+      <album>Pieces of the Sky</album>
+    </track>
+    <track>
+      <title>It Makes No Difference</title>
+      <creator>The Band</creator>
+      <album>Northern Lights-Southern Cross</album>
+    </track>
+    <track>
+      <title>Tears of Rage</title>
+      <creator>Gene Clark</creator>
+      <album>White Light</album>
+    </track>
+    <track>
+      <title>The Weight</title>
+      <creator>Jackie DeShannon</creator>
+      <album>Laurel Canyon</album>
+    </track>
+    <track>
+      <title>Tomorrow Is a Long Time</title>
+      <creator>Elvis Presley</creator>
+      <album>Spinout! OST</album>
+    </track>
+    <track>
+      <title>The Ghetto</title>
+      <creator>The Staple Singers</creator>
+      <album>Soul Folk in Action</album>
+    </track>
+    <track>
+      <title>Percy's Song</title>
+      <creator>Jewels and Binoculars</creator>
+      <album>The Music of Bob Dylan</album>
+    </track>
+    <track>
+      <title>Down in the Flood</title>
+      <creator>Sandy Denny</creator>
+      <album>The North Star Grassman and the Ravens</album>
+    </track>
+    <track>
+      <title>Baby Let Me Follow You Down</title>
+      <creator>Bob Dylan</creator>
+      <album>The 1966 Live Recordings</album>
+    </track>
+    <track>
+      <title>Love For Sale</title>
+      <creator>Lena Circus &amp; Itaru Oki</creator>
+      <album>Zanshin</album>
+    </track>
+    <track>
+      <title>Room 1520</title>
+      <creator>Svetlost with Ken Vandermark + Paal Nilssen-Love</creator>
+      <album>Δ</album>
+    </track>
+    <track>
+      <title>Babble On</title>
+      <creator>Steve Swallow/Ohad Talmor Sextet</creator>
+      <album>Les Vacances de Monsieur Clochard (The Bum's Holiday)</album>
+    </track>
+    <track>
+      <title>La Tardive</title>
+      <creator>La Tène</creator>
+      <album>Melnetta / Tardive</album>
+    </track>
+    <track>
+      <title>Le Roi des Mouches Noires Gardes du Roi</title>
+      <creator>Jean-Claude Vannier</creator>
+      <album>L'Enfant Assassin des Mouches</album>
+    </track>
+    <track>
+      <title>Hippie Shit Will Set Us Free</title>
+      <creator>BFA Trio</creator>
+      <album>Hurtling Between</album>
+    </track>
+    <track>
+      <title>OC Funky</title>
+      <creator>Noé Tavelli Double Drums Quartet</creator>
+      <album>Curves</album>
+    </track>
+    <track>
+      <title>Sound System</title>
+      <creator>Steel Pulse</creator>
+    </track>
+    <track>
+      <title>Let Me Help You Smile Again</title>
+      <creator>Beres Hammond</creator>
+    </track>
+    <track>
+      <title>Want to Be Loved</title>
+      <creator>Ronnie Davis</creator>
+    </track>
+    <track>
+      <title>Cream of the Crop</title>
+      <creator>Gregory Isaacs</creator>
+    </track>
+    <track>
+      <title>Moonlight Lover</title>
+      <creator>Barrington Levy &amp; New Roy</creator>
+    </track>
+    <track>
+      <title>Pretty Woman</title>
+      <creator>Mighty Diamonds &amp; Ranking Toyan</creator>
+    </track>
+    <track>
+      <title>Have You Seen Her</title>
+      <creator>Satta George</creator>
+    </track>
+    <track>
+      <title>Nuh Tek It Weh</title>
+      <creator>Frankie Paul</creator>
+    </track>
+    <track>
+      <title>Proud of You</title>
+      <creator>Mikey Melody</creator>
+    </track>
+    <track>
+      <title>Got to Get Your Loving</title>
+      <creator>Trevor Levy</creator>
+    </track>
+    <track>
+      <title>More Rub-a-Dub</title>
+      <creator>Leroy Smart</creator>
+    </track>
+    <track>
+      <title>This Magic Moment</title>
+      <creator>Leroy Gibbons</creator>
+    </track>
+    <track>
+      <title>I Still Say Yes</title>
+      <creator>Wayne Wonder</creator>
+    </track>
+    <track>
+      <title>Waiting in Vain</title>
+      <creator>Johnny Clarke &amp; Dillinger</creator>
+    </track>
+    <track>
+      <title>Natural Mystic</title>
+      <creator>Black Uhuru</creator>
+    </track>
+    <track>
+      <title>Fussing and Fighting</title>
+      <creator>The Gladiators</creator>
+    </track>
+    <track>
+      <title>Rockers</title>
+      <creator>Glen Washington &amp; Jah Mike</creator>
+    </track>
+    <track>
+      <title>Dreadlocks No Want Bangarang</title>
+      <creator>Sammy Dread &amp; Peter Ranking</creator>
+    </track>
+    <track>
+      <title>Trouble in the Dance</title>
+      <creator>Al Campbell</creator>
+    </track>
+    <track>
+      <title>Hell in a De Yard</title>
+      <creator>Cornel Campbell &amp; the Jays</creator>
+    </track>
+    <track>
+      <title>Shaka Zulu</title>
+      <creator>Doggie</creator>
+    </track>
+    <track>
+      <title>Yuh Face Look Good</title>
+      <creator>Winston Hussey</creator>
+    </track>
+    <track>
+      <title>Barnabas Collins</title>
+      <creator>Lone Ranger</creator>
+    </track>
+    <track>
+      <title>Ghost Rider</title>
+      <creator>General Trees</creator>
+    </track>
+    <track>
+      <title>Ghost Busters</title>
+      <creator>Early B</creator>
+    </track>
+    <track>
+      <title>Pocomania Day</title>
+      <creator>Chalice &amp; Lovindeer</creator>
+    </track>
+    <track>
+      <title>Man Next Door</title>
+      <creator>Dennis Brown &amp; Welton Irie</creator>
+    </track>
+    <track>
+      <title>Three Babylon</title>
+      <creator>Aswad</creator>
+    </track>
+    <track>
+      <title>Sonny’s Lettah</title>
+      <creator>Linton Kwesi Johnson</creator>
+    </track>
+    <track>
+      <title>Sonny’s Lettah (Dub)</title>
+      <creator>Linton Kwesi Johnson</creator>
+    </track>
+    <track>
+      <title>Babylon Makes the Rules</title>
+      <creator>Steel Pulse</creator>
+    </track>
+    <track>
+      <title>Bodaration</title>
+      <creator>Bunny Wailer</creator>
+    </track>
+    <track>
+      <title>People's Court Part 2</title>
+      <creator>Mutabaruka</creator>
+    </track>
+    <track>
+      <title>Discovery</title>
+      <creator>Marcia Griffiths feat. Tony Rebel, Cutty Ranks &amp; Buju Banton</creator>
+    </track>
+    <track>
+      <title>Tribal War</title>
+      <creator>Brian &amp; Tony Gold, Buju Banton, Tony Rebel &amp; Terry Ganzie</creator>
+    </track>
+    <track>
+      <title>Money Man Skank</title>
+      <creator>Half Pint</creator>
+    </track>
+    <track>
+      <title>Poor &amp; Clean</title>
+      <creator>Gregory Isaacs</creator>
+    </track>
+    <track>
+      <title>Ten Commandments</title>
+      <creator>Worl-a-Girl</creator>
+    </track>
+    <track>
+      <title>Am I Asking Too Much</title>
+      <creator>Naomi Shelton &amp; the Gospel Queens</creator>
+    </track>
+    <track>
+      <title>He's Calling Me</title>
+      <creator>The Como Mamas</creator>
+    </track>
+    <track>
+      <title>This Is Where We Come In</title>
+      <creator>James Hunter Six</creator>
+    </track>
+    <track>
+      <title>Fria - 24bit882HD (Mastered) Nov 26 2019</title>
+      <creator>Jason Joshua</creator>
+    </track>
+    <track>
+      <title>Philly Dog</title>
+      <creator>Mar-Keys</creator>
+    </track>
+    <track>
+      <title>Minute By Minute</title>
+      <creator>James Hunter</creator>
+    </track>
+    <track>
+      <title>Never Found A Girl feat. Joseph Henry</title>
+      <creator>The Mighty Imperials</creator>
+    </track>
+    <track>
+      <title>Ain't That Loving You (For More Reasons Than One)</title>
+      <creator>Johnnie Taylor</creator>
+    </track>
+    <track>
+      <title>Discontented</title>
+      <creator>Phil Flowers</creator>
+      <album>Floorpackin'</album>
+    </track>
+    <track>
+      <title>I Spy (For the F.B.I.)</title>
+      <creator>Luther Ingram &amp; the G-Men</creator>
+      <album>Luther Ingram</album>
+    </track>
+    <track>
+      <title>Apollo's Mood</title>
+      <creator>The Olympians</creator>
+    </track>
+    <track>
+      <title>Shot Down feat. Lee Fields</title>
+      <creator>The Sugarman 3</creator>
+    </track>
+    <track>
+      <title>There's A Love</title>
+      <creator>Del-Rios</creator>
+    </track>
+    <track>
+      <title>You Gave Me Love</title>
+      <creator>Bob &amp; Gene</creator>
+    </track>
+    <track>
+      <title>Dirty Red</title>
+      <creator>Fabulous Counts</creator>
+    </track>
+    <track>
+      <title>We've Got to Keep On</title>
+      <creator>Freddie Hughes</creator>
+      <album>Trojan 50 Box Set</album>
+    </track>
+    <track>
+      <title>SOUL SANCTION</title>
+      <creator>BOOKER T. &amp; THE MG'S</creator>
+    </track>
+    <track>
+      <title>H.B. Goose Step</title>
+      <creator>Rivieras</creator>
+      <album>California Sun-The Best Of The Rivieras</album>
+    </track>
+    <track>
+      <title>The Under Assistant West Coast Promotion Man</title>
       <creator>The Rolling Stones</creator>
     </track>
     <track>
-      <title>Bigger Fool</title>
-      <creator>Bitterevetch</creator>
+      <title>Here Comes Summer</title>
+      <creator>Dave Clark Five</creator>
     </track>
     <track>
-      <title>The Man With All the Toys</title>
+      <title>Christmas (Baby Please Come Home)</title>
       <creator>Husky Team</creator>
       <album>Christmas In Memphis</album>
     </track>
     <track>
-      <title>Can You Pick Yourself</title>
-      <creator>Tony Church &amp; The Crusade</creator>
+      <title>01 For What Reward?</title>
+      <creator>The Thanes</creator>
     </track>
     <track>
-      <title>Seven And Seven Is</title>
-      <creator>The Soul Benders</creator>
+      <title>You And I</title>
+      <creator>Silver Apples</creator>
+      <album>Silver Apples</album>
     </track>
     <track>
-      <title>People Try My Mind</title>
-      <creator>Triumphs, The</creator>
+      <title>Casting My Spell</title>
+      <creator>Wes Dakus &amp; The Rebels</creator>
     </track>
     <track>
-      <title>Help Me</title>
-      <creator>Ray Sharpe</creator>
+      <title>You Gotta Run</title>
+      <creator>The Roosters</creator>
     </track>
     <track>
-      <title>This Is Where I Belong</title>
-      <creator>The Kinks</creator>
-      <album>Face to Face</album>
+      <title>Human Monkey</title>
+      <creator>Frantics</creator>
+      <album>San Francisco Nuggets</album>
     </track>
     <track>
-      <title>Pay You Back With Interest</title>
-      <creator>Dana Gillespie</creator>
-      <album>You Can Be Wrong About The Boys - Volume 1</album>
+      <title>Expo 2000</title>
+      <creator>The Chocolate Watchband</creator>
+      <album>The Best Of The Chocolate Watch Band</album>
     </track>
     <track>
-      <title>Ritual #1</title>
-      <creator>The West Coast Pop Art Experimental Band Vol.3</creator>
+      <title>Got-Ta Got-Ta</title>
+      <creator>Washington Merry-Go-Round</creator>
     </track>
     <track>
-      <title>Harlem Shuffle</title>
-      <creator>Skip &amp; The Creations</creator>
+      <title>Time To Be Going</title>
+      <creator>The Eyes Of Dawn</creator>
     </track>
     <track>
-      <title>Rock 'n Roll Show</title>
-      <creator>Ray Stevens</creator>
+      <title>What A Lonely Way To Start The Summertime</title>
+      <creator>The Bitter Sweets</creator>
     </track>
     <track>
-      <title>Young Man</title>
-      <creator>Drapels</creator>
+      <title>I Spy (For the F.B.I.)</title>
+      <creator>Luther Ingram &amp; the G-Men</creator>
+      <album>Luther Ingram</album>
     </track>
     <track>
-      <title>cold feet</title>
-      <creator>Albert King</creator>
+      <title>Which Love</title>
+      <creator>Bob &amp; Gene</creator>
     </track>
     <track>
-      <title>The Times to Come</title>
-      <creator>London Phogg</creator>
-      <album>Where the Action Is! Los Angeles Nuggets 1965-1968</album>
+      <title>Rubberneckin'</title>
+      <creator>Elvis Presley</creator>
+      <album>Almost In Love (remaster)</album>
     </track>
     <track>
-      <title>See What's Right</title>
-      <creator>Wyngates, The</creator>
+      <title>Do I Have To Come Right Out And Say It (mono)</title>
+      <creator>Buffalo Springfield</creator>
     </track>
     <track>
-      <title>The In Crowd</title>
-      <creator>Brian Auger</creator>
+      <title>Don't Believe in Christmas</title>
+      <creator>The Sonics</creator>
     </track>
     <track>
-      <title>Paper Sun</title>
-      <creator>Traffic</creator>
-      <album>Mr. Fantasy</album>
+      <title>A Message For You</title>
+      <creator>Travelers Four</creator>
     </track>
     <track>
-      <title>What Could I Do</title>
-      <creator>Group, The</creator>
+      <title>Tonight When I Come Home</title>
+      <creator>Bobby And Laurie</creator>
     </track>
     <track>
-      <title>Hells Angels On Wheels</title>
-      <creator>Stu Phillips</creator>
-      <album>Hells Angels On Wheels: Original Motion Picture Sound Track</album>
+      <title>Discontented</title>
+      <creator>Phil Flowers</creator>
+      <album>Floorpackin'</album>
     </track>
     <track>
-      <title>DJ Jessie Intro.</title>
-      <creator>Sazerac Slim</creator>
-      <album>Sazerac Slim's Gumbo Hits</album>
+      <title>Trouble In The Land</title>
+      <creator>Charles Bradley</creator>
+      <album>2010 Daptone Records</album>
     </track>
     <track>
-      <title>Stack-A'Lee (Part 1)</title>
-      <creator>Archibald And His Orchestra</creator>
-      <album>Stack-A'Lee - Single</album>
+      <title>No Matter What Shape</title>
+      <creator>The T-Bones</creator>
+      <album>AM Gold: Mid '60s Classics</album>
     </track>
     <track>
-      <title>Junker Blues</title>
-      <creator>Champion Jack Dupree</creator>
-      <album>Junker Blues - Single</album>
+      <title>First Tell Me Why</title>
+      <creator>Clefs Of Lavender Hill</creator>
     </track>
     <track>
-      <title>Tipitina</title>
-      <creator>Professor Longhair And His Blues Scholars</creator>
-      <album>Tipitina - Single</album>
+      <title>The Day I Met Marie</title>
+      <creator>Cliff Richard</creator>
     </track>
     <track>
-      <title>Frog Legs</title>
-      <creator>Lloyd Price And His Orchestra</creator>
-      <album>Frog Legs - Single</album>
+      <title>Christmas</title>
+      <creator>The Who</creator>
     </track>
     <track>
-      <title>Don’t You Know You’re Wrong</title>
-      <creator>Earl King</creator>
-      <album>Don’t You Know You’re Wrong - Single</album>
+      <title>Break Up</title>
+      <creator>Del Shannon</creator>
     </track>
     <track>
-      <title>Behind the 8-Ball</title>
-      <creator>Lee Dorsey</creator>
-      <album>Behind the 8-Ball - Single</album>
+      <title>Semi-Psychedelic (It Is)</title>
+      <creator>Pepper &amp; the Shakers</creator>
     </track>
     <track>
-      <title>Rock All Nite</title>
-      <creator>Shirley &amp; Lee</creator>
-      <album>Rock All Nite - Single</album>
-    </track>
-    <track>
-      <title>Well I’ll Be John Brown</title>
-      <creator>Huey “Piano” Smith With His Clowns</creator>
-      <album>Well I’ll Be John Brown - Single</album>
-    </track>
-    <track>
-      <title>Popcorn Pop Pop</title>
-      <creator>Jessie Hill</creator>
-      <album>Y'All Ready Now?</album>
-    </track>
-    <track>
-      <title>Mary</title>
-      <creator>The Tick Tocks</creator>
-      <album>Mary - Single</album>
-    </track>
-    <track>
-      <title>Ding Dong School</title>
-      <creator>Tommy Ridgley</creator>
-      <album>King Of The Stroll</album>
-    </track>
-    <track>
-      <title>Hurry Up And Know It</title>
-      <creator>Ernie K-Doe</creator>
-      <album>Mother-In-Law</album>
-    </track>
-    <track>
-      <title>Doin’ The Sissy</title>
-      <creator>Chuck Simmons</creator>
-      <album>Hustler’s Strut</album>
-    </track>
-    <track>
-      <title>Funky Rooster</title>
-      <creator>The Unemployed</creator>
-      <album>Funky Rooster - Single</album>
-    </track>
-    <track>
-      <title>Gossip Gossip</title>
-      <creator>Diamond Joe</creator>
-      <album>Gossip Gossip - Single</album>
-    </track>
-    <track>
-      <title>We’re Doing It (Thang) Pt. II</title>
-      <creator>Eddie Bo And The Soul Finders</creator>
-      <album>We’re Doing It (Thang) - Single</album>
-    </track>
-    <track>
-      <title>Over You</title>
-      <creator>Aaron Neville</creator>
-      <album>Over You - Single</album>
-    </track>
-    <track>
-      <title>Humpback</title>
-      <creator>Eldridge Holmes</creator>
-      <album>Humpback - Single</album>
-    </track>
-    <track>
-      <title>Come Back And See</title>
-      <creator>Chris Kenner</creator>
-      <album>Come Back And See - Single</album>
-    </track>
-    <track>
-      <title>At the Party</title>
-      <creator>Tami Lynn</creator>
-      <album>I’m Gonna Run Away From You - Single</album>
-    </track>
-    <track>
-      <title>I’m Gonna Be A Wheel Someday</title>
-      <creator>Fats Domino</creator>
-      <album>I’m Gonna Be A Wheel Someday - Single</album>
-    </track>
-    <track>
-      <title>Break-A-Way</title>
-      <creator>Irma Thomas</creator>
-      <album>Break-A-Way - Single</album>
-    </track>
-    <track>
-      <title>Under My Thumb [Mono]</title>
+      <title>It's Not Easy [Mono]</title>
       <creator>The Rolling Stones</creator>
     </track>
     <track>
-      <title>Knock On My Door</title>
-      <creator>Primates, The</creator>
+      <title>Six</title>
+      <creator>The Neats</creator>
+    </track>
+    <track>
+      <title>Who Do You Love</title>
+      <creator>The Woolies</creator>
+    </track>
+    <track>
+      <title>Foolkiller</title>
+      <creator>Johnny Rivers</creator>
+      <album>And I Know You Wanna Dance</album>
+    </track>
+    <track>
+      <title>Blue Shoes</title>
+      <creator>The News</creator>
+    </track>
+    <track>
+      <title>It's Shocking What They Call Me</title>
+      <creator>The Game</creator>
+    </track>
+    <track>
+      <title>Things She Says</title>
+      <creator>The In Crowd</creator>
+    </track>
+    <track>
+      <title>You're Gonna Get It</title>
+      <creator>Sharon Jones &amp; the Dap-Kings</creator>
+      <album>2005 Daptone Records</album>
+    </track>
+    <track>
+      <title>Trouble In My Way</title>
+      <creator>Naomi Shelton &amp; the Gospel Queens</creator>
+    </track>
+    <track>
+      <title>She Just Satisfies</title>
+      <creator>Jimmy Page</creator>
+      <album>James Patrick Page Session Man vol.1</album>
+    </track>
+    <track>
+      <title>Crawdaddy Simone</title>
+      <creator>The Syndicats</creator>
+    </track>
+    <track>
+      <title>Little Saint Nick</title>
+      <creator>Husky Team</creator>
+      <album>Christmas In Memphis</album>
+    </track>
+    <track>
+      <title>Youth and Experience</title>
+      <creator>Doug Brown &amp; The Omens</creator>
+      <album>Friday At The Hideout</album>
+    </track>
+    <track>
+      <title>I Take It We're Through</title>
+      <creator>The Riot Squad</creator>
+    </track>
+    <track>
+      <title>I'd Best Be Going</title>
+      <creator>Vito &amp; the Salutations</creator>
+      <album>Northern Soul Fever 2b</album>
+    </track>
+    <track>
+      <title>Beachcomber</title>
+      <creator>Johnny Gibson Trio</creator>
+    </track>
+    <track>
+      <title>Someone (Ain't Right)</title>
+      <creator>Bobby And Laurie</creator>
+    </track>
+    <track>
+      <title>Bad Little Woman</title>
+      <creator>The Wheels</creator>
+    </track>
+    <track>
+      <title>Here Comes Santa Claus</title>
+      <creator>He 5</creator>
+    </track>
+    <track>
+      <title>Bittersweet (mono)</title>
+      <creator>The Robbs</creator>
+    </track>
+    <track>
+      <title>I'll Keep Holding On</title>
+      <creator>The Detroit Cobras</creator>
+    </track>
+    <track>
+      <title>Here Comes My Baby</title>
+      <creator>The Tremeloes</creator>
+    </track>
+    <track>
+      <title>The First Cut Is The Deepest</title>
+      <creator>P.P. Arnold</creator>
+    </track>
+    <track>
+      <title>Going Down</title>
+      <creator>The Waphphle</creator>
+    </track>
+    <track>
+      <title>Gypsy Eyes</title>
+      <creator>United Travel Service</creator>
+    </track>
+    <track>
+      <title>Stop Your Messin' Around</title>
+      <creator>The Whatt Four</creator>
+    </track>
+    <track>
+      <title>On With The Show</title>
+      <creator>The Rolling Stones</creator>
+    </track>
+    <track>
+      <title>Move It On Over (best source)</title>
+      <creator>Del Shannon</creator>
+    </track>
+    <track>
+      <title>It Ain't That Way</title>
+      <creator>The Hawks</creator>
+    </track>
+    <track>
+      <title>I Really Love You</title>
+      <creator>Bob &amp; Gene</creator>
+    </track>
+    <track>
+      <title>El Don Juan</title>
+      <creator>Los Salvajes</creator>
+    </track>
+    <track>
+      <title>The Addicted Man</title>
+      <creator>The Game</creator>
+    </track>
+    <track>
+      <title>Frosty The Snowman</title>
+      <creator>The Ronettes</creator>
+    </track>
+    <track>
+      <title>Sit Down, I Think I Love You</title>
+      <creator>The Mojo Men</creator>
+      <album>Sit Down...It's The Mojo Men</album>
+    </track>
+    <track>
+      <title>It Won't Be Long (mono)</title>
+      <creator>The Beatles</creator>
+    </track>
+    <track>
+      <title>Pity My Feet</title>
+      <creator>Kenny Bernard</creator>
+      <album>The Best Of Soul Time</album>
+    </track>
+    <track>
+      <title>No Time For Dreaming</title>
+      <creator>Charles Bradley</creator>
+      <album>2010 Daptone Records</album>
+    </track>
+    <track>
+      <title>Owed To The Dip</title>
+      <creator>Velvett Fogg</creator>
+      <album>Telstar '69 b/w Owed To The Dip</album>
+    </track>
+    <track>
+      <title>Cast Off All My Fears</title>
+      <creator>Hour Glass</creator>
+    </track>
+    <track>
+      <title>She Is A Friend</title>
+      <creator>The Rain</creator>
+      <album>The A -Square Record Story - Michigan Rock &amp; Roll</album>
     </track>
     <track>
       <title>Silent Knight</title>
@@ -220,763 +657,573 @@
       <album>Christmas In Memphis</album>
     </track>
     <track>
-      <title>Fool</title>
-      <creator>Sting-Rays Of Newburgh, The</creator>
+      <title>Pleasant Valley Sunday</title>
+      <creator>The Monkees</creator>
+      <album>Pisces, Aquarius, Capricorn &amp; Jones Ltd. [1995 Reissue]</album>
     </track>
     <track>
-      <title>Rocky Road Blues</title>
-      <creator>Ronnie Self</creator>
+      <title>Bo-Time</title>
+      <creator>Mar-Keys</creator>
     </track>
     <track>
-      <title>All My Life</title>
-      <creator>Taboos</creator>
+      <title>Stop And Listen</title>
+      <creator>The Shag</creator>
+      <album>Acid Dreams Epitaph - 69 Minutes Of Green Fuz</album>
     </track>
     <track>
-      <title>You Are Your Only Mystery</title>
-      <creator>Baroque Monthly, The</creator>
+      <title>Hung Up On Losin'</title>
+      <creator>The Soul Survivors</creator>
+      <album>The Poor</album>
     </track>
     <track>
-      <title>Little Boy Sad</title>
-      <creator>M.P.D. Limited</creator>
-    </track>
-    <track>
-      <title>Down With It</title>
-      <creator>The Cobblestones</creator>
-    </track>
-    <track>
-      <title>Holiday Maker</title>
-      <creator>Kaleidoscope</creator>
-      <album>Tangerine Dream</album>
-    </track>
-    <track>
-      <title>We Got Time</title>
-      <creator>Tweeds, The</creator>
-    </track>
-    <track>
-      <title>The Subterranean Edible Fungus</title>
-      <creator>Weird Street Carnival</creator>
-    </track>
-    <track>
-      <title>I'll Forgive and Forget</title>
-      <creator>Ron Holden</creator>
-      <album>I Tried / I'll Forgive And Forget</album>
-    </track>
-    <track>
-      <title>and we danced</title>
-      <creator>Patty &amp; the Emblems</creator>
-    </track>
-    <track>
-      <title>Tomorrow Is My Turn</title>
-      <creator>The Fifth Estate</creator>
-    </track>
-    <track>
-      <title>Looking</title>
-      <creator>Allard &amp; The Lost Souls</creator>
-    </track>
-    <track>
-      <title>I Ain't Gonna Eat Out My Heart Anymore</title>
-      <creator>Rascals</creator>
-      <album>Complete Atlantic Singles</album>
-    </track>
-    <track>
-      <title>There She Goes Again</title>
-      <creator>The Velvet Underground</creator>
-      <album>The Velvet Underground &amp; Nico</album>
-    </track>
-    <track>
-      <title>To Think</title>
-      <creator>Bare Facts</creator>
-    </track>
-    <track>
-      <title>standing on the corner</title>
-      <creator>The Harrison Brothers</creator>
-    </track>
-    <track>
-      <title>Lady Friend</title>
-      <creator>Bill Plummer And The Cosmic Brotherhood</creator>
-      <album>Bill Plummer And The Cosmic Brotherhood</album>
-    </track>
-    <track>
-      <title>All You Had To Do Was Ask</title>
-      <creator>Baskerville Hounds, The</creator>
-    </track>
-    <track>
-      <title>Don't Quit Now</title>
-      <creator>Beau Denturies</creator>
-    </track>
-    <track>
-      <title>Brian Wilson Christmas Interview</title>
-      <creator>The Beach Boys</creator>
-    </track>
-    <track>
-      <title>Mystery Man</title>
-      <creator>Blues Invention</creator>
-    </track>
-    <track>
-      <title>Merry-Go-Round</title>
-      <creator>Count Five</creator>
-      <album>Psychotic Reaction: The Very Best Of Count Five</album>
-    </track>
-    <track>
-      <title>Doncha Bother Me [Mono]</title>
-      <creator>The Rolling Stones</creator>
-    </track>
-    <track>
-      <title>If You Want To</title>
-      <creator>Chosen Lot</creator>
-    </track>
-    <track>
-      <title>Pay You Back With Interest</title>
-      <creator>Dana Gillespie</creator>
-      <album>You Can Be Wrong About The Boys - Volume 1</album>
-    </track>
-    <track>
-      <title>Once Upon A Taste</title>
-      <creator>The Omen</creator>
+      <title>Don't Let The Rain Fall Down On Me</title>
+      <creator>The Critters</creator>
+      <album>Anthology: The Complete Kapp Recordings</album>
     </track>
     <track>
       <title>Ritual #1</title>
       <creator>The West Coast Pop Art Experimental Band Vol.3</creator>
     </track>
     <track>
-      <title>Take Away</title>
-      <creator>Checkmates</creator>
+      <title>Another Day, Another Heartache (mono)</title>
+      <creator>P.F. Sloan</creator>
     </track>
     <track>
-      <title>Now You're Gone</title>
-      <creator>Counts, The</creator>
+      <title>Just Like An Aborigine</title>
+      <creator>Up</creator>
+      <album>The A -Square Record Story - Michigan Rock &amp; Roll</album>
     </track>
     <track>
-      <title>What</title>
-      <creator>Judy Street</creator>
-      <album>What</album>
+      <title>I'll Sell My Soul</title>
+      <creator>Allies</creator>
+      <album>Acid And Flowers</album>
     </track>
     <track>
-      <title>Baby Let Me Bang Your Box</title>
-      <creator>The Toppers</creator>
+      <title>The Gypsy</title>
+      <creator>James Hunter</creator>
     </track>
     <track>
-      <title>A Dime A Dozen</title>
-      <creator>Carla Thomas</creator>
+      <title>He Knows My Heart</title>
+      <creator>Naomi Shelton &amp; the Gospel Queens</creator>
     </track>
     <track>
-      <title>Far From Home</title>
-      <creator>Cranberry Moustache</creator>
+      <title>Summertime</title>
+      <creator>Ricky Nelson</creator>
     </track>
     <track>
-      <title>Gonna Search (mono)</title>
-      <creator>The Guess Who?</creator>
+      <title>Play With Fire</title>
+      <creator>The Rolling Stones</creator>
     </track>
     <track>
-      <title>The Great Train Robbery</title>
-      <creator>Little Boy Blues</creator>
+      <title>Dancin' With Santa</title>
+      <creator>The Trashmen</creator>
     </track>
     <track>
-      <title>Which End Is Up</title>
-      <creator>Diamond Rings</creator>
+      <title>Well One</title>
+      <creator>The Sunliners</creator>
     </track>
     <track>
-      <title>Better Days Are Coming</title>
-      <creator>Wesley Paige</creator>
+      <title>Velvet Illusions</title>
+      <creator>The Velvet Illusions</creator>
+      <album>Acid Dreams</album>
     </track>
     <track>
-      <title>Feels Good</title>
-      <creator>Falcons</creator>
+      <title>I Feel Alright</title>
+      <creator>Turley Richards</creator>
+      <album>Soultime Volume 1</album>
     </track>
     <track>
-      <title>Gale Winds</title>
-      <creator>Egyptian Combo</creator>
-      <album>Greaser Instrumentals 03</album>
+      <title>Spanish Onions</title>
+      <creator>The Mighty Typhoons</creator>
     </track>
     <track>
-      <title>80-96</title>
-      <creator>Dantes, The</creator>
+      <title>Money (That's What I Want) (Decca audition version)</title>
+      <creator>The Beatles</creator>
     </track>
     <track>
-      <title>I Can't Live Without You</title>
-      <creator>Inc Blues</creator>
+      <title>How Many Tears</title>
+      <creator>Poor</creator>
+      <album>The Poor</album>
     </track>
     <track>
-      <title>Hark! The Herald Angels Sing</title>
+      <title>Toy Drive Public Service Announcement</title>
+      <creator>The Beach Boys</creator>
+    </track>
+    <track>
+      <title>A Pox On You</title>
+      <creator>Silver Apples</creator>
+      <album>Silver Apples</album>
+    </track>
+    <track>
+      <title>Love Is Like</title>
+      <creator>Strange Fate</creator>
+    </track>
+    <track>
+      <title>Must Run</title>
+      <creator>Phil &amp; The Frantics</creator>
+      <album>Acid Dreams Epitaph - 69 Minutes Of Green Fuz</album>
+    </track>
+    <track>
+      <title>William-Whitelight</title>
+      <creator>White Light</creator>
+      <album>Acid Dreams</album>
+    </track>
+    <track>
+      <title>Out &amp; About</title>
+      <creator>Tommy Boyce And Bobby Hart</creator>
+    </track>
+    <track>
+      <title>Casting My Spell</title>
+      <creator>Wes Dakus &amp; The Rebels</creator>
+    </track>
+    <track>
+      <title>Expo 2000</title>
+      <creator>The Chocolate Watchband</creator>
+      <album>The Best Of The Chocolate Watch Band</album>
+    </track>
+    <track>
+      <title>Words</title>
+      <creator>The Monkees</creator>
+      <album>Pisces, Aquarius, Capricorn &amp; Jones Ltd. [1995 Reissue]</album>
+    </track>
+    <track>
+      <title>Get The Message</title>
+      <creator>Sagittarius</creator>
+      <album>Present Tense</album>
+    </track>
+    <track>
+      <title>Humble Me</title>
+      <creator>Sharon Jones &amp; the Dap-Kings</creator>
+    </track>
+    <track>
+      <title>Somebody's Doin It (War)</title>
+      <creator>Bob &amp; Gene</creator>
+    </track>
+    <track>
+      <title>Cryin' Over Her</title>
+      <creator>The Secrets</creator>
+    </track>
+    <track>
+      <title>You're So Good To Me</title>
+      <creator>Debra Swisher</creator>
+      <album>Smash, Boom, Bang!: The Songs And Produztions Of Feldman-Goldstein-Gottehrer</album>
+    </track>
+    <track>
+      <title>Auld Lang Syne</title>
       <creator>Husky Team</creator>
       <album>Christmas In Memphis</album>
     </track>
     <track>
-      <title>Good Thing Going</title>
-      <creator>Four, The</creator>
+      <title>Ha Ha Said The Clown</title>
+      <creator>The Yardbirds</creator>
+      <album>Little Games</album>
     </track>
     <track>
-      <title>Love Special Delivery</title>
-      <creator>The Fire Escape</creator>
+      <title>Igen</title>
+      <creator>ILLÉS</creator>
+      <album>The Best Of ILLÉS</album>
     </track>
     <track>
-      <title>Please Say</title>
-      <creator>Johnny's Uncalled Four</creator>
+      <title>Sexy Coffee Pot</title>
+      <creator>Tony Alvon &amp; The Belairs</creator>
     </track>
     <track>
-      <title>I Never Had It So Good</title>
-      <creator>Kenny &amp; the Kasuals</creator>
+      <title>Why Is It So Hard</title>
+      <creator>Charles Bradley</creator>
+      <album>2010 Daptone Records</album>
     </track>
     <track>
-      <title>Gorilla</title>
-      <creator>The Shandells</creator>
+      <title>The Penguin Break Down</title>
+      <creator>L. J. Reynolds &amp; the Chocolate Syrup</creator>
+      <album>L. J. Reynolds</album>
     </track>
     <track>
-      <title>Sunshine World</title>
-      <creator>Cosmic Brotherhood</creator>
-      <album>Sunshine World b/w Yentra II</album>
+      <title>It Serves Me Right to Suffer</title>
+      <creator>Jimmy Dawkins</creator>
+      <album>Fast Fingers</album>
     </track>
     <track>
-      <title>Jan &amp; Dean #1</title>
-      <creator>Jan &amp; Dean</creator>
-      <album>Coca-Cola Commercials</album>
+      <title>Cartographie d'une Tension</title>
+      <creator>ALEXANDRE BAZIN</creator>
+      <album>Géologie du Timbre</album>
     </track>
     <track>
-      <title>Good Times</title>
-      <creator>The Rolling Stones</creator>
+      <title>Rodeo Drive Blue</title>
+      <creator>Akiko Pavolka</creator>
+      <album>How It Will End</album>
     </track>
     <track>
-      <title>Time Was</title>
-      <creator>Chosen Lot</creator>
+      <title>Kära I</title>
+      <creator>Antonio Tensuro</creator>
+      <album>Kära ja müra</album>
     </track>
     <track>
-      <title>Serving A Sentence Of Life</title>
-      <creator>Carl Douglas</creator>
-      <album>British Soul 01</album>
+      <title>Painted Wolf By Night</title>
+      <creator>K/Cahill</creator>
+      <album>Inside the vibrations inside the wanting out</album>
     </track>
     <track>
-      <title>It's Not Unusual</title>
-      <creator>The Dells</creator>
+      <title>I'm Going To Brownsville (Remastered 2025)</title>
+      <creator>Furry Lewis</creator>
+      <album>Back On My Feet Again (Remastered 2025)</album>
     </track>
     <track>
-      <title>Hot Dog</title>
-      <creator>Four Shells</creator>
+      <title>can’t we have both</title>
+      <creator>claire rousay and zander raymond</creator>
+      <album>something good</album>
     </track>
     <track>
-      <title>It Could Be Bad</title>
-      <creator>King's English</creator>
+      <title>2ème Partie</title>
+      <creator>Yoshio Ojima &amp; Satsuki Shibano</creator>
+      <album>Caresse + Music for Element</album>
     </track>
     <track>
-      <title>Do You Believe in Magic</title>
-      <creator>The Lovin' Spoonful</creator>
+      <title>黒い悲しみのロマンセ / Romance of the Black Pain otherwise Fallin’ Love With</title>
+      <creator>Les Rallizes Dénudés</creator>
+      <album>Romance of the Black Pain otherwise Fallin' Love</album>
     </track>
     <track>
-      <title>Love to Love</title>
-      <creator>Thyme</creator>
-      <album>A-Square (Of Course)</album>
+      <title>Comme À La Radio</title>
+      <creator>Brigitte Fontaine</creator>
+      <album>Comme À La Radio - Special Edition</album>
     </track>
     <track>
-      <title>Don't Tell Me</title>
-      <creator>Last Times</creator>
+      <title>Absolute Future</title>
+      <creator>Variát &amp; Merzbow</creator>
+      <album>Unintended Intention</album>
     </track>
     <track>
-      <title>hang 'em high</title>
-      <creator>Booker T &amp; MG's</creator>
+      <title>Sun-Earth Rock</title>
+      <creator>Sun Ra &amp; His Intergalactic Infinity Arkestra</creator>
+      <album>Night of the Purple Moon (Expanded Edition)</album>
     </track>
     <track>
-      <title>Pop, Popcorn Children</title>
-      <creator>Eldridge Holmes</creator>
+      <title>Flower Which Is Orange and Very Strong-Willed</title>
+      <creator>Keiji Haino &amp; Guro Moe</creator>
+      <album>Drums &amp; Octobass</album>
     </track>
     <track>
-      <title>Psyché Rock (outro)</title>
-      <creator>Les Yper-Sound</creator>
-      <album>Too Fortiche / PsychÃ© Rock / Teen Tonic â¢ Jericho Jerk</album>
+      <title>Resistance</title>
+      <creator>Golden Apes</creator>
+      <album>ICR185 - GOLDEN APES "The Sun Came Up Tremendously"</album>
     </track>
     <track>
-      <title>Music For My Mother (Instrumental)</title>
-      <creator>Funkadelic</creator>
+      <title>I Feel the Way I Feel</title>
+      <creator>Big Mama Thornton</creator>
+      <album>Big Mama Thornton with Muddy Waters' Blues Band</album>
     </track>
     <track>
-      <title>Why Can't You Be True</title>
-      <creator>Me &amp; The Guys</creator>
+      <title>Kariboshikiriuta</title>
+      <creator>HIROSHI WATANABE</creator>
+      <album>TAKACHIHO EP</album>
     </track>
     <track>
-      <title>I Can Tell</title>
-      <creator>Mersey Men</creator>
+      <title>REPENTANCE</title>
+      <creator>Reverence</creator>
+      <album>Reverence</album>
     </track>
     <track>
-      <title>Santa's Beard (stereo album)</title>
-      <creator>The Beach Boys</creator>
+      <title>Gör som chefen säger</title>
+      <creator>Slutavverkning</creator>
+      <album>Enligt gällande rutiner</album>
     </track>
     <track>
-      <title>I'm The Kind</title>
-      <creator>Pash, Richard &amp; The Back Door Society</creator>
+      <title>Nú vil ég enn í nafni þínu</title>
+      <creator>Ásta Soffía</creator>
+      <album>hvarmur - hvirfill - faðmlag</album>
     </track>
     <track>
-      <title>You've Got To Forget Her</title>
-      <creator>Lancers, The</creator>
+      <title>Eau de Cologne</title>
+      <creator>DELUSION OF THE FURY</creator>
+      <album>Delusion of the Fury</album>
     </track>
     <track>
-      <title>Connection</title>
-      <creator>Dantes, The</creator>
+      <title>So Jah Say</title>
+      <creator>Sugar Minott</creator>
+      <album>So Jah Say</album>
     </track>
     <track>
-      <title>All My Love</title>
-      <creator>Soul Survivors, The</creator>
+      <title>The Moon and Stars</title>
+      <creator>Radie Peat</creator>
+      <album>No Human Tongue Can Tell</album>
     </track>
     <track>
-      <title>Come On And Stop</title>
-      <creator>Tony Jackson Group</creator>
+      <title>I Wanna Die Easy</title>
+      <creator>Leo "Bud" Welch</creator>
+      <album>The Angels In Heaven Done Signed My Name</album>
     </track>
     <track>
-      <title>I've Got You On My Mind</title>
-      <creator>People</creator>
+      <title>Andersabo Part 1</title>
+      <creator>Microtub</creator>
+      <album>Thin Peaks</album>
     </track>
     <track>
-      <title>Morning Sun Flower</title>
-      <creator>The Dirty Filthy Mud</creator>
+      <title>Otra despedida</title>
+      <creator>Ruina</creator>
+      <album>RUINA - Todavía se ve el sol detrás de las montañas</album>
     </track>
     <track>
-      <title>It's Been a Long Time</title>
-      <creator>Tempters</creator>
+      <title>Hero</title>
+      <creator>Garage Surf</creator>
+      <album>Welcome Tomorrow</album>
     </track>
     <track>
-      <title>It's Over Now</title>
-      <creator>Tom &amp; The Tempests</creator>
+      <title>betrayal</title>
+      <creator>Sadie Greyduck</creator>
+      <album>The Mysterious Lake</album>
     </track>
     <track>
-      <title>Treat Myself to a New Love</title>
-      <creator>Inspirations</creator>
-      <album>Best Of Lash Records: Rare R&amp;B and Soul 61-75</album>
+      <title>"Baby" - Justin Bieber (Cover)</title>
+      <creator>Geese</creator>
+      <album>single</album>
     </track>
     <track>
-      <title>This Is My Love</title>
-      <creator>The Chestnuts</creator>
+      <title>Expectations</title>
+      <creator>Olivia Rodrigo (Feat. Chappell Roan)</creator>
+      <album>single</album>
     </track>
     <track>
-      <title>Autumn</title>
+      <title>Like a Prayer</title>
+      <creator>Photo Ops</creator>
+      <album>Opening Up To Strangers</album>
+    </track>
+    <track>
+      <title>New York Girl</title>
+      <creator>Miles Davis</creator>
+      <album>On the Corner</album>
+    </track>
+    <track>
+      <title>oasis wonderwall but maybeeeeeeeeeeeee</title>
+      <creator>Fernando G</creator>
+      <album>Fernando G's Youtube Channel</album>
+    </track>
+    <track>
+      <title>If "Horses" x Donny Benét had lyrics</title>
+      <creator>ViRG</creator>
+      <album>ViRG's YouTube channel</album>
+    </track>
+    <track>
+      <title>Tour De Pants</title>
+      <creator>Remy Nu</creator>
+      <album>Pop Potato</album>
+    </track>
+    <track>
+      <title>Alien Blood</title>
+      <creator>St Moore</creator>
+      <album>Alien Blood</album>
+    </track>
+    <track>
+      <title>Stag Beetle Professional Wrestling</title>
+      <creator>The Gothsicles</creator>
+      <album>Animal Songs</album>
+    </track>
+    <track>
+      <title>I Like (the idea of) You</title>
+      <creator>Tessa Violet</creator>
+      <album>I Like (the idea of) You</album>
+    </track>
+    <track>
+      <title>Put On Your White Sombrero</title>
+      <creator>ABBA</creator>
+      <album>Super Trouper (Deluxe Edition)</album>
+    </track>
+    <track>
+      <title>Fiesta Night</title>
+      <creator>Carlito</creator>
+      <album>Fiesta</album>
+    </track>
+    <track>
+      <title>Shot In The Dark</title>
+      <creator>FM</creator>
+      <album>Only Foolin'</album>
+    </track>
+    <track>
+      <title>She's So European</title>
+      <creator>Donnie Iris and the Cruisers</creator>
+      <album>Fortune 410</album>
+    </track>
+    <track>
+      <title>Fruit Song</title>
+      <creator>Dribdas</creator>
+      <album>Tomet</album>
+    </track>
+    <track>
+      <title>The Gas Station Pizza Song</title>
+      <creator>bigedude33</creator>
+      <album>bigedude33's YouTube Channel</album>
+    </track>
+    <track>
+      <title>Rock-N-Roll Pumpkhin</title>
+      <creator>Green Jello</creator>
+      <album>Cereal Killer Soundtrack</album>
+    </track>
+    <track>
+      <title>Road To Nowhere</title>
+      <creator>Bernie Bernie Headflap</creator>
+      <album>Fear of People</album>
+    </track>
+    <track>
+      <title>Silverhawks figures commerical</title>
+      <creator>Kenner at least?</creator>
+      <album>your tv in 1986</album>
+    </track>
+    <track>
+      <title>Walter Koenig's Walk of Fame Star Ceremony</title>
+      <creator>various</creator>
+      <album>home recording</album>
+    </track>
+    <track>
+      <title>A Couple Of Clowns Like Us</title>
+      <creator>Bozo the Clown and Tony Danza</creator>
+      <album>Get Down With The Clown</album>
+    </track>
+    <track>
+      <title>EVIL MUSKRAT!</title>
+      <creator>BEFRI STENDS</creator>
+      <album>Evil Muskrat</album>
+    </track>
+    <track>
+      <title>Avocado Madness</title>
+      <creator>Logan Whitehurst</creator>
+      <album>Outsmartin' The Popos</album>
+    </track>
+    <track>
+      <title>Corbel Corbel Bargeboard</title>
+      <creator>Leominster Heritage</creator>
+      <album>Leominster Heritage</album>
+    </track>
+    <track>
+      <title>Why To Food</title>
+      <creator>Ellie Spectacular</creator>
+      <album>DaThings YouTube Channel</album>
+    </track>
+    <track>
+      <title>- Pillsbury Doughboy Song Part II, The Final Terror</title>
+      <creator>MrBobquixote</creator>
+      <album>MrBobquixote's YouTube channel</album>
+    </track>
+    <track>
+      <title>Column Column Doric Column</title>
+      <creator>Leominster Heritage</creator>
+      <album>Leominster Heritage</album>
+    </track>
+    <track>
+      <title>Together Through the Years (Hogan Family)</title>
+      <creator>John Mapes</creator>
+      <album>The 1987 EP</album>
+    </track>
+    <track>
+      <title>Star Trek episod with DeForrest Kelly, Jimmy Doohan, and Walter Koenig, first half</title>
+      <creator>Tom Snyder and guests</creator>
+      <album>Tomorrow, Feb. 4th, 1976</album>
+    </track>
+    <track>
+      <title>Give up Your Fight (The Boxer Mix)</title>
+      <creator>Fun Fun</creator>
+      <album>Greatest Hits (Remixes &amp; Unreleased Tracks)</album>
+    </track>
+    <track>
+      <title>Collateral</title>
+      <creator>Karl Casey</creator>
+      <album>White Bat 63</album>
+    </track>
+    <track>
+      <title>Hammer Payback</title>
+      <creator>Mr. Garfield</creator>
+      <album>Memories</album>
+    </track>
+    <track>
+      <title>Ninth Providence</title>
+      <creator>Bart Graft</creator>
+      <album>Centuries of June</album>
+    </track>
+    <track>
+      <title>Trevor Loves Celebrities, CD Player, and Beedrill</title>
+      <creator>Dominick Barone</creator>
+      <album>Songs of Love: Pop, Vol. 229</album>
+    </track>
+    <track>
+      <title>Pina Colada</title>
+      <creator>Chuck Mangione</creator>
+      <album>Fun And Games</album>
+    </track>
+    <track>
+      <title>Antarctic Alf's Arduous Adventure</title>
+      <creator>Antarctic Alf</creator>
+      <album>Antarctic Alf's Arduous Adventure</album>
+    </track>
+    <track>
+      <title>Run With Us</title>
+      <creator>Steve Lund</creator>
+      <album>The Raccoons</album>
+    </track>
+    <track>
+      <title>Main Street (mono)</title>
       <creator>Gary Lewis &amp; The Playboys</creator>
-      <album>The Legendary Masters Series</album>
     </track>
     <track>
-      <title>Flight 505 [Mono]</title>
-      <creator>The Rolling Stones</creator>
-    </track>
-    <track>
-      <title>Caught You Red Handed</title>
-      <creator>Jolly Green Giant</creator>
-      <album>Teenage Shutdown 04 - I'm a No-Count</album>
-    </track>
-    <track>
-      <title>Can't Seem To Make You Mine (mono 45)</title>
-      <creator>The Seeds</creator>
-    </track>
-    <track>
-      <title>It's A Bit Of Alright</title>
-      <creator>Tony &amp; the Bandits</creator>
-    </track>
-    <track>
-      <title>Itch With Me</title>
-      <creator>Guitar Crusher</creator>
-    </track>
-    <track>
-      <title>Soulful Jerk</title>
-      <creator>Ramblers</creator>
-      <album>Northern Soul Fever 2b</album>
-    </track>
-    <track>
-      <title>Tallyman</title>
-      <creator>Big Jim Sullivan</creator>
-      <album>Sitar Beat</album>
-    </track>
-    <track>
-      <title>Winter Clothes (original demo)</title>
-      <creator>Jimmy Webb</creator>
-      <album>Yours for the Taking: the Found Songs</album>
-    </track>
-    <track>
-      <title>Emily</title>
-      <creator>Freedy Johnston</creator>
-      <album>Blue Days Black Nights</album>
-    </track>
-    <track>
-      <title>Cold Again</title>
-      <creator>Freedy Johnston</creator>
-      <album>This Perfect World</album>
-    </track>
-    <track>
-      <title>Say A Prayer to the Gods of Getting Going</title>
-      <creator>Squirrel Flower</creator>
-      <album>Say a Prayer to the Gods of Getting Going</album>
-    </track>
-    <track>
-      <title>Wichita Lineman</title>
-      <creator>Freedy Johnston</creator>
-      <album>Unlucky</album>
-    </track>
-    <track>
-      <title>Zar 12</title>
-      <creator>Natacha Atlas &amp; Samy Bishai</creator>
-      <album>Parallel Universe - Volume 1</album>
-    </track>
-    <track>
-      <title>The Sun-Tyson Fury shares schizophrenia diagnosis in new documentary</title>
-      <creator>Clip</creator>
-    </track>
-    <track>
-      <title>So Long Without A Word</title>
-      <creator>Hour</creator>
-      <album>Ghost Bridge</album>
-    </track>
-    <track>
-      <title>#16 (Every Soul Is A Circus)</title>
-      <creator>Christopher Dell</creator>
-      <album>Dancers On A Plane</album>
-    </track>
-    <track>
-      <title>Randall's Ghost</title>
-      <creator>The Winter Residence</creator>
-      <album>How The Night Falls</album>
-    </track>
-    <track>
-      <title>BBC-Crowd evacuated from Don Toliver concert in Manchester</title>
-      <creator>Clip</creator>
-    </track>
-    <track>
-      <title>Flækingur framan úr sveit</title>
-      <creator>Mógil</creator>
-      <album>Norðlandínus</album>
-    </track>
-    <track>
-      <title>The Beautiful Six</title>
-      <creator>Jon Madof Trio</creator>
-      <album>Netzach</album>
-    </track>
-    <track>
-      <title>Who Loves the Sun</title>
-      <creator>Velvet Underground</creator>
-      <album>Loaded (Fully Loaded Edition)</album>
-    </track>
-    <track>
-      <title>Time Go Time Gone</title>
-      <creator>Biita Houdei</creator>
-      <album>This Bed Was Made For Me</album>
-    </track>
-    <track>
-      <title>France24-NATO responds to possible Russian space threat</title>
-      <creator>Clip</creator>
-    </track>
-    <track>
-      <title>Proxy and Proximity</title>
-      <creator>Carya Amara</creator>
-      <album>Vague Wars</album>
-    </track>
-    <track>
-      <title>Ton Disanv / First Hard Rain</title>
-      <creator>Dónal Lunny, Pádraig Rynne &amp; Sylvain Barou</creator>
-      <album>Triad</album>
-    </track>
-    <track>
-      <title>Adder</title>
-      <creator>Blackbird Raum</creator>
-      <album>Destroying</album>
-    </track>
-    <track>
-      <title>Sorrow Head</title>
-      <creator>Holy Locust</creator>
-      <album>Beneath The Turning Wheel</album>
-    </track>
-    <track>
-      <title>I'm Not Trying to Stop the Rain</title>
-      <creator>Martha Graham Cracker</creator>
-      <album>Lashed But Not Leashed</album>
-    </track>
-    <track>
-      <title>WCBS-NYC rent freeze program expanded for seniors, people with disabilities</title>
-      <creator>Clip</creator>
-    </track>
-    <track>
-      <title>Close To Home</title>
-      <creator>Twink</creator>
-      <album>Happy Houses</album>
-    </track>
-    <track>
-      <title>The Great Divide</title>
-      <creator>Wussy</creator>
-      <album>Cincinnati Ohio</album>
-    </track>
-    <track>
-      <title>Levitating / Mmoss</title>
-      <creator>Headband</creator>
-      <album>Responsible Style</album>
-    </track>
-    <track>
-      <title>NEWS9-Oxfam details Gaza environmental contamination</title>
-      <creator>Clip</creator>
-    </track>
-    <track>
-      <title>Arrival of the Industry Ships</title>
-      <creator>Sleep</creator>
-      <album>Hemispheres</album>
-    </track>
-    <track>
-      <title>Hardtimes</title>
-      <creator>Bellringer</creator>
-      <album>is this the afterlife</album>
-    </track>
-    <track>
-      <title>Let It Bleed</title>
-      <creator>Rolling Stones</creator>
-      <album>Stripped</album>
-    </track>
-    <track>
-      <title>All Roads Lead to Nowhere</title>
-      <creator>Rail Yard Ghosts</creator>
-      <album>Medicinal Whiskey</album>
-    </track>
-    <track>
-      <title>Tiere I</title>
-      <creator>Tilman Kanitz</creator>
-      <album>Tiere</album>
-    </track>
-    <track>
-      <title>Ueno Park</title>
-      <creator>Bastian Void</creator>
-      <album>Initials: 2011-2017</album>
-    </track>
-    <track>
-      <title>Lie Vs. Lie</title>
-      <creator>Steve Thomsen</creator>
-      <album>Next World Sound Series Vol. 6: Caveat Emptor</album>
-    </track>
-    <track>
-      <title>Wehrbauer #4</title>
-      <creator>Strotter Inst.</creator>
-      <album>Wehrbauer</album>
-    </track>
-    <track>
-      <title>IV. Lothlórien - The Mirror of Galadriel (Retro Edition)</title>
-      <creator>Haryon</creator>
-      <album>Memories of Arda (Retro Edition)</album>
-    </track>
-    <track>
-      <title>Murdúchann - rún</title>
-      <creator>Barbara Ellison</creator>
-      <album>Murdúchann</album>
-    </track>
-    <track>
-      <title>Promienie X</title>
-      <creator>Ava Rabiat</creator>
-      <album>Szał Wirtualnych Ciał</album>
-    </track>
-    <track>
-      <title>Before Then</title>
-      <creator>Tire x Silver</creator>
-      <album>No Borders II – Not the Last Show at OSB</album>
-    </track>
-    <track>
-      <title>Jellies Invasion: Oceans Out of Balance</title>
-      <creator>Brickmason</creator>
-      <album>Welcome to the Aquarium!</album>
-    </track>
-    <track>
-      <title>Come Alive</title>
-      <creator>Hari Hardman</creator>
-      <album>The wind follows the phoenix's wings</album>
-    </track>
-    <track>
-      <title>Vida Antigua/Vida Elektrika</title>
-      <creator>Goran Kajfeš Subtropic Arkestra</creator>
-      <album>Goran Kajfeš Subtropic Arkestra &amp; Amanda Werne</album>
-    </track>
-    <track>
-      <title>Ost</title>
-      <creator>Hans P. Kjorstad</creator>
-      <album>Inn</album>
-    </track>
-    <track>
-      <title>Slow Fox Run</title>
-      <creator>Koen Holtkamp</creator>
-      <album>Nightlife</album>
-    </track>
-    <track>
-      <title>Subcode</title>
-      <creator>Jah Wobble/Bill Laswell</creator>
-      <album>Radioaxiom: A Dub Transmission</album>
-    </track>
-    <track>
-      <title>しろへび（Shirohebi）</title>
-      <creator>7FO</creator>
-      <album>Hirotta ishiga wareta (ひろった石が割れた )</album>
-    </track>
-    <track>
-      <title>Skyway</title>
-      <creator>Psychic Dancehall</creator>
-      <album>Dreamers</album>
-    </track>
-    <track>
-      <title>Don't Stop Again</title>
-      <creator>Ferries</creator>
-      <album>Eye Wander</album>
-    </track>
-    <track>
-      <title>Movement 1: Embrace</title>
-      <creator>Dorit Chrysler</creator>
-      <album>Calder Plays Theremin</album>
-    </track>
-    <track>
-      <title>Movement 2: Fractal</title>
-      <creator>Dorit Chrysler</creator>
-      <album>Calder Plays Theremin</album>
-    </track>
-    <track>
-      <title>Movement 3: Brute</title>
-      <creator>Dorit Chrysler</creator>
-      <album>Calder Plays Theremin</album>
-    </track>
-    <track>
-      <title>Movement 4: Mesmerism</title>
-      <creator>Dorit Chrysler</creator>
-      <album>Calder Plays Theremin</album>
-    </track>
-    <track>
-      <title>Lecuona: Malagueña</title>
-      <creator>Andrew Kazdin and Thomas Z. Shepard</creator>
-      <album>Everything You Always Wanted to Hear on the Moog (but were afraid to ask for)</album>
-    </track>
-    <track>
-      <title>Pepper Soup</title>
-      <creator>Amon</creator>
-      <album>Michelin</album>
-    </track>
-    <track>
-      <title>La Fiesta Eterna</title>
-      <creator>Ohh</creator>
-      <album>Now and Never</album>
-    </track>
-    <track>
-      <title>Cetacea</title>
-      <creator>Artis</creator>
-      <album>Caecilia</album>
-    </track>
-    <track>
-      <title>Ruisseau</title>
-      <creator>Oblique Shit</creator>
-      <album>Oblique Shit</album>
-    </track>
-    <track>
-      <title>Soultains Of Mountain</title>
-      <creator>Boot &amp; Tax</creator>
-      <album>Boot &amp; Tax</album>
-    </track>
-    <track>
-      <title>Panacea</title>
-      <creator>Dreaming in Colour, Jeff Kashiwa, Ken Navarro</creator>
-      <album>Panacea</album>
-    </track>
-    <track>
-      <title>Vibin' In Time</title>
-      <creator>Alex Parchment, Phillip Doc Martin</creator>
-      <album>Burnin' Up</album>
-    </track>
-    <track>
-      <title>Can't Stop The Rain From Falling</title>
-      <creator>Vincent Ingala</creator>
-      <album>Personal Touch</album>
-    </track>
-    <track>
-      <title>Last Summer</title>
-      <creator>Brian Simpson, Steve Oliver</creator>
-      <album>Unified</album>
-    </track>
-    <track>
-      <title>Mind Games</title>
-      <creator>Paul Brown, Gregg Karukas</creator>
-      <album>Ones Upon A Time</album>
-    </track>
-    <track>
-      <title>Back to Basics (Family First)</title>
-      <creator>Bob Baldwin</creator>
-      <album>Newurbanjazz 3/An Urbansmooth Suite</album>
-    </track>
-    <track>
-      <title>Passions Overflow</title>
-      <creator>Kool&amp;Klean</creator>
-      <album>Volume IX</album>
-    </track>
-    <track>
-      <title>Look, Here Comes The Sun (Mono)</title>
-      <creator>Gary Lewis</creator>
-    </track>
-    <track>
-      <title>Have You Seen Her Face (mono 45)</title>
-      <creator>The Byrds</creator>
-    </track>
-    <track>
-      <title>You Don't Have To Walk In The Rain (mono 45)</title>
-      <creator>The Turtles</creator>
-    </track>
-    <track>
-      <title>Days (mono mix)</title>
+      <title>Lavender Hill (mono mix)</title>
       <creator>The Kinks</creator>
     </track>
     <track>
-      <title>For My Own (mono 45)</title>
-      <creator>The Guilloteens</creator>
+      <title>Small Talk (mono)</title>
+      <creator>Gary Lewis</creator>
     </track>
     <track>
-      <title>On The Way Home (mono 45)</title>
-      <creator>Buffalo Springfield</creator>
+      <title>Here's Where You Belong</title>
+      <creator>The West Coast Pop Art Experimental Band</creator>
     </track>
     <track>
-      <title>Pussy Willow Dragon</title>
-      <creator>The Searchers</creator>
+      <title>Light Of Love</title>
+      <creator>The Bards</creator>
     </track>
     <track>
-      <title>Spinning, Spinning, Spinning (mono 45)</title>
-      <creator>The Simple Image</creator>
+      <title>Livin' Too Fast</title>
+      <creator>Fountain Of Youth</creator>
     </track>
     <track>
-      <title>Is It Worth A Try</title>
-      <creator>Brendan Phillips</creator>
+      <title>Mr. Man On The Street (stereo)</title>
+      <creator>Barry McGuire</creator>
     </track>
     <track>
-      <title>The Times To Come</title>
-      <creator>London Phogg</creator>
-    </track>
-    <track>
-      <title>Relax</title>
-      <creator>The Hollies</creator>
-    </track>
-    <track>
-      <title>Mansion Of Tears</title>
-      <creator>The Vejtables</creator>
-    </track>
-    <track>
-      <title>You Went Back On Your Word</title>
-      <creator>Clyde McPhatter</creator>
-    </track>
-    <track>
-      <title>With The Sun In My Eyes (mono)</title>
-      <creator>Bee Gees</creator>
-    </track>
-    <track>
-      <title>The Wabe</title>
-      <creator>John Simon</creator>
-    </track>
-    <track>
-      <title>Love Songs In The Night</title>
-      <creator>Steve Martin</creator>
-    </track>
-    <track>
-      <title>Don't Turn Your Back On Me (mono)</title>
-      <creator>Jackie DeShannon</creator>
-    </track>
-    <track>
-      <title>Look For The Rainbow</title>
-      <creator>Luis Bravo</creator>
-    </track>
-    <track>
-      <title>Sometime At Night (Sal's Vocal Version)</title>
-      <creator>The Beau Brummels</creator>
+      <title>Another Day, Another Heartache (mono)</title>
+      <creator>P.F. Sloan</creator>
     </track>
     <track>
       <title>Dream With Me (best source)</title>
       <creator>Jacobson &amp; Tansley</creator>
     </track>
     <track>
-      <title>Another Day, Another Heartache (mono)</title>
-      <creator>P.F. Sloan</creator>
+      <title>Dream With Me</title>
+      <creator>Sounds Bob Rogers</creator>
+    </track>
+    <track>
+      <title>Visions of Johanna [Take 4 Complete]</title>
+      <creator>Bob Dylan</creator>
+    </track>
+    <track>
+      <title>I've Found A New Love (mono)</title>
+      <creator>Cat Stevens</creator>
+    </track>
+    <track>
+      <title>Sit'in Down Crying</title>
+      <creator>Clyde Stacy</creator>
+    </track>
+    <track>
+      <title>We'll Meet Again (mono LP)</title>
+      <creator>The Byrds</creator>
+    </track>
+    <track>
+      <title>If All You Think</title>
+      <creator>M.F.Q.</creator>
+    </track>
+    <track>
+      <title>Morning's Calling (mono)</title>
+      <creator>Peter &amp; Gordon</creator>
+    </track>
+    <track>
+      <title>Sunny Day (mono)</title>
+      <creator>The Canterbury Music Festival</creator>
     </track>
     <track>
       <title>In The Courtyard Of The Stars [Mono]</title>
@@ -987,194 +1234,337 @@
       <creator>Nirvana</creator>
     </track>
     <track>
-      <title>Johann Sebastian Cheetah</title>
-      <creator>Yankee Dollar</creator>
-    </track>
-    <track>
-      <title>With the Sun in My Eyes</title>
-      <creator>Bee Gees</creator>
-    </track>
-    <track>
-      <title>Clowns and Jugglers (Octopus)</title>
+      <title>Baby Lemonade</title>
       <creator>Syd Barrett</creator>
     </track>
     <track>
-      <title>Bird of Time</title>
-      <creator>Mosaic</creator>
+      <title>The Singer</title>
+      <creator>The Fort Mudge Memorial Dump</creator>
     </track>
     <track>
-      <title>We're Gonna Love</title>
-      <creator>Sir Winston &amp; The Commons</creator>
+      <title>Tried To Hide</title>
+      <creator>The Thirteenth Floor Elevators</creator>
     </track>
     <track>
-      <title>Tell Me One More Time (What's Happening to Our World)</title>
-      <creator>Endle St. Cloud</creator>
+      <title>Theme From A Natural</title>
+      <creator>The Naturals</creator>
     </track>
     <track>
-      <title>Nickle Niceness [Demo]</title>
-      <creator>The Red Crayola</creator>
+      <title>Often I Wonder</title>
+      <creator>The Spike-Drivers</creator>
     </track>
     <track>
-      <title>I've Got You On My Mind</title>
-      <creator>People</creator>
+      <title>(under the screaming double) Eagle</title>
+      <creator>The Litter</creator>
     </track>
     <track>
-      <title>Hard Coming Love</title>
-      <creator>The United States Of America</creator>
-      <album>The United States Of America</album>
-    </track>
-    <track>
-      <title>Baby Child</title>
-      <creator>Lightnin' Hopkins</creator>
-    </track>
-    <track>
-      <title>Right Track Now</title>
-      <creator>Clementine Hall</creator>
-    </track>
-    <track>
-      <title>Poor Precious Dreams</title>
-      <creator>The Jelly Bean Bandits</creator>
-    </track>
-    <track>
-      <title>Trouble's Coming On</title>
-      <creator>Billy Wade McKnight</creator>
-    </track>
-    <track>
-      <title>Think About It</title>
-      <creator>The Dan-Dees</creator>
-    </track>
-    <track>
-      <title>See It Thru</title>
-      <creator>Chayns</creator>
-    </track>
-    <track>
-      <title>The Battle of the Moon</title>
-      <creator>Sonny Hall</creator>
+      <title>Meditazione</title>
+      <creator>Il Balletto Di Bronzo</creator>
     </track>
     <track>
       <title>Ritual #1</title>
       <creator>The West Coast Pop Art Experimental Band Vol.3</creator>
     </track>
     <track>
-      <title>I Tried So Hard</title>
-      <creator>Chaparrels</creator>
+      <title>Got-Ta Got-Ta</title>
+      <creator>Washington Merry-Go-Round</creator>
     </track>
     <track>
-      <title>A Place in the Sun</title>
-      <creator>The Shadows</creator>
+      <title>Love Could Make The World Go Round</title>
+      <creator>The Tea Company</creator>
     </track>
     <track>
-      <title>Music For My Mother (Instrumental)</title>
-      <creator>Funkadelic</creator>
+      <title>I Wonder If I'll Care As Much</title>
+      <creator>Affinity</creator>
     </track>
     <track>
-      <title>A Part of You</title>
-      <creator>Thursday's Children</creator>
+      <title>Breakfast in Bed</title>
+      <creator>Big Walter</creator>
     </track>
     <track>
-      <title>You Gotta Understand (Oklahoma City, OK, U.S.A.)</title>
-      <creator>The Express</creator>
+      <title>Warlord of the Royal Crocodiles</title>
+      <creator>Tyrannosaurus Rex</creator>
     </track>
     <track>
-      <title>Reaching Out to You</title>
-      <creator>The Golden Dawn</creator>
+      <title>Hometown</title>
+      <creator>Silk Winged Alliance</creator>
     </track>
     <track>
-      <title>Along Comes The Man (Tacoma, WA, U.S.A.)</title>
-      <creator>The Galaxies</creator>
+      <title>Professor Black</title>
+      <creator>Lost &amp; Found</creator>
     </track>
     <track>
-      <title>What Kind Of Life</title>
-      <creator>The Growing Concern</creator>
+      <title>Splash 1</title>
+      <creator>Thirteenth Floor Elevators</creator>
     </track>
     <track>
-      <title>I'm Going Home (Tacoma, WA, U.S.A.)</title>
-      <creator>The Sonics</creator>
-    </track>
-    <track>
-      <title>The Times They Are A-Changin'</title>
-      <creator>Yankee Dollar</creator>
-    </track>
-    <track>
-      <title>Holiday Maker</title>
-      <creator>Kaleidoscope</creator>
-      <album>Tangerine Dream</album>
-    </track>
-    <track>
-      <title>Down With It</title>
-      <creator>The Cobblestones</creator>
-    </track>
-    <track>
-      <title>Love Song [Take 1]</title>
-      <creator>Syd Barrett</creator>
-    </track>
-    <track>
-      <title>Crystal Forms</title>
-      <creator>The Fort Mudge Memorial Dump</creator>
-    </track>
-    <track>
-      <title>You're Gonna Miss Me</title>
-      <creator>The 13th Floor Elevators</creator>
-    </track>
-    <track>
-      <title>Quest for Beauty</title>
-      <creator>Endle St. Cloud</creator>
-    </track>
-    <track>
-      <title>Midway Down</title>
-      <creator>John Wonderling</creator>
-    </track>
-    <track>
-      <title>Hurricane Fighter Plane</title>
-      <creator>The Red Crayola</creator>
-    </track>
-    <track>
-      <title>Persecution Smith</title>
-      <creator>Bob Seger and the Last Heard</creator>
-    </track>
-    <track>
-      <title>If I Had A Ribbon Bow</title>
-      <creator>Fairport Convention</creator>
-    </track>
-    <track>
-      <title>Very Few</title>
-      <creator>Bob Seger &amp; The Last Heard</creator>
-    </track>
-    <track>
-      <title>Sleep</title>
-      <creator>Simon Dupree And The Big Sound</creator>
-    </track>
-    <track>
-      <title>Blue Blue Blue Beat</title>
+      <title>Dreamin' on a Cloud</title>
       <creator>The Tornadoes</creator>
     </track>
     <track>
-      <title>Inernationally Me</title>
-      <creator>The Naturals</creator>
+      <title>Expo 2000</title>
+      <creator>The Chocolate Watchband</creator>
+      <album>The Best Of The Chocolate Watch Band</album>
     </track>
     <track>
-      <title>Night Time (Is the Right Time)</title>
-      <creator>Chayns</creator>
+      <title>She Says Good Morning</title>
+      <creator>Pretty Things</creator>
     </track>
     <track>
-      <title>Mindbreaker</title>
-      <creator>The Litter</creator>
+      <title>Eros</title>
+      <creator>Rotomagus</creator>
     </track>
     <track>
-      <title>Reverbaration (Doubt)</title>
-      <creator>The Thirteenth Floor Elevators</creator>
+      <title>Winter Is Blue</title>
+      <creator>Vashti</creator>
     </track>
     <track>
-      <title>Never A Day Goes By</title>
-      <creator>U.S. 69</creator>
+      <title>Where Is Yesterday</title>
+      <creator>The United States Of America</creator>
     </track>
     <track>
-      <title>Isn't it Strange</title>
-      <creator>The Sparrow</creator>
+      <title>Someday, Someday</title>
+      <creator>The Shindogs</creator>
     </track>
     <track>
-      <title>So Much</title>
-      <creator>McGough &amp; McGear</creator>
+      <title>Rats</title>
+      <creator>Syd Barrett</creator>
+    </track>
+    <track>
+      <title>Interstellar Overdrive (Reprise)</title>
+      <creator>Pink Floyd</creator>
+    </track>
+    <track>
+      <title>M-23</title>
+      <creator>the Electric Flag, an American Music Band</creator>
+      <album>Original Motion Picture Sound Track: The Trip</album>
+    </track>
+    <track>
+      <title>Translove Airways (Fat Angel)</title>
+      <creator>Big Jim Sullivan</creator>
+      <album>Sitar Beat</album>
+    </track>
+    <track>
+      <title>Voodoo Child (Slight Return)</title>
+      <creator>The Jimi Hendrix Experience</creator>
+    </track>
+    <track>
+      <title>Paint It Black</title>
+      <creator>Chris Farlowe</creator>
+    </track>
+    <track>
+      <title>Stay Indoors</title>
+      <creator>The New Formula</creator>
+    </track>
+    <track>
+      <title>Armageddon</title>
+      <creator>The Cape Kennedy Construction Company</creator>
+    </track>
+    <track>
+      <title>I'm You Witchdoctor</title>
+      <creator>John Mayall and the Bluesbreakers</creator>
+    </track>
+    <track>
+      <title>H-O-P-P-Why?</title>
+      <creator>Hapshash And The Coloured Coat</creator>
+    </track>
+    <track>
+      <title>You Keep Me Hangin' On</title>
+      <creator>The Tea Company</creator>
+    </track>
+    <track>
+      <title>Candy Man</title>
+      <creator>The Hard Times</creator>
+    </track>
+    <track>
+      <title>Rainy Day Mushroom Pillow</title>
+      <creator>The Strawberry Alarm Clock</creator>
+    </track>
+    <track>
+      <title>Three Sisters</title>
+      <creator>Affinity</creator>
+    </track>
+    <track>
+      <title>I'm Gonna Love You Too</title>
+      <creator>Thirteenth Floor Elevators</creator>
+    </track>
+    <track>
+      <title>The Sky Turns Red</title>
+      <creator>Rotomagus</creator>
+    </track>
+    <track>
+      <title>Adieu Kathy</title>
+      <creator>William Sheller</creator>
+    </track>
+    <track>
+      <title>Coming Down</title>
+      <creator>The United States Of America</creator>
+    </track>
+    <track>
+      <title>I See You</title>
+      <creator>Pretty Things</creator>
+    </track>
+    <track>
+      <title>If I Don't</title>
+      <creator>Tasmanians</creator>
+    </track>
+    <track>
+      <title>Blue Shoes</title>
+      <creator>The News</creator>
+    </track>
+    <track>
+      <title>Dominoes [Take 3]</title>
+      <creator>Syd Barrett</creator>
+    </track>
+    <track>
+      <title>King Of The Rumbling Spires</title>
+      <creator>Tyrannosaurus Rex</creator>
+    </track>
+    <track>
+      <title>Theme From It's Happening</title>
+      <creator>Paul Revere And The Raiders featuring Mark Lindsay</creator>
+    </track>
+    <track>
+      <title>Jelly Roll Gum Drop</title>
+      <creator>Ruben And The Jets</creator>
+    </track>
+    <track>
+      <title>Living A Lie</title>
+      <creator>Yellow</creator>
+    </track>
+    <track>
+      <title>Set The Controls For The Heart Of The Sun</title>
+      <creator>Pink Floyd</creator>
+    </track>
+    <track>
+      <title>Hey You</title>
+      <creator>Rainbow Ffolly</creator>
+    </track>
+    <track>
+      <title>The Penguin Break Down</title>
+      <creator>L. J. Reynolds &amp; the Chocolate Syrup</creator>
+      <album>L. J. Reynolds</album>
+    </track>
+    <track>
+      <title>Beat N° 3</title>
+      <creator>Musiche Originali Di Ennio Morricone</creator>
+    </track>
+    <track>
+      <title>Cheap Thrills</title>
+      <creator>The Mothers Of Invention</creator>
+    </track>
+    <track>
+      <title>Codine</title>
+      <creator>The Quicksilver Messenger Service</creator>
+    </track>
+    <track>
+      <title>Make Love, Not War</title>
+      <creator>The Tea Company</creator>
+    </track>
+    <track>
+      <title>Got Her Letter This Morning</title>
+      <creator>Lightnin' Hopkins</creator>
+    </track>
+    <track>
+      <title>Sons Of Belial</title>
+      <creator>Poe</creator>
+    </track>
+    <track>
+      <title>Caledonia</title>
+      <creator>Cromagnon</creator>
+    </track>
+    <track>
+      <title>Don't You Know What I Mean?</title>
+      <creator>The Koala</creator>
+    </track>
+    <track>
+      <title>Gypsy Eyes</title>
+      <creator>United Travel Service</creator>
+    </track>
+    <track>
+      <title>Stop Your Messin' Around</title>
+      <creator>The Whatt Four</creator>
+    </track>
+    <track>
+      <title>Exile</title>
+      <creator>SRC</creator>
+    </track>
+    <track>
+      <title>Have It - Or Grab It - Or Go</title>
+      <creator>Gershon Kingsley</creator>
+    </track>
+    <track>
+      <title>Would You Like To Go</title>
+      <creator>Michele</creator>
+    </track>
+    <track>
+      <title>Effervescing Elephant</title>
+      <creator>Syd Barrett</creator>
+    </track>
+    <track>
+      <title>All I Dream</title>
+      <creator>Estelle Levitt</creator>
+    </track>
+    <track>
+      <title>My Mirage</title>
+      <creator>Iron Butterfly</creator>
+    </track>
+    <track>
+      <title>Section 43</title>
+      <creator>country joe And The Fish</creator>
+    </track>
+    <track>
+      <title>The View From Ward 3</title>
+      <creator>Hearts And Flowers</creator>
+    </track>
+    <track>
+      <title>Let There Be More Light</title>
+      <creator>Pink Floyd</creator>
+    </track>
+    <track>
+      <title>Two Fingers Pointing On You</title>
+      <creator>The Seeds</creator>
+    </track>
+    <track>
+      <title>Later That Night</title>
+      <creator>The Mothers Of Invention</creator>
+    </track>
+    <track>
+      <title>Up The Wooden Hills</title>
+      <creator>Small Faces</creator>
+    </track>
+    <track>
+      <title>Change Is Now</title>
+      <creator>Byrds</creator>
+      <album>Where the Action Is! Los Angeles Nuggets 1965-1968</album>
+    </track>
+    <track>
+      <title>May Four</title>
+      <creator>G.F. Fitz-Gerald</creator>
+    </track>
+    <track>
+      <title>Psych-out Sanctorum</title>
+      <creator>The Storybook</creator>
+    </track>
+    <track>
+      <title>Often I Wonder</title>
+      <creator>The Spike-Drivers</creator>
+    </track>
+    <track>
+      <title>Ritual #1</title>
+      <creator>The West Coast Pop Art Experimental Band Vol.3</creator>
+    </track>
+    <track>
+      <title>The Visitation</title>
+      <creator>White Noise</creator>
+    </track>
+    <track>
+      <title>Poppa Duke Tyler</title>
+      <creator>The Koala</creator>
+    </track>
+    <track>
+      <title>5th Movement: Pre-Dawn Retrospective Chant</title>
+      <creator>The Eclectic Mouse</creator>
     </track>
     <track>
       <title>Psyché Rock (outro)</title>
@@ -1182,350 +1572,9 @@
       <album>Too Fortiche / PsychÃ© Rock / Teen Tonic â¢ Jericho Jerk</album>
     </track>
     <track>
-      <title>Morning Sun Flower</title>
-      <creator>The Dirty Filthy Mud</creator>
-    </track>
-    <track>
-      <title>Winter Boy</title>
-      <creator>Yankee Dollar</creator>
-    </track>
-    <track>
-      <title>Kick Out The Jams</title>
-      <creator>MC5</creator>
-    </track>
-    <track>
-      <title>Once Upon A Taste</title>
-      <creator>The Omen</creator>
-    </track>
-    <track>
-      <title>Terrapin</title>
-      <creator>Syd Barrett</creator>
-    </track>
-    <track>
-      <title>Yesterday's Roads</title>
-      <creator>Appaloosa</creator>
-    </track>
-    <track>
-      <title>No Reason</title>
-      <creator>Shere Khan</creator>
-    </track>
-    <track>
-      <title>Mr. Man</title>
-      <creator>The Fort Mudge Memorial Dump</creator>
-    </track>
-    <track>
-      <title>Mother Nature</title>
-      <creator>The Raves</creator>
-    </track>
-    <track>
-      <title>I'm Hiding My Nightingale</title>
-      <creator>Irmin Schmidt, Gesang: Margareta Juvan</creator>
-    </track>
-    <track>
-      <title>Moonlight Drive</title>
-      <creator>The Doors</creator>
-    </track>
-    <track>
-      <title>Airplane Song</title>
-      <creator>George Kerr</creator>
-      <album>Northern Soul Fever, Volume One</album>
-    </track>
-    <track>
-      <title>I Am And So Are You</title>
-      <creator>Affinity</creator>
-    </track>
-    <track>
-      <title>Come Through</title>
-      <creator>Endle St. Cloud</creator>
-    </track>
-    <track>
-      <title>Vile Vile Grass</title>
-      <creator>The Red Crayola</creator>
-    </track>
-    <track>
-      <title>Chain Smokin'</title>
-      <creator>Bob Seger and the Last Heard</creator>
-    </track>
-    <track>
-      <title>Kaleidoscope</title>
-      <creator>Peter Pan &amp; The Good Fairies</creator>
-    </track>
-    <track>
-      <title>Say Hay Ha Ha</title>
-      <creator>The Naturals</creator>
-    </track>
-    <track>
-      <title>The First Step On The Moon</title>
-      <creator>The Cape Kennedy Construction Company</creator>
-    </track>
-    <track>
-      <title>My Cup Is Full</title>
-      <creator>Disciples of Shaftesbury</creator>
-    </track>
-    <track>
-      <title>Sunshine World</title>
-      <creator>Cosmic Brotherhood</creator>
-      <album>Sunshine World b/w Yentra II</album>
-    </track>
-    <track>
-      <title>'Before You Accuse Me'</title>
-      <creator>The Thirteenth Floor Elevators</creator>
-    </track>
-    <track>
-      <title>Neve Calda</title>
-      <creator>Il Balletto Di Bronzo</creator>
-    </track>
-    <track>
-      <title>Days Of My Years</title>
-      <creator>The Traveling Salesmen</creator>
-    </track>
-    <track>
-      <title>Morning Sun</title>
-      <creator>The Litter</creator>
-    </track>
-    <track>
-      <title>Gospel Zone</title>
-      <creator>The Shadows Of Knight</creator>
-    </track>
-    <track>
-      <title>Cat Black (the wizard's hat)</title>
-      <creator>Tyrannosaurus Rex</creator>
-    </track>
-    <track>
-      <title>Come Together</title>
-      <creator>MC5</creator>
-    </track>
-    <track>
-      <title>High Coin</title>
-      <creator>Rick Jarrard</creator>
-    </track>
-    <track>
-      <title>Gigolo Aunt</title>
-      <creator>Syd Barrett</creator>
-    </track>
-    <track>
-      <title>Sitting in My Class (Instr.)</title>
-      <creator>Ronnie McNeir</creator>
-      <album>The Northern Soul Story 10 (Instrumentals)</album>
-    </track>
-    <track>
-      <title>What Good Is Spring</title>
-      <creator>The Fort Mudge Memorial Dump</creator>
-    </track>
-    <track>
-      <title>Come And Have Some Tea With Me</title>
-      <creator>The Tea Company</creator>
-    </track>
-    <track>
-      <title>They Brought Sadness</title>
-      <creator>Mad River</creator>
-    </track>
-    <track>
-      <title>Pali Gap</title>
-      <creator>Jimi Hendrix</creator>
-    </track>
-    <track>
-      <title>Pink Stainless Tail</title>
-      <creator>The Red Crayola</creator>
-    </track>
-    <track>
-      <title>Heavy Music (Part 2)</title>
-      <creator>Bob Seger and the Last Heard</creator>
-    </track>
-    <track>
-      <title>I've Got You On My Mind</title>
-      <creator>People</creator>
-    </track>
-    <track>
-      <title>Hard Coming Love</title>
-      <creator>The United States Of America</creator>
-      <album>The United States Of America</album>
-    </track>
-    <track>
-      <title>Maiden In The East</title>
-      <creator>The Naturals</creator>
-    </track>
-    <track>
-      <title>Incantesimo</title>
-      <creator>Il Balletto Di Bronzo</creator>
-    </track>
-    <track>
-      <title>5th Movement: Pre-Dawn Retrospective Chant</title>
-      <creator>The Eclectic Mouse</creator>
-    </track>
-    <track>
-      <title>Sexy Sadie</title>
-      <creator>Ramsey Lewis</creator>
-    </track>
-    <track>
-      <title>No Matter What Shape</title>
-      <creator>The T-Bones</creator>
-      <album>AM Gold: Mid '60s Classics</album>
-    </track>
-    <track>
-      <title>Voyage to Nebadon</title>
-      <creator>Pataphysician Orchestra</creator>
-      <album>Dreaming the Magic of Your Maya / Voyage to Nebadon</album>
-    </track>
-    <track>
-      <title>Jola Fran Ingbo</title>
-      <creator>Joakim Skogsberg</creator>
-      <album>Jola Rota</album>
-    </track>
-    <track>
-      <title>Dawn, Running Home</title>
-      <creator>Six Organs of Admittance</creator>
-      <album>Asleep on the Floodplain</album>
-    </track>
-    <track>
-      <title>Ode to Goliards</title>
-      <creator>Fursaxa</creator>
-      <album>Mycorrhizae Realm</album>
-    </track>
-    <track>
-      <title>Luireach Bhride</title>
-      <creator>Landless</creator>
-      <album>Luireach</album>
-    </track>
-    <track>
-      <title>With Words &amp; Cake</title>
-      <creator>Faun Fables</creator>
-      <album>A Table Forgotten</album>
-    </track>
-    <track>
-      <title>Khar Shabi</title>
-      <creator>Flaming Fire</creator>
-      <album>When the High Bell Rings</album>
-    </track>
-    <track>
-      <title>A Single Green Strand Emerges</title>
-      <creator>Mt Fog</creator>
-      <album>Every Stone Is Green</album>
-    </track>
-    <track>
-      <title>Ouroboros</title>
-      <creator>Die Wilde Jagd</creator>
-      <album>Ophio</album>
-    </track>
-    <track>
-      <title>Heatherwood</title>
-      <creator>Deerhunter</creator>
-      <album>Cryptograms</album>
-    </track>
-    <track>
-      <title>Last Year</title>
-      <creator>Best Coast</creator>
-      <album>The Only Place</album>
-    </track>
-    <track>
-      <title>Feel</title>
-      <creator>Afrikan Sciences</creator>
-      <album>Circuitous</album>
-    </track>
-    <track>
-      <title>Resolution Each and Every</title>
-      <creator>Alexander Hawkins with Rhodri Davies, Hamid Drake, Nicole Mitchell, Matthew Wright</creator>
-      <album>No Nation But Imagination</album>
-    </track>
-    <track>
-      <title>Marsala</title>
-      <creator>BCUC</creator>
-      <album>The Road is Never Easy</album>
-    </track>
-    <track>
-      <title>Black Box</title>
-      <creator>Automatic</creator>
-      <album>Is It Now?</album>
-    </track>
-    <track>
-      <title>Exot</title>
-      <creator>Karl Hector &amp; The Malcouns</creator>
-      <album>Yolek</album>
-    </track>
-    <track>
-      <title>87BPM</title>
-      <creator>Alan &amp; Jan</creator>
-      <album>Take Me, I'm Yours</album>
-    </track>
-    <track>
-      <title>Rah (feat. Zoë Modiga)</title>
-      <creator>Desire Marea</creator>
-      <album>On the Romance of Being</album>
-    </track>
-    <track>
-      <title>I am (bells)</title>
-      <creator>Ben Lamar Gay</creator>
-      <album>Yowzers</album>
-    </track>
-    <track>
-      <title>You’re Starting Too Fast</title>
-      <creator>Johnny Pate</creator>
-      <album>Outrageous</album>
-    </track>
-    <track>
-      <title>Smiling Faces Sometimes</title>
-      <creator>Charles Kynard</creator>
-      <album>Woga</album>
-    </track>
-    <track>
-      <title>Since I Met You Baby</title>
-      <creator>Solomon Burke</creator>
-      <album>The Soul of Memphis Boys</album>
-    </track>
-    <track>
-      <title>Nocturnes: I. Nuages. Modere - Un peu anime</title>
-      <creator>Claude Debussy (composer) / New York Philharmonic / Leonard Bernstein (conductor)</creator>
-      <album>Debussy: La Mer • Nocturnes • Jeux • Prelude A L’Aprés-Midi D’Un Faune</album>
-    </track>
-    <track>
-      <title>The Stampede for Water</title>
-      <creator>John Ireland (composer) / Royal Ballet Sinfonia / Kenneth Alwyn (conductor)</creator>
-      <album>The Ladykillers: Music From Those Glorious Ealing Films</album>
-    </track>
-    <track>
-      <title>Main Title (Love at 20: Antoine and Colette)</title>
-      <creator>Georges Delerue</creator>
-      <album>Music from the Films of Francois Truffaut</album>
-    </track>
-    <track>
-      <title>Religion</title>
-      <creator>Philip Glass</creator>
-      <album>Naqoyqatsi</album>
-    </track>
-    <track>
-      <title>2M2/3M1/4M2/4M3 (The Victim)</title>
-      <creator>Roy Budd</creator>
-      <album>Coma / Westworld</album>
-    </track>
-    <track>
-      <title>De Usuahia a la Quiaca</title>
-      <creator>Gustavo Santaolalla</creator>
-      <album>The Motorcycle Diaries</album>
-    </track>
-    <track>
-      <title>Sibili</title>
-      <creator>Ennio Morricone</creator>
-      <album>Macchie Solari</album>
-    </track>
-    <track>
-      <title>La ragazza dalle mani di corallo seq. 1</title>
-      <creator>Roberto Pregadio</creator>
-      <album>Cinecocktail: The 2nd Chance</album>
-    </track>
-    <track>
-      <title>Aria, Terra, Acqua E Fuoco</title>
-      <creator>Maria Monti</creator>
-      <album>Il Bestiario</album>
-    </track>
-    <track>
-      <title>Apples and Pears</title>
-      <creator>Rosalie Sorrels</creator>
-      <album>What Does It Mean To Love?</album>
-    </track>
-    <track>
-      <title>The Boxer</title>
-      <creator>Simon &amp; Garfunkel</creator>
-      <album>The Essential Simon &amp; Garfunkel</album>
+      <title>Soulful Jerk</title>
+      <creator>Ramblers</creator>
+      <album>Northern Soul Fever 2b</album>
     </track>
   </trackList>
 </playlist>
