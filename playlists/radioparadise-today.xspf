@@ -3,43 +3,468 @@
   <info>https://radioparadise.com/</info>
   <creator>radioparadise.com</creator>
   <image>https://jherskowitz.github.io/spinbin/logos/radioparadise.svg</image>
-  <date>2026-12-10T00:31:29+00:00</date>
+  <date>2026-12-11T02:59:47+00:00</date>
   <trackList>
     <track>
-      <title>Lydia</title>
-      <creator>Slaid Cleaves</creator>
-      <image>https://img.radioparadise.com/covers/l/29530.jpg</image>
-      <album>Broke Down</album>
+      <title>By This River</title>
+      <creator>Brian Eno</creator>
+      <image>https://img.radioparadise.com/covers/l/10686.jpg</image>
+      <album>Before and After Science</album>
     </track>
     <track>
-      <title>Car Wheels on a Gravel Road</title>
-      <creator>Lucinda Williams</creator>
-      <image>https://img.radioparadise.com/covers/l/10440.jpg</image>
-      <album>Car Wheels on a Gravel Road</album>
+      <title>Aid Dealer (w/ Soweto Kinch)</title>
+      <creator>Coldcut</creator>
+      <image>https://img.radioparadise.com/covers/l/23484.jpg</image>
     </track>
     <track>
-      <title>BAILE INoLVIDABLE</title>
-      <creator>Bad Bunny</creator>
-      <image>https://img.radioparadise.com/covers/l/20004.jpg</image>
-      <album>DeBÍ TiRAR MáS FOToS</album>
+      <title>Ovule (feat. Shygirl) - Sega Bodega Remix</title>
+      <creator>Björk</creator>
+      <image>https://img.radioparadise.com/covers/l/31142.jpg</image>
+      <album>Ovule (feat. Shygirl) [Sega Bodega Remix]</album>
     </track>
     <track>
-      <title>Street Fighting Man</title>
-      <creator>The Rolling Stones</creator>
-      <image>https://img.radioparadise.com/covers/l/12432.jpg</image>
-      <album>Beggars Banquet</album>
+      <title>The Fly</title>
+      <creator>U2</creator>
+      <image>https://img.radioparadise.com/covers/l/6897.jpg</image>
+      <album>Achtung Baby</album>
     </track>
     <track>
-      <title>Lost In U</title>
-      <creator>Grimm Lynn</creator>
-      <image>https://img.radioparadise.com/covers/l/29085.jpg</image>
-      <album>Fire&amp;Smoke</album>
+      <title>Driftin' Way of Life</title>
+      <creator>Jerry Jeff Walker</creator>
+      <image>https://img.radioparadise.com/covers/l/21260.jpg</image>
+      <album>Gypsy Songman</album>
     </track>
     <track>
-      <title>her name (w/ Cheyanne, Omido)</title>
-      <creator>Beneld</creator>
-      <image>https://img.radioparadise.com/covers/l/31325.jpg</image>
-      <album>her name</album>
+      <title>Sky Blue Sky</title>
+      <creator>Wilco</creator>
+      <image>https://img.radioparadise.com/covers/l/7986.jpg</image>
+      <album>Sky Blue Sky</album>
+    </track>
+    <track>
+      <title>Commercialization</title>
+      <creator>Jimmy Cliff</creator>
+      <image>https://img.radioparadise.com/covers/l/25620.jpg</image>
+      <album>Unlimited</album>
+    </track>
+    <track>
+      <title>King Porter Stomp</title>
+      <creator>Air (Jazz)</creator>
+      <image>https://img.radioparadise.com/covers/l/23368.jpg</image>
+      <album>Air Lore</album>
+    </track>
+    <track>
+      <title>Prelude to Cello Suite #1 (JS Bach)</title>
+      <creator>Michael Hedges</creator>
+      <image>https://img.radioparadise.com/covers/l/8618.jpg</image>
+      <album>A Winter's Solstice II</album>
+    </track>
+    <track>
+      <title>Mexico</title>
+      <creator>Jump, Little Children</creator>
+      <image>https://img.radioparadise.com/covers/l/7979.jpg</image>
+      <album>Between the Dim and the Dark</album>
+    </track>
+    <track>
+      <title>The Magnificent Seven</title>
+      <creator>The Clash</creator>
+      <image>https://img.radioparadise.com/covers/l/7050.jpg</image>
+      <album>Sandinista!</album>
+    </track>
+    <track>
+      <title>Self</title>
+      <creator>Steven Wilson</creator>
+      <image>https://img.radioparadise.com/covers/l/18088.jpg</image>
+      <album>The Future Bites</album>
+    </track>
+    <track>
+      <title>I Need You</title>
+      <creator>Alicia Keys</creator>
+      <image>https://img.radioparadise.com/covers/l/27940.jpg</image>
+      <album>As I Am</album>
+    </track>
+    <track>
+      <title>Project</title>
+      <creator>Meghan Patrick</creator>
+      <image>https://img.radioparadise.com/covers/l/26870.jpg</image>
+      <album>Golden Child (The Final Chapter)</album>
+    </track>
+    <track>
+      <title>Dream</title>
+      <creator>Niko Rubio</creator>
+      <image>https://img.radioparadise.com/covers/l/33189.jpg</image>
+      <album>dream</album>
+    </track>
+    <track>
+      <title>SS</title>
+      <creator>賽</creator>
+      <image>https://img.radioparadise.com/covers/l/27271.jpg</image>
+      <album>Lims</album>
+    </track>
+    <track>
+      <title>Waterworld</title>
+      <creator>Handsome Boy Modeling School</creator>
+      <image>https://img.radioparadise.com/covers/l/23528.jpg</image>
+      <album>So...How's Your Girl?</album>
+    </track>
+    <track>
+      <title>I Want It All</title>
+      <creator>Arctic Monkeys</creator>
+      <image>https://img.radioparadise.com/covers/l/12744.jpg</image>
+      <album>AM</album>
+    </track>
+    <track>
+      <title>For Aziz</title>
+      <creator>Balimaya Project</creator>
+      <image>https://img.radioparadise.com/covers/l/23709.jpg</image>
+      <album>When The Dust Settles</album>
+    </track>
+    <track>
+      <title>The Curse</title>
+      <creator>Josh Ritter</creator>
+      <image>https://img.radioparadise.com/covers/l/9069.jpg</image>
+      <album>So Runs the World Away</album>
+    </track>
+    <track>
+      <title>Henry, come on</title>
+      <creator>Lana Del Rey</creator>
+      <image>https://img.radioparadise.com/covers/l/21924.jpg</image>
+      <album>Henry, come on</album>
+    </track>
+    <track>
+      <title>Messier 60</title>
+      <creator>Rule 42</creator>
+      <image>https://img.radioparadise.com/covers/l/19565.jpg</image>
+      <album>Ambient Explorations 09</album>
+    </track>
+    <track>
+      <title>Warm Weather - 12" Version</title>
+      <creator>Pieces Of A Dream</creator>
+      <image>https://img.radioparadise.com/covers/l/27625.jpg</image>
+      <album>Pieces Of A Dream</album>
+    </track>
+    <track>
+      <title>Moan - Trentemøller Remix</title>
+      <creator>Trentemøller</creator>
+      <image>https://img.radioparadise.com/covers/l/25654.jpg</image>
+      <album>Moan</album>
+    </track>
+    <track>
+      <title>Nothin' But You</title>
+      <creator>Greg Trooper</creator>
+      <image>https://img.radioparadise.com/covers/l/22438.jpg</image>
+      <album>Straight Down Rain</album>
+    </track>
+    <track>
+      <title>Highway Queen</title>
+      <creator>Mt. Joy</creator>
+      <image>https://img.radioparadise.com/covers/l/22788.jpg</image>
+      <album>Hope We Have Fun</album>
+    </track>
+    <track>
+      <title>Safe From Harm</title>
+      <creator>Massive Attack</creator>
+      <image>https://img.radioparadise.com/covers/l/6974.jpg</image>
+      <album>Blue Lines</album>
+    </track>
+    <track>
+      <title>Coronus, the Terminator</title>
+      <creator>Flying Lotus</creator>
+      <image>https://img.radioparadise.com/covers/l/25541.jpg</image>
+      <album>You're Dead!</album>
+    </track>
+    <track>
+      <title>African Velvet</title>
+      <creator>Air</creator>
+      <image>https://img.radioparadise.com/covers/l/12709.jpg</image>
+      <album>Love 2</album>
+    </track>
+    <track>
+      <title>Runnin in 7's (For Big Chief Donald Harrison Sr)</title>
+      <creator>Christian Scott</creator>
+      <image>https://img.radioparadise.com/covers/l/20808.jpg</image>
+      <album>Stretch Music</album>
+    </track>
+    <track>
+      <title>Have You Ever Seen the Rain?</title>
+      <creator>Creedence Clearwater Revival</creator>
+      <image>https://img.radioparadise.com/covers/l/19956.jpg</image>
+      <album>Pendulum</album>
+    </track>
+    <track>
+      <title>Make a Smile for Me</title>
+      <creator>Bill Withers</creator>
+      <image>https://img.radioparadise.com/covers/l/31829.jpg</image>
+      <album>'Justments</album>
+    </track>
+    <track>
+      <title>Come A Little Closer</title>
+      <creator>Big Sugar</creator>
+      <image>https://img.radioparadise.com/covers/l/9628.jpg</image>
+      <album>Revolution Per Minute</album>
+    </track>
+    <track>
+      <title>Smokin' 100's Alone</title>
+      <creator>The Bottle Rockets</creator>
+      <image>https://img.radioparadise.com/covers/l/22615.jpg</image>
+      <album>24 Hours A Day</album>
+    </track>
+    <track>
+      <title>Talk of the Town (w/ Sammy Virji &amp; Reggie)</title>
+      <creator>Fred again..</creator>
+      <image>https://img.radioparadise.com/covers/l/25990.jpg</image>
+      <album>USB</album>
+    </track>
+    <track>
+      <title>Healer</title>
+      <creator>D'Leesa</creator>
+      <image>https://img.radioparadise.com/covers/l/29923.jpg</image>
+      <album>Healer</album>
+    </track>
+    <track>
+      <title>Shanti</title>
+      <creator>Béla Fleck</creator>
+      <image>https://img.radioparadise.com/covers/l/11751.jpg</image>
+      <album>Left of Cool</album>
+    </track>
+    <track>
+      <title>She Talks to Angels</title>
+      <creator>The Black Crowes</creator>
+      <image>https://img.radioparadise.com/covers/l/11726.jpg</image>
+      <album>Shake Your Money Maker</album>
+    </track>
+    <track>
+      <title>LDN</title>
+      <creator>Alexander Flood</creator>
+      <image>https://img.radioparadise.com/covers/l/20895.jpg</image>
+      <album>The Space Between</album>
+    </track>
+    <track>
+      <title>Pressure (w/ Lo Artiz, Julia Zivic)</title>
+      <creator>CARRTOONS</creator>
+      <image>https://img.radioparadise.com/covers/l/25465.jpg</image>
+      <album>Homegrown</album>
+    </track>
+    <track>
+      <title>Good Song</title>
+      <creator>Blur</creator>
+      <image>https://img.radioparadise.com/covers/l/10296.jpg</image>
+      <album>Think Tank</album>
+    </track>
+    <track>
+      <title>Drum Song</title>
+      <creator>Jackie Mittoo</creator>
+      <image>https://img.radioparadise.com/covers/l/21075.jpg</image>
+      <album>Drum Song</album>
+    </track>
+    <track>
+      <title>Janakita Kirakita</title>
+      <creator>Jangus Kangus</creator>
+      <image>https://img.radioparadise.com/covers/l/22772.jpg</image>
+      <album>Fortune Cookie</album>
+    </track>
+    <track>
+      <title>I Won't Back Down</title>
+      <creator>The Mighty Rootsmen</creator>
+      <image>https://img.radioparadise.com/covers/l/22600.jpg</image>
+      <album>The Mighty Rootsmen, Toots &amp; The Maytals, Gregory Isaacs &amp; Mykal Rose</album>
+    </track>
+    <track>
+      <title>When I First Met You</title>
+      <creator>DJ Madd</creator>
+      <image>https://img.radioparadise.com/covers/l/25560.jpg</image>
+      <album>When I First Met You EP</album>
+    </track>
+    <track>
+      <title>Bir (w/ Heem, Mauricesax)</title>
+      <creator>Yeet Bey</creator>
+      <image>https://img.radioparadise.com/covers/l/24886.jpg</image>
+      <album>Bir</album>
+    </track>
+    <track>
+      <title>Lend Me A Hand</title>
+      <creator>The String Cheese Incident</creator>
+      <image>https://img.radioparadise.com/covers/l/21063.jpg</image>
+      <album>Lend Me A Hand</album>
+    </track>
+    <track>
+      <title>Neighbors Blues</title>
+      <creator>Jack White</creator>
+      <image>https://img.radioparadise.com/covers/l/29738.jpg</image>
+      <album>Frozen Charlotte</album>
+    </track>
+    <track>
+      <title>Eye Mo K</title>
+      <creator>Kaidi Tatham</creator>
+      <image>https://img.radioparadise.com/covers/l/29310.jpg</image>
+      <album>Sankofa Season</album>
+    </track>
+    <track>
+      <title>Hubris</title>
+      <creator>Sevdaliza</creator>
+      <image>https://img.radioparadise.com/covers/l/30465.jpg</image>
+      <album>Ison</album>
+    </track>
+    <track>
+      <title>Lucky Number</title>
+      <creator>Kula Shaker</creator>
+      <image>https://img.radioparadise.com/covers/l/27011.jpg</image>
+      <album>Wormslayer</album>
+    </track>
+    <track>
+      <title>Fast Car</title>
+      <creator>Tracy Chapman</creator>
+      <image>https://img.radioparadise.com/covers/l/8826.jpg</image>
+      <album>Tracy Chapman</album>
+    </track>
+    <track>
+      <title>If I Had a Heart</title>
+      <creator>Fever Ray</creator>
+      <image>https://img.radioparadise.com/covers/l/11686.jpg</image>
+      <album>Fever Ray</album>
+    </track>
+    <track>
+      <title>The Sinking Village</title>
+      <creator>Carnivorous Plant Society</creator>
+      <image>https://img.radioparadise.com/covers/l/24017.jpg</image>
+      <album>The Lizard</album>
+    </track>
+    <track>
+      <title>Bullet the Blue Sky</title>
+      <creator>Vieux Farka Touré</creator>
+      <image>https://img.radioparadise.com/covers/l/11451.jpg</image>
+      <album>In the Name of Love: Africa Celebrates U2</album>
+    </track>
+    <track>
+      <title>Canyon Walls</title>
+      <creator>Magoo</creator>
+      <image>https://img.radioparadise.com/covers/l/26970.jpg</image>
+      <album>Magoo The EP, Vol. 2</album>
+    </track>
+    <track>
+      <title>Get to You (w/ Supertask)</title>
+      <creator>Saint Sinner</creator>
+      <image>https://img.radioparadise.com/covers/l/25542.jpg</image>
+      <album>Get to You</album>
+    </track>
+    <track>
+      <title>Wanderluster</title>
+      <creator>Band of Skulls</creator>
+      <image>https://img.radioparadise.com/covers/l/10696.jpg</image>
+      <album>Sweet Sour</album>
+    </track>
+    <track>
+      <title>Sex Appeal (w/ dacold)</title>
+      <creator>Alicœurbrisé</creator>
+      <image>https://img.radioparadise.com/covers/l/31002.jpg</image>
+      <album>Sex Appeal</album>
+    </track>
+    <track>
+      <title>Fly Me to the Moon</title>
+      <creator>Diana Krall</creator>
+      <image>https://img.radioparadise.com/covers/l/18036.jpg</image>
+      <album>Live In Paris</album>
+    </track>
+    <track>
+      <title>In Appreciation of Chico Hamilton’s Vast Influence on the West Coast Sound (feat. Nate Mercereau)</title>
+      <creator>Carlos Niño</creator>
+      <image>https://img.radioparadise.com/covers/l/21754.jpg</image>
+      <album>Placenta</album>
+    </track>
+    <track>
+      <title>Little Drop of Poison</title>
+      <creator>Tom Waits</creator>
+      <image>https://img.radioparadise.com/covers/l/6889.jpg</image>
+      <album>Orphans</album>
+    </track>
+    <track>
+      <title>my love</title>
+      <creator>mou</creator>
+      <image>https://img.radioparadise.com/covers/l/20017.jpg</image>
+      <album>Gas It Up</album>
+    </track>
+    <track>
+      <title>Cross My Mind</title>
+      <creator>Jill Scott</creator>
+      <image>https://img.radioparadise.com/covers/l/28820.jpg</image>
+      <album>Beautifully Human: Words and Sounds Vol. 2</album>
+    </track>
+    <track>
+      <title>American Dream</title>
+      <creator>Hayes Carll</creator>
+      <image>https://img.radioparadise.com/covers/l/21477.jpg</image>
+      <album>What It Is</album>
+    </track>
+    <track>
+      <title>Abell 39</title>
+      <creator>Rule 42</creator>
+      <image>https://img.radioparadise.com/covers/l/19350.jpg</image>
+      <album>Ambient Explorations 07</album>
+    </track>
+    <track>
+      <title>Wittgenstein's Arm</title>
+      <creator>Neil Halstead</creator>
+      <image>https://img.radioparadise.com/covers/l/6961.jpg</image>
+      <album>Palindrome Hunches / Tour EP</album>
+    </track>
+    <track>
+      <title>Jasmine - Demo</title>
+      <creator>Jai Paul</creator>
+      <image>https://img.radioparadise.com/covers/l/28790.jpg</image>
+      <album>Leak 04-13 (Bait Ones)</album>
+    </track>
+    <track>
+      <title>Barra Barra</title>
+      <creator>Rachid Taha</creator>
+      <image>https://img.radioparadise.com/covers/l/13254.jpg</image>
+      <album>Made In Medina</album>
+    </track>
+    <track>
+      <title>Copperline</title>
+      <creator>James Taylor</creator>
+      <image>https://img.radioparadise.com/covers/l/10103.jpg</image>
+      <album>New Moon Shine</album>
+    </track>
+    <track>
+      <title>Freewill</title>
+      <creator>Rush</creator>
+      <image>https://img.radioparadise.com/covers/l/17876.jpg</image>
+      <album>Permanent Waves</album>
+    </track>
+    <track>
+      <title>Jackie Cane</title>
+      <creator>Hooverphonic</creator>
+      <image>https://img.radioparadise.com/covers/l/12009.jpg</image>
+      <album>The Magnificent Tree</album>
+    </track>
+    <track>
+      <title>Nakamarra (w/ Q-Tip)</title>
+      <creator>Hiatus Kaiyote</creator>
+      <image>https://img.radioparadise.com/covers/l/31401.jpg</image>
+      <album>Tawk Tomahawk</album>
+    </track>
+    <track>
+      <title>Yeke Yeke (Afro Acid Remix)</title>
+      <creator>Mory Kanté</creator>
+      <image>https://img.radioparadise.com/covers/l/17587.jpg</image>
+      <album>Afro Acid 12-inch</album>
+    </track>
+    <track>
+      <title>Sage</title>
+      <creator>Ill Considered</creator>
+      <image>https://img.radioparadise.com/covers/l/23353.jpg</image>
+      <album>Balm</album>
+    </track>
+    <track>
+      <title>Lonely Soul</title>
+      <creator>Richard Ashcroft</creator>
+      <image>https://img.radioparadise.com/covers/l/25510.jpg</image>
+      <album>Endtroducing.....</album>
+    </track>
+    <track>
+      <title>Graceland</title>
+      <creator>X-Rated Cowboys</creator>
+      <image>https://img.radioparadise.com/covers/l/33996.jpg</image>
+      <album>Hang ‘em Higher</album>
     </track>
     <track>
       <title>Slow Sun (w/ Richard Houghten)</title>
@@ -48,490 +473,64 @@
       <album>Slow Sun - Single</album>
     </track>
     <track>
-      <title>Deflated and Discombobulated</title>
-      <creator>Gaudi</creator>
-      <image>https://img.radioparadise.com/covers/l/26741.jpg</image>
-      <album>Jazz Gone Dub</album>
+      <title>Show Me (w/ Galimatias)</title>
+      <creator>Alina Baraz</creator>
+      <image>https://img.radioparadise.com/covers/l/29380.jpg</image>
+      <album>Urban Flora</album>
     </track>
     <track>
-      <title>I'll Be Here In the Morning</title>
-      <creator>Townes Van Zandt</creator>
-      <image>https://img.radioparadise.com/covers/l/11243.jpg</image>
-      <album>Townes Van Zandt</album>
+      <title>Along the Malecon</title>
+      <creator>Adam O'Farrill</creator>
+      <image>https://img.radioparadise.com/covers/l/26835.jpg</image>
+      <album>Sea Triptych</album>
     </track>
     <track>
-      <title>Cut Across Shorty</title>
-      <creator>Rod Stewart</creator>
-      <image>https://img.radioparadise.com/covers/l/12338.jpg</image>
-      <album>Gasoline Alley</album>
+      <title>Tiny Raisin</title>
+      <creator>Suki Waterhouse</creator>
+      <image>https://img.radioparadise.com/covers/l/28412.jpg</image>
+      <album>Loveland</album>
     </track>
     <track>
-      <title>Shelter</title>
-      <creator>The XX</creator>
-      <image>https://img.radioparadise.com/covers/l/25561.jpg</image>
-      <album>xx</album>
+      <title>I Will Not Take These Things For Granted</title>
+      <creator>Toad The Wet Sprocket</creator>
+      <image>https://img.radioparadise.com/covers/l/12570.jpg</image>
+      <album>Fear</album>
     </track>
     <track>
-      <title>Ballad Of An Unknown</title>
-      <creator>The Cactus Blossoms</creator>
-      <image>https://img.radioparadise.com/covers/l/18376.jpg</image>
-      <album>One Day</album>
-    </track>
-    <track>
-      <title>Smooth Operator</title>
-      <creator>Sade</creator>
-      <image>https://img.radioparadise.com/covers/l/11892.jpg</image>
-      <album>Diamond Life</album>
-    </track>
-    <track>
-      <title>Elena, Elena</title>
-      <creator>Manny Oquendo</creator>
-      <image>https://img.radioparadise.com/covers/l/28322.jpg</image>
-      <album>Sonido Estilo Y Ritmo</album>
-    </track>
-    <track>
-      <title>If I Needed You</title>
-      <creator>Doc &amp; Merle Watson</creator>
-      <image>https://img.radioparadise.com/covers/l/21996.jpg</image>
-      <album>Then and Now</album>
-    </track>
-    <track>
-      <title>4769 Castalia</title>
-      <creator>Rule 42</creator>
-      <image>https://img.radioparadise.com/covers/l/19344.jpg</image>
-      <album>Ambient Explorations 03</album>
-    </track>
-    <track>
-      <title>Dancing Lessons</title>
-      <creator>Sinéad O'Connor</creator>
-      <image>https://img.radioparadise.com/covers/l/12690.jpg</image>
-      <album>Faith and Courage</album>
-    </track>
-    <track>
-      <title>Kavka's Choice (feat Nicole McCabe)</title>
-      <creator>Greg Spero</creator>
-      <image>https://img.radioparadise.com/covers/l/23283.jpg</image>
-      <album>Kavka's Choice</album>
-    </track>
-    <track>
-      <title>Привет</title>
-      <creator>IC3PEAK</creator>
-      <image>https://img.radioparadise.com/covers/l/25670.jpg</image>
-      <album>Сказка</album>
-    </track>
-    <track>
-      <title>Killing in the Name</title>
-      <creator>Rage Against the Machine</creator>
-      <image>https://img.radioparadise.com/covers/l/19788.jpg</image>
-      <album>Rage Against the Machine</album>
-    </track>
-    <track>
-      <title>Ocean Breathes Salty</title>
-      <creator>Modest Mouse</creator>
-      <image>https://img.radioparadise.com/covers/l/8140.jpg</image>
-      <album>Good News for People Who Love Bad News</album>
-    </track>
-    <track>
-      <title>I Assume (w/ Kuya Neil, Voidhood)</title>
-      <creator>Blood Lotus</creator>
-      <image>https://img.radioparadise.com/covers/l/29957.jpg</image>
-      <album>I Assume</album>
-    </track>
-    <track>
-      <title>Unshaken</title>
-      <creator>D'Angelo</creator>
-      <image>https://img.radioparadise.com/covers/l/17569.jpg</image>
-      <album>Unshaken</album>
-    </track>
-    <track>
-      <title>Vete de Aquí</title>
-      <creator>Joey Aponte and His Orchestra</creator>
-      <image>https://img.radioparadise.com/covers/l/21107.jpg</image>
-      <album>Vamos a gozar</album>
-    </track>
-    <track>
-      <title>Hummingbird</title>
-      <creator>Memphis Kee</creator>
-      <image>https://img.radioparadise.com/covers/l/26869.jpg</image>
-      <album>Dark Skies</album>
-    </track>
-    <track>
-      <title>Legacy</title>
-      <creator>Jill Barber</creator>
-      <image>https://img.radioparadise.com/covers/l/7156.jpg</image>
-      <album>For All Time</album>
-    </track>
-    <track>
-      <title>City Pressure</title>
-      <creator>Volor Flex</creator>
-      <image>https://img.radioparadise.com/covers/l/25754.jpg</image>
-      <album>The Conspiracy</album>
-    </track>
-    <track>
-      <title>Love Is a Bitch</title>
-      <creator>Two Feet</creator>
-      <image>https://img.radioparadise.com/covers/l/24999.jpg</image>
-      <album>Love Is A Bitch</album>
-    </track>
-    <track>
-      <title>Throw Your Pumpkin (&amp; Pick Me Up)</title>
-      <creator>Yazz Ahmed</creator>
-      <image>https://img.radioparadise.com/covers/l/24073.jpg</image>
-      <album>Throw Your Pumpkin (&amp; Pick Me Up)</album>
-    </track>
-    <track>
-      <title>Everything (feat. Sean Rodman)</title>
-      <creator>Gone Gone Beyond</creator>
-      <image>https://img.radioparadise.com/covers/l/24137.jpg</image>
-      <album>2030</album>
-    </track>
-    <track>
-      <title>Glad</title>
-      <creator>Traffic</creator>
-      <image>https://img.radioparadise.com/covers/l/10648.jpg</image>
-      <album>John Barleycorn Must Die</album>
-    </track>
-    <track>
-      <title>Green Eyes</title>
-      <creator>Erykah Badu</creator>
-      <image>https://img.radioparadise.com/covers/l/27864.jpg</image>
-      <album>Mama's Gun</album>
-    </track>
-    <track>
-      <title>Roadrunner</title>
-      <creator>Two Runner</creator>
-      <image>https://img.radioparadise.com/covers/l/32534.jpg</image>
-      <album>Witch Well</album>
-    </track>
-    <track>
-      <title>La Belle Dame Sans Regrets</title>
-      <creator>Sting</creator>
-      <image>https://img.radioparadise.com/covers/l/14237.jpg</image>
-      <album>Mercury Falling</album>
-    </track>
-    <track>
-      <title>Let Things Go</title>
-      <creator>Caamp</creator>
-      <image>https://img.radioparadise.com/covers/l/20147.jpg</image>
-      <album>Somewhere</album>
-    </track>
-    <track>
-      <title>Madison Special (Live from The Sylvee)</title>
+      <title>U &amp; I (w/ WAYNE SNOW, Crayon, The NightBirds, Darius, Roche Musique)</title>
       <creator>FKJ</creator>
-      <image>https://img.radioparadise.com/covers/l/26725.jpg</image>
-      <album>22_23 Live Sessions</album>
+      <image>https://img.radioparadise.com/covers/l/31882.jpg</image>
+      <album>U &amp; I (HOUSE OF GROOVE)</album>
     </track>
     <track>
-      <title>Last to Run</title>
-      <creator>The Pineapple Thief</creator>
-      <image>https://img.radioparadise.com/covers/l/19787.jpg</image>
-      <album>Last to Run</album>
+      <title>Listen To Her Heart</title>
+      <creator>Country Dick Montana</creator>
+      <image>https://img.radioparadise.com/covers/l/33646.jpg</image>
+      <album>The Devil Lied To Me</album>
     </track>
     <track>
-      <title>Battlestar Galactica</title>
-      <creator>Bear McCreary</creator>
-      <image>https://img.radioparadise.com/covers/l/17532.jpg</image>
-      <album>Battlestar Galactica soundtrack</album>
+      <title>Neighbors Blues</title>
+      <creator>Jack White</creator>
+      <image>https://img.radioparadise.com/covers/l/29738.jpg</image>
+      <album>Frozen Charlotte</album>
     </track>
     <track>
-      <title>Thick Thighs</title>
-      <creator>Emilia Ali</creator>
-      <image>https://img.radioparadise.com/covers/l/30215.jpg</image>
-      <album>Apartment</album>
+      <title>Eddie</title>
+      <creator>Red Hot Chili Peppers</creator>
+      <image>https://img.radioparadise.com/covers/l/18591.jpg</image>
+      <album>Return of the Dream Canteen</album>
     </track>
     <track>
-      <title>Down At Mylow's House</title>
-      <creator>Norman Blake</creator>
-      <image>https://img.radioparadise.com/covers/l/30201.jpg</image>
-      <album>Whiskey Before Breakfast</album>
+      <title>Lessons</title>
+      <creator>Sohn</creator>
+      <image>https://img.radioparadise.com/covers/l/31025.jpg</image>
+      <album>Tremors</album>
     </track>
     <track>
-      <title>Albatross</title>
-      <creator>Fleetwood Mac</creator>
-      <image>https://img.radioparadise.com/covers/l/8659.jpg</image>
-      <album>English Rose</album>
-    </track>
-    <track>
-      <title>My Imagination</title>
-      <creator>Bill Withers</creator>
-      <image>https://img.radioparadise.com/covers/l/32835.jpg</image>
-      <album>Naked &amp; Warm</album>
-    </track>
-    <track>
-      <title>tea</title>
-      <creator>emawk</creator>
-      <image>https://img.radioparadise.com/covers/l/31044.jpg</image>
-      <album>tea</album>
-    </track>
-    <track>
-      <title>Innocente</title>
-      <creator>Delerium</creator>
-      <image>https://img.radioparadise.com/covers/l/10732.jpg</image>
-      <album>Poem</album>
-    </track>
-    <track>
-      <title>On The Run w/ Jeff Mills</title>
-      <creator>Tony Allen</creator>
-      <image>https://img.radioparadise.com/covers/l/24233.jpg</image>
-      <album>Tomorrow Comes The Harvest</album>
-    </track>
-    <track>
-      <title>Who Are You</title>
-      <creator>The Who</creator>
-      <image>https://img.radioparadise.com/covers/l/7235.jpg</image>
-      <album>Who Are You</album>
-    </track>
-    <track>
-      <title>Into the Wild</title>
-      <creator>Molly Tuttle</creator>
-      <image>https://img.radioparadise.com/covers/l/20219.jpg</image>
-      <album>Into the Wild</album>
-    </track>
-    <track>
-      <title>Frankenstein</title>
-      <creator>Edgar Winter</creator>
-      <image>https://img.radioparadise.com/covers/l/9062.jpg</image>
-      <album>They Only Come Out At Night</album>
-    </track>
-    <track>
-      <title>Flowers</title>
-      <creator>Sy Smith</creator>
-      <image>https://img.radioparadise.com/covers/l/32067.jpg</image>
-      <album>Until We Meet Again</album>
-    </track>
-    <track>
-      <title>White Bird</title>
-      <creator>It's A Beautiful Day</creator>
-      <image>https://img.radioparadise.com/covers/l/8514.jpg</image>
-      <album>It's A Beautiful Day</album>
-    </track>
-    <track>
-      <title>Heavenly Day</title>
-      <creator>Patty Griffin</creator>
-      <image>https://img.radioparadise.com/covers/l/10003.jpg</image>
-      <album>Children Running Through</album>
-    </track>
-    <track>
-      <title>Rej (Âme)</title>
-      <creator>Sonar Kollektiv Orchester</creator>
-      <image>https://img.radioparadise.com/covers/l/20461.jpg</image>
-      <album>Guaranteed Niceness</album>
-    </track>
-    <track>
-      <title>Wrong Or Right</title>
-      <creator>Bobby Hutcherson</creator>
-      <image>https://img.radioparadise.com/covers/l/24315.jpg</image>
-      <album>Cirrus</album>
-    </track>
-    <track>
-      <title>APM 08279+5255</title>
-      <creator>Rule 42</creator>
-      <image>https://img.radioparadise.com/covers/l/19352.jpg</image>
-      <album>Ambient Explorations 12</album>
-    </track>
-    <track>
-      <title>Haul - Radio Edit (w/ Mohna)</title>
-      <creator>Christian Löffler</creator>
-      <image>https://img.radioparadise.com/covers/l/30913.jpg</image>
-      <album>Haul</album>
-    </track>
-    <track>
-      <title>Fifty Years Ago</title>
-      <creator>Ian Tyson</creator>
-      <image>https://img.radioparadise.com/covers/l/22428.jpg</image>
-      <album>Cowboyography</album>
-    </track>
-    <track>
-      <title>Change</title>
-      <creator>Killing Joke</creator>
-      <image>https://img.radioparadise.com/covers/l/25027.jpg</image>
-      <album>Killing Joke</album>
-    </track>
-    <track>
-      <title>Slowly Surely</title>
-      <creator>Jill Scott</creator>
-      <image>https://img.radioparadise.com/covers/l/32630.jpg</image>
-      <album>Who Is Jill Scott? - Words and Sounds, Vol. 1</album>
-    </track>
-    <track>
-      <title>Little Dark Age</title>
-      <creator>MGMT</creator>
-      <image>https://img.radioparadise.com/covers/l/17635.jpg</image>
-      <album>Little Dark Age</album>
-    </track>
-    <track>
-      <title>She Makes Me Feel Good</title>
-      <creator>Lyle Lovett</creator>
-      <image>https://img.radioparadise.com/covers/l/9036.jpg</image>
-      <album>Joshua Judges Ruth</album>
-    </track>
-    <track>
-      <title>As I Roved Out</title>
-      <creator>Robert Plant</creator>
-      <image>https://img.radioparadise.com/covers/l/23855.jpg</image>
-      <album>Saving Grace</album>
-    </track>
-    <track>
-      <title>Breathless (w/ Birdriot)</title>
-      <creator>SunShy</creator>
-      <image>https://img.radioparadise.com/covers/l/30506.jpg</image>
-      <album>Breathless</album>
-    </track>
-    <track>
-      <title>Hootie Hoo</title>
-      <creator>Outkast</creator>
-      <image>https://img.radioparadise.com/covers/l/25625.jpg</image>
-      <album>Southernplayalisticadillacmuzik</album>
-    </track>
-    <track>
-      <title>This Old Dark Machine</title>
-      <creator>James Vincent McMorrow</creator>
-      <image>https://img.radioparadise.com/covers/l/10120.jpg</image>
-      <album>Early in the Morning</album>
-    </track>
-    <track>
-      <title>Balmorhea</title>
-      <creator>Robert Earl Keen</creator>
-      <image>https://img.radioparadise.com/covers/l/20226.jpg</image>
-      <album>Western Chill</album>
-    </track>
-    <track>
-      <title>Imaginary War</title>
-      <creator>Samantha Fish</creator>
-      <image>https://img.radioparadise.com/covers/l/18567.jpg</image>
-      <album>Faster</album>
-    </track>
-    <track>
-      <title>Sungu Lubuka</title>
-      <creator>Petelo Vicka et Son Nzazi</creator>
-      <image>https://img.radioparadise.com/covers/l/26343.jpg</image>
-      <album>Sungu Lubuka</album>
-    </track>
-    <track>
-      <title>Inner Worlds, Outer Worlds</title>
-      <creator>Soccer96</creator>
-      <image>https://img.radioparadise.com/covers/l/22998.jpg</image>
-      <album>Inner Worlds</album>
-    </track>
-    <track>
-      <title>Revenge</title>
-      <creator>XXXTENTACION</creator>
-      <image>https://img.radioparadise.com/covers/l/19476.jpg</image>
-      <album>17</album>
-    </track>
-    <track>
-      <title>The Obvious Child</title>
-      <creator>Paul Simon</creator>
-      <image>https://img.radioparadise.com/covers/l/12087.jpg</image>
-      <album>The Rhythm of the Saints</album>
-    </track>
-    <track>
-      <title>Paper Sun</title>
-      <creator>Traffic</creator>
-      <image>https://img.radioparadise.com/covers/l/10647.jpg</image>
-      <album>Mr. Fantasy</album>
-    </track>
-    <track>
-      <title>Down In The Park (Piano Version)</title>
-      <creator>Gary Numan</creator>
-      <image>https://img.radioparadise.com/covers/l/18083.jpg</image>
-      <album>Telekon</album>
-    </track>
-    <track>
-      <title>Arlington</title>
-      <creator>The Wailin' Jennys</creator>
-      <image>https://img.radioparadise.com/covers/l/13265.jpg</image>
-      <album>40 Days</album>
-    </track>
-    <track>
-      <title>Losing Myself</title>
-      <creator>Data 3</creator>
-      <image>https://img.radioparadise.com/covers/l/31133.jpg</image>
-      <album>Tyrant EP</album>
-    </track>
-    <track>
-      <title>Americans in Corduroys</title>
-      <creator>Jeffrey Foucault</creator>
-      <image>https://img.radioparadise.com/covers/l/25785.jpg</image>
-      <album>Ghost Repeater</album>
-    </track>
-    <track>
-      <title>Water (feat. New Past) [Mark Francis Remix]</title>
-      <creator>musclecars</creator>
-      <image>https://img.radioparadise.com/covers/l/27525.jpg</image>
-      <album>Sugar Honey Iced Tea!</album>
-    </track>
-    <track>
-      <title>Into the Sunset</title>
-      <creator>Badmarsh &amp; Shri</creator>
-      <image>https://img.radioparadise.com/covers/l/7802.jpg</image>
-      <album>Hed Kandi - Serve Chilled</album>
-    </track>
-    <track>
-      <title>Lodge Texas</title>
-      <creator>WAAN</creator>
-      <image>https://img.radioparadise.com/covers/l/26283.jpg</image>
-      <album>We Want WAAN</album>
-    </track>
-    <track>
-      <title>Only a Fool Would Say That</title>
-      <creator>Steely Dan</creator>
-      <image>https://img.radioparadise.com/covers/l/25206.jpg</image>
-      <album>Can't Buy a Thrill</album>
-    </track>
-    <track>
-      <title>FREE</title>
-      <creator>Weval</creator>
-      <image>https://img.radioparadise.com/covers/l/23666.jpg</image>
-      <album>CHOROPHOBIA</album>
-    </track>
-    <track>
-      <title>Keep On Growing</title>
-      <creator>Derek and the Dominos</creator>
-      <image>https://img.radioparadise.com/covers/l/7924.jpg</image>
-      <album>Layla and Other Assorted Love Songs</album>
-    </track>
-    <track>
-      <title>Babylon Gon Fall (Bond Riddim)</title>
-      <creator>Sizzla</creator>
-      <image>https://img.radioparadise.com/covers/l/25477.jpg</image>
-      <album>Babylon Gon Fall (Bond Riddim)</album>
-    </track>
-    <track>
-      <title>Midnight Mischief - Tom Misch Remix</title>
-      <creator>Jordan Rakei</creator>
-      <image>https://img.radioparadise.com/covers/l/31350.jpg</image>
-      <album>Midnight Mischief (Tom Misch Remix)</album>
-    </track>
-    <track>
-      <title>Voices</title>
-      <creator>Sturgill Simpson</creator>
-      <image>https://img.radioparadise.com/covers/l/21611.jpg</image>
-      <album>Metamodern Sounds in Country Music</album>
-    </track>
-    <track>
-      <title>A Day Without U</title>
-      <creator>Osunlade</creator>
-      <image>https://img.radioparadise.com/covers/l/29628.jpg</image>
-      <album>Pyrography</album>
-    </track>
-    <track>
-      <title>Black Monday</title>
-      <creator>AHI</creator>
-      <image>https://img.radioparadise.com/covers/l/20029.jpg</image>
-      <album>The Light Behind The Sun</album>
-    </track>
-    <track>
-      <title>Water Of Love</title>
-      <creator>Dire Straits</creator>
-      <image>https://img.radioparadise.com/covers/l/8645.jpg</image>
-      <album>Dire Straits</album>
-    </track>
-    <track>
-      <title>SpottieOttieDopaliscious</title>
-      <creator>Outkast</creator>
-      <image>https://img.radioparadise.com/covers/l/25666.jpg</image>
-      <album>Aquemini</album>
+      <title>Tao Of Now</title>
+      <creator>Saul Williams</creator>
+      <image>https://img.radioparadise.com/covers/l/25532.jpg</image>
+      <album>Amethyst Rock Star</album>
     </track>
   </trackList>
 </playlist>
