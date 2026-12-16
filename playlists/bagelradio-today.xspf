@@ -3,8 +3,624 @@
   <info>https://bagelradio.com/</info>
   <creator>bagelradio.com</creator>
   <image>https://jherskowitz.github.io/spinbin/logos/bagelradio.svg</image>
-  <date>2026-12-16T04:38:13+00:00</date>
+  <date>2026-12-16T19:45:35+00:00</date>
   <trackList>
+    <track>
+      <title>Texting</title>
+      <creator>Living Hour</creator>
+    </track>
+    <track>
+      <title>High Ideals</title>
+      <creator>Elbow</creator>
+    </track>
+    <track>
+      <title>You You You</title>
+      <creator>Arab Strap</creator>
+    </track>
+    <track>
+      <title>Sea Of Love</title>
+      <creator>The National</creator>
+    </track>
+    <track>
+      <title>F U WANT IT</title>
+      <creator>Soft Loft</creator>
+    </track>
+    <track>
+      <title>Shape of Your Heart</title>
+      <creator>Matthew Squires</creator>
+    </track>
+    <track>
+      <title>Golden Retriever</title>
+      <creator>Super Furry Animals</creator>
+    </track>
+    <track>
+      <title>Hank Williams</title>
+      <creator>Pottery</creator>
+    </track>
+    <track>
+      <title>Birds &amp; Drums</title>
+      <creator>The Bewitched Hands</creator>
+    </track>
+    <track>
+      <title>you give all your love away</title>
+      <creator>Ceylon Sailor</creator>
+    </track>
+    <track>
+      <title>Tighten Up</title>
+      <creator>The Black Keys</creator>
+    </track>
+    <track>
+      <title>Slow</title>
+      <creator>Bangs</creator>
+    </track>
+    <track>
+      <title>Bear Milk</title>
+      <creator>Prophets &amp; Kings</creator>
+    </track>
+    <track>
+      <title>Radio</title>
+      <creator>Soft Palms</creator>
+    </track>
+    <track>
+      <title>Careful, I Was Every Sin</title>
+      <creator>Guides</creator>
+    </track>
+    <track>
+      <title>Crash Landing</title>
+      <creator>Shaw's Trailer Park</creator>
+    </track>
+    <track>
+      <title>Day In The Sun</title>
+      <creator>Teenage Fanclub</creator>
+    </track>
+    <track>
+      <title>O Stella</title>
+      <creator>PJ Harvey</creator>
+    </track>
+    <track>
+      <title>Debonair</title>
+      <creator>The Afghan Whigs</creator>
+    </track>
+    <track>
+      <title>Lizzie</title>
+      <creator>The Paranoyds</creator>
+    </track>
+    <track>
+      <title>How To Start A Revolution</title>
+      <creator>Wrangler</creator>
+    </track>
+    <track>
+      <title>Heart Of Gold</title>
+      <creator>Neil Young &amp; Crazy Horse</creator>
+    </track>
+    <track>
+      <title>Yr Op-Ed Won’t Get You Into Heaven Anymore</title>
+      <creator>Lex Walton</creator>
+    </track>
+    <track>
+      <title>Illusions (feat. Ade Blackburn of Clinic)</title>
+      <creator>Gone To Color</creator>
+    </track>
+    <track>
+      <title>Model Citizen</title>
+      <creator>Clinic</creator>
+    </track>
+    <track>
+      <title>So You Want To Be A Rock 'n' Roll Star</title>
+      <creator>The Byrds</creator>
+    </track>
+    <track>
+      <title>Work Hard, For What?</title>
+      <creator>Blood Meridian</creator>
+    </track>
+    <track>
+      <title>Heard It All Before</title>
+      <creator>Young Rival</creator>
+    </track>
+    <track>
+      <title>Evidence</title>
+      <creator>The Acorn</creator>
+    </track>
+    <track>
+      <title>I hope my dreams will reach you</title>
+      <creator>The Cat's Miaow</creator>
+    </track>
+    <track>
+      <title>Dead Funny</title>
+      <creator>Archie Bronson Outfit</creator>
+    </track>
+    <track>
+      <title>Loner</title>
+      <creator>Boyhood</creator>
+    </track>
+    <track>
+      <title>Youth Without Youth</title>
+      <creator>Metric</creator>
+    </track>
+    <track>
+      <title>Kids</title>
+      <creator>Diarrhea Planet</creator>
+    </track>
+    <track>
+      <title>Cold Line</title>
+      <creator>Nots</creator>
+    </track>
+    <track>
+      <title>Rearview</title>
+      <creator>Badvril</creator>
+    </track>
+    <track>
+      <title>Ballin' Chain</title>
+      <creator>Al Lover &amp; The Haters</creator>
+    </track>
+    <track>
+      <title>Dare Me</title>
+      <creator>DIIV</creator>
+    </track>
+    <track>
+      <title>Do It Again</title>
+      <creator>Guards</creator>
+    </track>
+    <track>
+      <title>I'm Still Believing</title>
+      <creator>TOY</creator>
+    </track>
+    <track>
+      <title>Free The Floor</title>
+      <creator>POW!</creator>
+    </track>
+    <track>
+      <title>Major Minor</title>
+      <creator>Robbers On High Street</creator>
+    </track>
+    <track>
+      <title>When We First Met</title>
+      <creator>Twisted Teens</creator>
+    </track>
+    <track>
+      <title>Heartbreak</title>
+      <creator>Unloved</creator>
+    </track>
+    <track>
+      <title>All The Rage</title>
+      <creator>Wishy</creator>
+    </track>
+    <track>
+      <title>Blurring My Day</title>
+      <creator>Black Moth Super Rainbow</creator>
+    </track>
+    <track>
+      <title>One Hundred Years</title>
+      <creator>The Cure</creator>
+    </track>
+    <track>
+      <title>Kill The Kool</title>
+      <creator>The Spits</creator>
+    </track>
+    <track>
+      <title>Junkie Talk</title>
+      <creator>Two-Man Giant Squid</creator>
+    </track>
+    <track>
+      <title>Be a Man</title>
+      <creator>Arab Strap</creator>
+    </track>
+    <track>
+      <title>Ivan Meets G.I. Joe</title>
+      <creator>The Clash</creator>
+    </track>
+    <track>
+      <title>Tongue</title>
+      <creator>Fontaines D.C.</creator>
+    </track>
+    <track>
+      <title>Kill The Lights</title>
+      <creator>Mojave 3</creator>
+    </track>
+    <track>
+      <title>Tammie</title>
+      <creator>The Do</creator>
+    </track>
+    <track>
+      <title>Rules of the House</title>
+      <creator>Harry Stafford</creator>
+    </track>
+    <track>
+      <title>You've Got Everything Now</title>
+      <creator>The Smiths</creator>
+    </track>
+    <track>
+      <title>Converts</title>
+      <creator>Protomartyr</creator>
+    </track>
+    <track>
+      <title>Gypsy Auto Pilot</title>
+      <creator>Gogol Bordello</creator>
+    </track>
+    <track>
+      <title>Welcome to Earth</title>
+      <creator>Death Valley Girls</creator>
+    </track>
+    <track>
+      <title>Beatles And The Stones (Edit)</title>
+      <creator>The House Of Love</creator>
+    </track>
+    <track>
+      <title>Fools Gold</title>
+      <creator>The Stone Roses</creator>
+    </track>
+    <track>
+      <title>The Sheet</title>
+      <creator>Apteka</creator>
+    </track>
+    <track>
+      <title>Cattails</title>
+      <creator>Big Thief</creator>
+    </track>
+    <track>
+      <title>Foreverrr</title>
+      <creator>Computerwife</creator>
+    </track>
+    <track>
+      <title>Wind Don’t Have To Hurry</title>
+      <creator>John Hiatt</creator>
+    </track>
+    <track>
+      <title>If you're lost, you can follow me home</title>
+      <creator>The Cat's Miaow</creator>
+    </track>
+    <track>
+      <title>Pistol Dreams</title>
+      <creator>The Tallest Man On Earth</creator>
+    </track>
+    <track>
+      <title>The Information</title>
+      <creator>Beck</creator>
+    </track>
+    <track>
+      <title>Life Worth Missing</title>
+      <creator>Car Seat Headrest</creator>
+    </track>
+    <track>
+      <title>Magnetic Warrior</title>
+      <creator>Archie Bronson Outfit</creator>
+    </track>
+    <track>
+      <title>The Megazord</title>
+      <creator>Gilla Band</creator>
+    </track>
+    <track>
+      <title>Firecracker</title>
+      <creator>Voxtrot</creator>
+    </track>
+    <track>
+      <title>Disappear Here</title>
+      <creator>Art d'Ecco</creator>
+    </track>
+    <track>
+      <title>My Kingdom</title>
+      <creator>Echo &amp; The Bunnymen</creator>
+    </track>
+    <track>
+      <title>La Ritournelle (Mr. Dan's Magic Wand Mix)</title>
+      <creator>Sebastian Tellier</creator>
+    </track>
+    <track>
+      <title>Actually</title>
+      <creator>Money For Rope</creator>
+    </track>
+    <track>
+      <title>Play Cowboys</title>
+      <creator>Ty Segall</creator>
+    </track>
+    <track>
+      <title>Marathon of Anger (tedit)</title>
+      <creator>Parquet Courts</creator>
+    </track>
+    <track>
+      <title>The Floor</title>
+      <creator>GRUB</creator>
+    </track>
+    <track>
+      <title>I Hang Suspended (tedit)</title>
+      <creator>The Boo Radleys</creator>
+    </track>
+    <track>
+      <title>You’re Without Sound</title>
+      <creator>Clock DVA</creator>
+    </track>
+    <track>
+      <title>Things Still Left To Say</title>
+      <creator>Mal Blum</creator>
+    </track>
+    <track>
+      <title>No One's Ready</title>
+      <creator>Dinosaur Jr.</creator>
+    </track>
+    <track>
+      <title>Howling At The Moon (Sha-La-La)</title>
+      <creator>Ramones</creator>
+    </track>
+    <track>
+      <title>Shit Love</title>
+      <creator>Fat Dog</creator>
+    </track>
+    <track>
+      <title>Hit Void</title>
+      <creator>Primal Scream</creator>
+    </track>
+    <track>
+      <title>Sight Of You</title>
+      <creator>Pale Saints</creator>
+    </track>
+    <track>
+      <title>Love Spreads</title>
+      <creator>The Stone Roses</creator>
+    </track>
+    <track>
+      <title>Caroline</title>
+      <creator>Narrow Head</creator>
+    </track>
+    <track>
+      <title>Back to Nature</title>
+      <creator>Clinic</creator>
+    </track>
+    <track>
+      <title>The Rat Is Back</title>
+      <creator>Deaf Wish</creator>
+    </track>
+    <track>
+      <title>Incidental Boogie</title>
+      <creator>U.S. Girls</creator>
+    </track>
+    <track>
+      <title>Temporary</title>
+      <creator>Rogue Wave</creator>
+    </track>
+    <track>
+      <title>Yeah Yeah Yeah Song</title>
+      <creator>The Flaming Lips</creator>
+    </track>
+    <track>
+      <title>What the Wall Said</title>
+      <creator>Protomartyr</creator>
+    </track>
+    <track>
+      <title>Bread Bag</title>
+      <creator>Cor de Lux</creator>
+    </track>
+    <track>
+      <title>It Suits You Now</title>
+      <creator>Machinery Hall</creator>
+    </track>
+    <track>
+      <title>Zephyr</title>
+      <creator>Raised On Candy</creator>
+    </track>
+    <track>
+      <title>Favourite</title>
+      <creator>Fontaines D.C.</creator>
+    </track>
+    <track>
+      <title>You've Got The Love</title>
+      <creator>Florence And The Machine</creator>
+    </track>
+    <track>
+      <title>What To Do</title>
+      <creator>The Rebel Set</creator>
+    </track>
+    <track>
+      <title>The Cognitive Trade-Off Hypothesis</title>
+      <creator>Viagra Boys</creator>
+    </track>
+    <track>
+      <title>I Wish I Was An M80</title>
+      <creator>Lex Walton</creator>
+    </track>
+    <track>
+      <title>Spotlight</title>
+      <creator>Boyskout</creator>
+    </track>
+    <track>
+      <title>You Didn't Know</title>
+      <creator>Computerwife</creator>
+    </track>
+    <track>
+      <title>The Weekend Dreams</title>
+      <creator>Comet Gain</creator>
+    </track>
+    <track>
+      <title>Harold And Joe</title>
+      <creator>The Cure</creator>
+    </track>
+    <track>
+      <title>Christa</title>
+      <creator>Las Rosas</creator>
+    </track>
+    <track>
+      <title>Covers</title>
+      <creator>The Sea and Cake</creator>
+    </track>
+    <track>
+      <title>I Hope It's Ok</title>
+      <creator>N8NOFACE</creator>
+    </track>
+    <track>
+      <title>Mirror</title>
+      <creator>Fuzz</creator>
+    </track>
+    <track>
+      <title>There Was You</title>
+      <creator>Teenage Fanclub</creator>
+    </track>
+    <track>
+      <title>What Do I Get?</title>
+      <creator>Dressy Bessy</creator>
+    </track>
+    <track>
+      <title>Squares</title>
+      <creator>The Beta Band</creator>
+    </track>
+    <track>
+      <title>Coming Home</title>
+      <creator>Echo Ladies</creator>
+    </track>
+    <track>
+      <title>Everlastingly Yours</title>
+      <creator>Piroshka</creator>
+    </track>
+    <track>
+      <title>I'll Be Your Handbag</title>
+      <creator>The Jesus and Mary Chain</creator>
+    </track>
+    <track>
+      <title>One Thing Leads To Another</title>
+      <creator>The Fixx</creator>
+    </track>
+    <track>
+      <title>Mean To Be Mean</title>
+      <creator>Swansea Sound</creator>
+    </track>
+    <track>
+      <title>Magic</title>
+      <creator>The Knocks</creator>
+    </track>
+    <track>
+      <title>Heavy 33</title>
+      <creator>The Verlaines</creator>
+    </track>
+    <track>
+      <title>A Change Of Scenery</title>
+      <creator>Art d'Ecco</creator>
+    </track>
+    <track>
+      <title>Van Goes</title>
+      <creator>Being Dead</creator>
+    </track>
+    <track>
+      <title>Ingenue</title>
+      <creator>Dead Anyway</creator>
+    </track>
+    <track>
+      <title>They Just Want</title>
+      <creator>Jason Webley</creator>
+    </track>
+    <track>
+      <title>I Spend My Time Crying</title>
+      <creator>Twisted Teens</creator>
+    </track>
+    <track>
+      <title>So Clear</title>
+      <creator>Junip</creator>
+    </track>
+    <track>
+      <title>Hearts Of Love</title>
+      <creator>Crocodiles</creator>
+    </track>
+    <track>
+      <title>Radjik Beach</title>
+      <creator>Deaf Wish</creator>
+    </track>
+    <track>
+      <title>Arrow Man</title>
+      <creator>White Fence</creator>
+    </track>
+    <track>
+      <title>Mania</title>
+      <creator>Tiger High</creator>
+    </track>
+    <track>
+      <title>Hummingbird</title>
+      <creator>The Fresh &amp; Onlys</creator>
+    </track>
+    <track>
+      <title>Surfjerk</title>
+      <creator>Motel Beds</creator>
+    </track>
+    <track>
+      <title>Twin Steps</title>
+      <creator>Woods</creator>
+    </track>
+    <track>
+      <title>Bamboo</title>
+      <creator>Hinds</creator>
+    </track>
+    <track>
+      <title>Negative Zeros</title>
+      <creator>Teenanger</creator>
+    </track>
+    <track>
+      <title>Sloop Jay D</title>
+      <creator>Twin Peaks</creator>
+    </track>
+    <track>
+      <title>Digital Lobotomy</title>
+      <creator>Native America</creator>
+    </track>
+    <track>
+      <title>Bridge To Hawaii</title>
+      <creator>TacocaT</creator>
+    </track>
+    <track>
+      <title>Science Fiction</title>
+      <creator>So Cow</creator>
+    </track>
+    <track>
+      <title>Airwaves</title>
+      <creator>Purling Hiss</creator>
+    </track>
+    <track>
+      <title>Tinnitus</title>
+      <creator>Ausmuteants</creator>
+    </track>
+    <track>
+      <title>Up So High</title>
+      <creator>The Primitives</creator>
+    </track>
+    <track>
+      <title>Silver Timothy</title>
+      <creator>Damien Jurado</creator>
+    </track>
+    <track>
+      <title>Vast Space</title>
+      <creator>Gulp</creator>
+    </track>
+    <track>
+      <title>Fuzz Bomb</title>
+      <creator>Little Barrie</creator>
+    </track>
+    <track>
+      <title>Pure Terror</title>
+      <creator>Jack Name</creator>
+    </track>
+    <track>
+      <title>Rock And Roll Weakling</title>
+      <creator>Spookyland</creator>
+    </track>
+    <track>
+      <title>Can't Love</title>
+      <creator>Turn To Crime</creator>
+    </track>
+    <track>
+      <title>Touch the Leather Redux</title>
+      <creator>Fat White Family</creator>
+    </track>
+    <track>
+      <title>The Guesser</title>
+      <creator>Temples</creator>
+    </track>
+    <track>
+      <title>It Can't Be Simple</title>
+      <creator>Secret Colours</creator>
+    </track>
+    <track>
+      <title>Tattoo Too</title>
+      <creator>Webelos</creator>
+    </track>
+    <track>
+      <title>The Ballad of Arlo Jones</title>
+      <creator>Kevin Morby</creator>
+    </track>
     <track>
       <title>Bodies Made Of</title>
       <creator>Parquet Courts</creator>
@@ -60,6 +676,246 @@
     <track>
       <title>He Gets Me High</title>
       <creator>Dum Dum Girls</creator>
+    </track>
+    <track>
+      <title>Balcony</title>
+      <creator>Birdmonster</creator>
+    </track>
+    <track>
+      <title>Miss You</title>
+      <creator>Clinic</creator>
+    </track>
+    <track>
+      <title>Nobody Move, Nobody Get Hurt</title>
+      <creator>We Are Scientists</creator>
+    </track>
+    <track>
+      <title>If I Had The Hand Of God</title>
+      <creator>Julia Jacklin</creator>
+    </track>
+    <track>
+      <title>Settle Down</title>
+      <creator>ODDITY</creator>
+    </track>
+    <track>
+      <title>nowhere in your eyes</title>
+      <creator>Ceylon Sailor</creator>
+    </track>
+    <track>
+      <title>Thinkin' Boutchoo</title>
+      <creator>Photon Band</creator>
+    </track>
+    <track>
+      <title>Brothersport</title>
+      <creator>Animal Collective</creator>
+    </track>
+    <track>
+      <title>Goodnight Bobby</title>
+      <creator>Blue Bendy</creator>
+    </track>
+    <track>
+      <title>The Death Of Indie (Tedit)</title>
+      <creator>Art d'Ecco</creator>
+    </track>
+    <track>
+      <title>Lung of the City</title>
+      <creator>Possible Humans</creator>
+    </track>
+    <track>
+      <title>Touch the Perfect Speed</title>
+      <creator>Dummy</creator>
+    </track>
+    <track>
+      <title>Overture</title>
+      <creator>Colourmusic</creator>
+    </track>
+    <track>
+      <title>Rainy Day</title>
+      <creator>APB</creator>
+    </track>
+    <track>
+      <title>Thoughts</title>
+      <creator>LIFE</creator>
+    </track>
+    <track>
+      <title>The Tinderbox (of a heart)</title>
+      <creator>Cocteau Twins</creator>
+    </track>
+    <track>
+      <title>Big Fan</title>
+      <creator>Stalefish</creator>
+    </track>
+    <track>
+      <title>Can't Pretend To Know</title>
+      <creator>The Murder Capital</creator>
+    </track>
+    <track>
+      <title>Bottomless Pit</title>
+      <creator>TVOD</creator>
+    </track>
+    <track>
+      <title>Jelly Boy (Jesus, Baby)</title>
+      <creator>Happyness</creator>
+    </track>
+    <track>
+      <title>Mysterious Ways</title>
+      <creator>U2</creator>
+    </track>
+    <track>
+      <title>In / Out</title>
+      <creator>En Attendant Ana</creator>
+    </track>
+    <track>
+      <title>Breathe</title>
+      <creator>The Prodigy</creator>
+    </track>
+    <track>
+      <title>You Miss Me</title>
+      <creator>Fontaines D.C.</creator>
+    </track>
+    <track>
+      <title>SHITHOUSE</title>
+      <creator>BIG SPECIAL</creator>
+    </track>
+    <track>
+      <title>Fare Thee Well, Miss Carousel</title>
+      <creator>The Lemonheads</creator>
+    </track>
+    <track>
+      <title>I Zimbra</title>
+      <creator>Talking Heads</creator>
+    </track>
+    <track>
+      <title>Remember When (Side B)</title>
+      <creator>The Black Keys</creator>
+    </track>
+    <track>
+      <title>Car Crash</title>
+      <creator>IDLES</creator>
+    </track>
+    <track>
+      <title>Bombs Don't Show Up</title>
+      <creator>Fake Your Own Death</creator>
+    </track>
+    <track>
+      <title>One Way Kiss</title>
+      <creator>The Neutrinos</creator>
+    </track>
+    <track>
+      <title>Drugs</title>
+      <creator>Walter Daniels &amp; Jack Oblivian</creator>
+    </track>
+    <track>
+      <title>No Guilt Felt</title>
+      <creator>Vukovar</creator>
+    </track>
+    <track>
+      <title>Alogia</title>
+      <creator>Gilla Band</creator>
+    </track>
+    <track>
+      <title>Unkind And Unwise</title>
+      <creator>The Go-Betweens</creator>
+    </track>
+    <track>
+      <title>Nothing Good Lasts (Ft. El Valerie)</title>
+      <creator>Fairmont</creator>
+    </track>
+    <track>
+      <title>Got You</title>
+      <creator>Amyl and The Sniffers</creator>
+    </track>
+    <track>
+      <title>My Boy Twin Fantasy</title>
+      <creator>Car Seat Headrest</creator>
+    </track>
+    <track>
+      <title>Biking Through Berlin</title>
+      <creator>Time Thieves</creator>
+    </track>
+    <track>
+      <title>You've Got Darkness</title>
+      <creator>Birdie</creator>
+    </track>
+    <track>
+      <title>When you smiled and turned away</title>
+      <creator>The Cat's Miaow</creator>
+    </track>
+    <track>
+      <title>(I Got A) Catholic Block</title>
+      <creator>Sonic Youth</creator>
+    </track>
+    <track>
+      <title>Sugar</title>
+      <creator>Shout Out Louds</creator>
+    </track>
+    <track>
+      <title>Best Thing You Never Had (The D Song)</title>
+      <creator>Spiritualized</creator>
+    </track>
+    <track>
+      <title>Myrtle Beach</title>
+      <creator>Soul Dive</creator>
+    </track>
+    <track>
+      <title>Anti-Western</title>
+      <creator>Camera Obscura</creator>
+    </track>
+    <track>
+      <title>Point Break</title>
+      <creator>Sleepwalk</creator>
+    </track>
+    <track>
+      <title>Mona Lisa Overdrive</title>
+      <creator>Tango In The Attic</creator>
+    </track>
+    <track>
+      <title>Unessa</title>
+      <creator>Regina</creator>
+    </track>
+    <track>
+      <title>This Must Be Bedlam</title>
+      <creator>Piroshka</creator>
+    </track>
+    <track>
+      <title>A13, Trunk Road To The Sea</title>
+      <creator>Billy Bragg</creator>
+    </track>
+    <track>
+      <title>Summer of Love</title>
+      <creator>Paradise Boys</creator>
+    </track>
+    <track>
+      <title>I Lived Here Too Once</title>
+      <creator>Dead Anyway</creator>
+    </track>
+    <track>
+      <title>Down On Me</title>
+      <creator>The Jesus &amp; Mary Chain</creator>
+    </track>
+    <track>
+      <title>David Watts</title>
+      <creator>The Kinks</creator>
+    </track>
+    <track>
+      <title>Space Academy</title>
+      <creator>Eat Skull</creator>
+    </track>
+    <track>
+      <title>Motor City Steel</title>
+      <creator>The Dandy Warhols</creator>
+    </track>
+    <track>
+      <title>Intimate</title>
+      <creator>Fontaines D.C.</creator>
+    </track>
+    <track>
+      <title>Boys From Town</title>
+      <creator>Alaska Reid</creator>
+    </track>
+    <track>
+      <title>Modafinil</title>
+      <creator>The Yeah Dads</creator>
     </track>
     <track>
       <title>The Hardest Thing</title>
@@ -172,10 +1028,6 @@
     <track>
       <title>A.A.A.A.</title>
       <creator>Working Men's Club</creator>
-    </track>
-    <track>
-      <title>The Traveller</title>
-      <creator>Art d'Ecco</creator>
     </track>
     <track>
       <title>Heart Went Cold</title>
@@ -450,1168 +1302,12 @@
       <creator>Fontaines D.C.</creator>
     </track>
     <track>
-      <title>So Clear</title>
-      <creator>Junip</creator>
-    </track>
-    <track>
-      <title>Hearts Of Love</title>
-      <creator>Crocodiles</creator>
-    </track>
-    <track>
-      <title>Radjik Beach</title>
-      <creator>Deaf Wish</creator>
-    </track>
-    <track>
-      <title>Arrow Man</title>
-      <creator>White Fence</creator>
-    </track>
-    <track>
-      <title>Mania</title>
-      <creator>Tiger High</creator>
-    </track>
-    <track>
-      <title>Hummingbird</title>
-      <creator>The Fresh &amp; Onlys</creator>
-    </track>
-    <track>
-      <title>Surfjerk</title>
-      <creator>Motel Beds</creator>
-    </track>
-    <track>
-      <title>Twin Steps</title>
-      <creator>Woods</creator>
-    </track>
-    <track>
-      <title>Bamboo</title>
-      <creator>Hinds</creator>
-    </track>
-    <track>
-      <title>Negative Zeros</title>
-      <creator>Teenanger</creator>
-    </track>
-    <track>
-      <title>Sloop Jay D</title>
-      <creator>Twin Peaks</creator>
-    </track>
-    <track>
-      <title>Digital Lobotomy</title>
-      <creator>Native America</creator>
-    </track>
-    <track>
-      <title>Bridge To Hawaii</title>
-      <creator>TacocaT</creator>
-    </track>
-    <track>
-      <title>Science Fiction</title>
-      <creator>So Cow</creator>
-    </track>
-    <track>
-      <title>Airwaves</title>
-      <creator>Purling Hiss</creator>
-    </track>
-    <track>
-      <title>Tinnitus</title>
-      <creator>Ausmuteants</creator>
-    </track>
-    <track>
-      <title>Up So High</title>
-      <creator>The Primitives</creator>
-    </track>
-    <track>
-      <title>Silver Timothy</title>
-      <creator>Damien Jurado</creator>
-    </track>
-    <track>
-      <title>Vast Space</title>
-      <creator>Gulp</creator>
-    </track>
-    <track>
-      <title>Fuzz Bomb</title>
-      <creator>Little Barrie</creator>
-    </track>
-    <track>
-      <title>Pure Terror</title>
-      <creator>Jack Name</creator>
-    </track>
-    <track>
-      <title>Rock And Roll Weakling</title>
-      <creator>Spookyland</creator>
-    </track>
-    <track>
-      <title>Can't Love</title>
-      <creator>Turn To Crime</creator>
-    </track>
-    <track>
-      <title>Touch the Leather Redux</title>
-      <creator>Fat White Family</creator>
-    </track>
-    <track>
-      <title>The Guesser</title>
-      <creator>Temples</creator>
-    </track>
-    <track>
-      <title>It Can't Be Simple</title>
-      <creator>Secret Colours</creator>
-    </track>
-    <track>
-      <title>Tattoo Too</title>
-      <creator>Webelos</creator>
-    </track>
-    <track>
-      <title>The Ballad of Arlo Jones</title>
-      <creator>Kevin Morby</creator>
-    </track>
-    <track>
       <title>Modafinil</title>
       <creator>The Yeah Dads</creator>
     </track>
     <track>
       <title>My Lover</title>
       <creator>The Afghan Whigs</creator>
-    </track>
-    <track>
-      <title>Halycon Days</title>
-      <creator>Two Gallants</creator>
-    </track>
-    <track>
-      <title>Maps</title>
-      <creator>Yeah Yeah Yeahs</creator>
-    </track>
-    <track>
-      <title>It's A Lie</title>
-      <creator>Jennifer O'Connor</creator>
-    </track>
-    <track>
-      <title>Slag Heap Deity 1</title>
-      <creator>Chemtrails</creator>
-    </track>
-    <track>
-      <title>Camera (Queer Sound)</title>
-      <creator>Thee Oh Sees</creator>
-    </track>
-    <track>
-      <title>Giraffe</title>
-      <creator>Gilla Band</creator>
-    </track>
-    <track>
-      <title>Loneliness is a Gun</title>
-      <creator>The House of Love</creator>
-    </track>
-    <track>
-      <title>Chorus Love</title>
-      <creator>Los Psychosis</creator>
-    </track>
-    <track>
-      <title>Mirror Mirror</title>
-      <creator>Efterklang</creator>
-    </track>
-    <track>
-      <title>Glass Arrows</title>
-      <creator>Campfires</creator>
-    </track>
-    <track>
-      <title>I Can't Explain</title>
-      <creator>Surfer Blood</creator>
-    </track>
-    <track>
-      <title>Pang</title>
-      <creator>Gruff Rhys</creator>
-    </track>
-    <track>
-      <title>Pilots</title>
-      <creator>TVOD</creator>
-    </track>
-    <track>
-      <title>Ready To Start</title>
-      <creator>Arcade Fire</creator>
-    </track>
-    <track>
-      <title>Layover In Dublin</title>
-      <creator>Wavves</creator>
-    </track>
-    <track>
-      <title>Jumping Someone Else's Train</title>
-      <creator>The Cure</creator>
-    </track>
-    <track>
-      <title>Strike Me Down</title>
-      <creator>The Reindeer Section</creator>
-    </track>
-    <track>
-      <title>Otter Rock Cafe</title>
-      <creator>ZKPR</creator>
-    </track>
-    <track>
-      <title>Enloquesido</title>
-      <creator>Los Psychosis</creator>
-    </track>
-    <track>
-      <title>Motors Runnin</title>
-      <creator>Kevin Morby</creator>
-    </track>
-    <track>
-      <title>Micromagnon</title>
-      <creator>Raised On Candy</creator>
-    </track>
-    <track>
-      <title>Don't Let Him Waste Your Time</title>
-      <creator>Jarvis Cocker</creator>
-    </track>
-    <track>
-      <title>Lo/Hi</title>
-      <creator>The Black Keys</creator>
-    </track>
-    <track>
-      <title>LPs</title>
-      <creator>Jeffrey Lewis &amp; The Voltage</creator>
-    </track>
-    <track>
-      <title>Killing the Aries</title>
-      <creator>Sabrosa Purr</creator>
-    </track>
-    <track>
-      <title>Ringtone</title>
-      <creator>Worldpeace DMT</creator>
-    </track>
-    <track>
-      <title>Tame The Sun</title>
-      <creator>Male Bonding</creator>
-    </track>
-    <track>
-      <title>Stalks</title>
-      <creator>Twisted Teens</creator>
-    </track>
-    <track>
-      <title>American Candy</title>
-      <creator>The High Water Marks</creator>
-    </track>
-    <track>
-      <title>Risking Life And Limb For The Coupon</title>
-      <creator>Bound Stems</creator>
-    </track>
-    <track>
-      <title>Why Does It Shake?</title>
-      <creator>Protomartyr</creator>
-    </track>
-    <track>
-      <title>Santa Cabeça</title>
-      <creator>BIKE</creator>
-    </track>
-    <track>
-      <title>Nothing Happens Twice</title>
-      <creator>Gurriers</creator>
-    </track>
-    <track>
-      <title>The Other Side Of You</title>
-      <creator>The Mighty Lemon Drops</creator>
-    </track>
-    <track>
-      <title>MMA</title>
-      <creator>Hannah Cole</creator>
-    </track>
-    <track>
-      <title>Mirror On You</title>
-      <creator>Enon</creator>
-    </track>
-    <track>
-      <title>Can't Buy Me Love</title>
-      <creator>The Beatles</creator>
-    </track>
-    <track>
-      <title>Anti-glory</title>
-      <creator>Horsegirl</creator>
-    </track>
-    <track>
-      <title>Control</title>
-      <creator>Operators</creator>
-    </track>
-    <track>
-      <title>N of 1</title>
-      <creator>Dummy</creator>
-    </track>
-    <track>
-      <title>Step Up</title>
-      <creator>Awesome Color</creator>
-    </track>
-    <track>
-      <title>When you smiled and turned away</title>
-      <creator>The Cat's Miaow</creator>
-    </track>
-    <track>
-      <title>Traveling</title>
-      <creator>Nitzer Ebb</creator>
-    </track>
-    <track>
-      <title>Police On My Back</title>
-      <creator>The Clash</creator>
-    </track>
-    <track>
-      <title>Island Of The Honest Man</title>
-      <creator>Hot Hot Heat</creator>
-    </track>
-    <track>
-      <title>I Am You</title>
-      <creator>Just Mustard</creator>
-    </track>
-    <track>
-      <title>Real Tree Lee</title>
-      <creator>Adult DVD</creator>
-    </track>
-    <track>
-      <title>Target</title>
-      <creator>Wise Blood</creator>
-    </track>
-    <track>
-      <title>Chuckin' and Wingin' it</title>
-      <creator>Dead Tooth</creator>
-    </track>
-    <track>
-      <title>Shine Like Stars</title>
-      <creator>Glasvegas</creator>
-    </track>
-    <track>
-      <title>One More</title>
-      <creator>Weaves</creator>
-    </track>
-    <track>
-      <title>Opposition</title>
-      <creator>Thee Oh Sees</creator>
-    </track>
-    <track>
-      <title>How Real Is Real?</title>
-      <creator>Art d'Ecco</creator>
-    </track>
-    <track>
-      <title>Chrysanthemum</title>
-      <creator>Hausu</creator>
-    </track>
-    <track>
-      <title>Play Cowboys</title>
-      <creator>Ty Segall</creator>
-    </track>
-    <track>
-      <title>Death Connection</title>
-      <creator>The Flesh</creator>
-    </track>
-    <track>
-      <title>Prove It</title>
-      <creator>Lala Lala</creator>
-    </track>
-    <track>
-      <title>The Take</title>
-      <creator>Black Nite Crash</creator>
-    </track>
-    <track>
-      <title>I'll Be Your Handbag</title>
-      <creator>The Jesus and Mary Chain</creator>
-    </track>
-    <track>
-      <title>Threads</title>
-      <creator>Evans The Death</creator>
-    </track>
-    <track>
-      <title>Aren't You Bored of This Yet?</title>
-      <creator>Dead Anyway</creator>
-    </track>
-    <track>
-      <title>I Want Your Dreams</title>
-      <creator>Peter Perrett</creator>
-    </track>
-    <track>
-      <title>Bitch (feat. Lance Diamond)</title>
-      <creator>Goo Goo Dolls</creator>
-    </track>
-    <track>
-      <title>Heavy Metal Detox</title>
-      <creator>Wavves</creator>
-    </track>
-    <track>
-      <title>Get It On</title>
-      <creator>Grinderman</creator>
-    </track>
-    <track>
-      <title>Beat Change</title>
-      <creator>Dazy</creator>
-    </track>
-    <track>
-      <title>Stupid Boy</title>
-      <creator>Owl John</creator>
-    </track>
-    <track>
-      <title>Touch the Perfect Speed</title>
-      <creator>Dummy</creator>
-    </track>
-    <track>
-      <title>Someone's Gonna Break Your Heart</title>
-      <creator>Fountains of Wayne</creator>
-    </track>
-    <track>
-      <title>A Forest</title>
-      <creator>The Cure</creator>
-    </track>
-    <track>
-      <title>Whitest Boy On The Beach</title>
-      <creator>Fat White Family</creator>
-    </track>
-    <track>
-      <title>Motion Picture</title>
-      <creator>Night Beats</creator>
-    </track>
-    <track>
-      <title>All The Rage</title>
-      <creator>Wishy</creator>
-    </track>
-    <track>
-      <title>Family Waves</title>
-      <creator>Dinosaur Feathers</creator>
-    </track>
-    <track>
-      <title>All Over You</title>
-      <creator>Imperial Teen</creator>
-    </track>
-    <track>
-      <title>Bored And Razed</title>
-      <creator>The Raconteurs</creator>
-    </track>
-    <track>
-      <title>Sad Cowboy</title>
-      <creator>Goat Girl</creator>
-    </track>
-    <track>
-      <title>Go Where You Feel The Most Alive</title>
-      <creator>Råttanson</creator>
-    </track>
-    <track>
-      <title>Searching For The Ghost</title>
-      <creator>Heartless Bastards</creator>
-    </track>
-    <track>
-      <title>Ivy</title>
-      <creator>Worldpeace DMT</creator>
-    </track>
-    <track>
-      <title>Victory</title>
-      <creator>PJ Harvey</creator>
-    </track>
-    <track>
-      <title>Zephyr</title>
-      <creator>Raised On Candy</creator>
-    </track>
-    <track>
-      <title>Emotion Sickness</title>
-      <creator>Queens of the Stone Age</creator>
-    </track>
-    <track>
-      <title>Rusholme Ruffians</title>
-      <creator>The Smiths</creator>
-    </track>
-    <track>
-      <title>Runners Of The Sun</title>
-      <creator>Shearwater</creator>
-    </track>
-    <track>
-      <title>Panic!</title>
-      <creator>Hash Redactor</creator>
-    </track>
-    <track>
-      <title>Rearview</title>
-      <creator>Badvril</creator>
-    </track>
-    <track>
-      <title>Captive</title>
-      <creator>Ume</creator>
-    </track>
-    <track>
-      <title>Love and the Law</title>
-      <creator>Dead Anyway</creator>
-    </track>
-    <track>
-      <title>Connected</title>
-      <creator>Stereo MCs</creator>
-    </track>
-    <track>
-      <title>Magic Lanterns</title>
-      <creator>Guillermo Sexo</creator>
-    </track>
-    <track>
-      <title>Fade to You</title>
-      <creator>Dope Body</creator>
-    </track>
-    <track>
-      <title>Mistakes</title>
-      <creator>EELS</creator>
-    </track>
-    <track>
-      <title>Gravity's Pull</title>
-      <creator>Soft Loft</creator>
-    </track>
-    <track>
-      <title>The Evening</title>
-      <creator>Thao &amp; The Get Down Stay Down</creator>
-    </track>
-    <track>
-      <title>you give all your love away</title>
-      <creator>Ceylon Sailor</creator>
-    </track>
-    <track>
-      <title>God Is A Circle</title>
-      <creator>Yves Tumor</creator>
-    </track>
-    <track>
-      <title>Tears (acoustic)</title>
-      <creator>The Chameleons</creator>
-    </track>
-    <track>
-      <title>Illumination</title>
-      <creator>Broadcast</creator>
-    </track>
-    <track>
-      <title>(to all the) Sweaty People</title>
-      <creator>BOAT</creator>
-    </track>
-    <track>
-      <title>Drugs</title>
-      <creator>Walter Daniels &amp; Jack Oblivian</creator>
-    </track>
-    <track>
-      <title>Big Blue Ocean</title>
-      <creator>XUAN</creator>
-    </track>
-    <track>
-      <title>Moths</title>
-      <creator>Kristin Hersh</creator>
-    </track>
-    <track>
-      <title>Siri, Open Tinder</title>
-      <creator>Childbirth</creator>
-    </track>
-    <track>
-      <title>Breakfast, Coffee, Lunch, Internet</title>
-      <creator>Boats</creator>
-    </track>
-    <track>
-      <title>Say</title>
-      <creator>Mikal Cronin</creator>
-    </track>
-    <track>
-      <title>Cough Syrup</title>
-      <creator>Places To Hide</creator>
-    </track>
-    <track>
-      <title>House of I</title>
-      <creator>The Afghan Whigs</creator>
-    </track>
-    <track>
-      <title>Disappearing</title>
-      <creator>Overlake</creator>
-    </track>
-    <track>
-      <title>The Mirror</title>
-      <creator>The Early Years</creator>
-    </track>
-    <track>
-      <title>A Heat Rash In The Shape Of The Show Me State, Or, Letters From Me To Charlotte</title>
-      <creator>Los Campesinos!</creator>
-    </track>
-    <track>
-      <title>Cha Cha Twist</title>
-      <creator>Detroit Cobras</creator>
-    </track>
-    <track>
-      <title>The Pirate's Gospel</title>
-      <creator>Alela Diane</creator>
-    </track>
-    <track>
-      <title>Welcome to Earth</title>
-      <creator>Death Valley Girls</creator>
-    </track>
-    <track>
-      <title>Keep The Grubs Out</title>
-      <creator>The Chats</creator>
-    </track>
-    <track>
-      <title>Roman Godlike Man</title>
-      <creator>Temples</creator>
-    </track>
-    <track>
-      <title>I Come From The Mountain</title>
-      <creator>Thee Oh Sees</creator>
-    </track>
-    <track>
-      <title>Exit Wounds</title>
-      <creator>Skull Practitioners</creator>
-    </track>
-    <track>
-      <title>Sunday Afternoon</title>
-      <creator>The Black Angels</creator>
-    </track>
-    <track>
-      <title>Do As I Please</title>
-      <creator>Adult DVD</creator>
-    </track>
-    <track>
-      <title>Julia Take Your Man Home</title>
-      <creator>Wolf Parade</creator>
-    </track>
-    <track>
-      <title>Florian Saucer Attack</title>
-      <creator>Black Mountain</creator>
-    </track>
-    <track>
-      <title>Ready Steady Go</title>
-      <creator>Generation X</creator>
-    </track>
-    <track>
-      <title>March On For Pax Romana</title>
-      <creator>Psychedelic Porn Crumpets</creator>
-    </track>
-    <track>
-      <title>We're All Screwed</title>
-      <creator>Laveda</creator>
-    </track>
-    <track>
-      <title>I Do Not Dare To Dream</title>
-      <creator>Teenage Fanclub</creator>
-    </track>
-    <track>
-      <title>I'm A Lonely Night Driver</title>
-      <creator>The Gonks</creator>
-    </track>
-    <track>
-      <title>The Floor</title>
-      <creator>GRUB</creator>
-    </track>
-    <track>
-      <title>Under My Thumb</title>
-      <creator>The Rolling Stones</creator>
-    </track>
-    <track>
-      <title>Bizarre Love Triangle</title>
-      <creator>New Order</creator>
-    </track>
-    <track>
-      <title>Transition From Nowhere to Nowhere</title>
-      <creator>Ezra Furman</creator>
-    </track>
-    <track>
-      <title>Nothing in This World Can Stop Me Worryin' Bout That Girl</title>
-      <creator>Solvents</creator>
-    </track>
-    <track>
-      <title>Superstar</title>
-      <creator>Stalefish</creator>
-    </track>
-    <track>
-      <title>Slowly Slowly</title>
-      <creator>The Mowgli's</creator>
-    </track>
-    <track>
-      <title>Hangover</title>
-      <creator>Cooper and The Night Owls</creator>
-    </track>
-    <track>
-      <title>Help Me Mummy's Gone</title>
-      <creator>The Game</creator>
-    </track>
-    <track>
-      <title>Hurt</title>
-      <creator>Nine Inch Nails</creator>
-    </track>
-    <track>
-      <title>2 2=5 (The Lukewarm)</title>
-      <creator>Radiohead</creator>
-    </track>
-    <track>
-      <title>I Feel Good</title>
-      <creator>MAN ON MAN</creator>
-    </track>
-    <track>
-      <title>Can't Explode</title>
-      <creator>Young Hines</creator>
-    </track>
-    <track>
-      <title>I Spend My Time Crying</title>
-      <creator>Twisted Teens</creator>
-    </track>
-    <track>
-      <title>A Girl Like You (LP Version)</title>
-      <creator>Edwyn Collins</creator>
-    </track>
-    <track>
-      <title>Polaroids From Mars</title>
-      <creator>Tullycraft</creator>
-    </track>
-    <track>
-      <title>Slow</title>
-      <creator>The Mary Onettes</creator>
-    </track>
-    <track>
-      <title>Hell Of A Season</title>
-      <creator>The Black Keys</creator>
-    </track>
-    <track>
-      <title>Robot On Fire</title>
-      <creator>The Old-Fashioned Way</creator>
-    </track>
-    <track>
-      <title>The Deli</title>
-      <creator>Cor de Lux</creator>
-    </track>
-    <track>
-      <title>Skim Milk</title>
-      <creator>Flasher</creator>
-    </track>
-    <track>
-      <title>Day In The Sun</title>
-      <creator>Teenage Fanclub</creator>
-    </track>
-    <track>
-      <title>A-Punk</title>
-      <creator>Vampire Weekend</creator>
-    </track>
-    <track>
-      <title>Smith</title>
-      <creator>Glass House</creator>
-    </track>
-    <track>
-      <title>Widow</title>
-      <creator>Working Men's Club</creator>
-    </track>
-    <track>
-      <title>Prefrontal Cortex</title>
-      <creator>GRUB</creator>
-    </track>
-    <track>
-      <title>Please Stop Dancing</title>
-      <creator>The Magnetic Fields</creator>
-    </track>
-    <track>
-      <title>Model Citizen</title>
-      <creator>Clinic</creator>
-    </track>
-    <track>
-      <title>Everything You Do</title>
-      <creator>The Suffrajets</creator>
-    </track>
-    <track>
-      <title>Ekpyrosis</title>
-      <creator>Lathe of Heaven</creator>
-    </track>
-    <track>
-      <title>Car</title>
-      <creator>Julian</creator>
-    </track>
-    <track>
-      <title>Memories</title>
-      <creator>Public Image Ltd.</creator>
-    </track>
-    <track>
-      <title>Goldenrod</title>
-      <creator>Little Window</creator>
-    </track>
-    <track>
-      <title>Always Saturday</title>
-      <creator>Guadalcanal Diary</creator>
-    </track>
-    <track>
-      <title>F U WANT IT</title>
-      <creator>Soft Loft</creator>
-    </track>
-    <track>
-      <title>Just A Lovely Day</title>
-      <creator>Jaill</creator>
-    </track>
-    <track>
-      <title>Gouge Away</title>
-      <creator>Pixies</creator>
-    </track>
-    <track>
-      <title>The First Song</title>
-      <creator>Band Of Horses</creator>
-    </track>
-    <track>
-      <title>I Saw You Blink</title>
-      <creator>Stornoway</creator>
-    </track>
-    <track>
-      <title>Sunset</title>
-      <creator>Hollow Star</creator>
-    </track>
-    <track>
-      <title>Godzilla</title>
-      <creator>Blue Oyster Cult</creator>
-    </track>
-    <track>
-      <title>Return My Head</title>
-      <creator>The Murder Capital</creator>
-    </track>
-    <track>
-      <title>No Show</title>
-      <creator>Regurgitator</creator>
-    </track>
-    <track>
-      <title>All I Wanna Do Is Live</title>
-      <creator>Flaamingos</creator>
-    </track>
-    <track>
-      <title>Holiday</title>
-      <creator>1986</creator>
-    </track>
-    <track>
-      <title>When We First Met</title>
-      <creator>Twisted Teens</creator>
-    </track>
-    <track>
-      <title>Heft</title>
-      <creator>Japanese Breakfast</creator>
-    </track>
-    <track>
-      <title>Cut To The Quick</title>
-      <creator>Olden Yolk</creator>
-    </track>
-    <track>
-      <title>Epic Problem</title>
-      <creator>Fugazi</creator>
-    </track>
-    <track>
-      <title>Fought The Bear</title>
-      <creator>Lucinda Black Bear</creator>
-    </track>
-    <track>
-      <title>The Ballad of Satan’s Bride</title>
-      <creator>The Bad Ends</creator>
-    </track>
-    <track>
-      <title>There Was You</title>
-      <creator>Teenage Fanclub</creator>
-    </track>
-    <track>
-      <title>Overtime</title>
-      <creator>U.S. Girls</creator>
-    </track>
-    <track>
-      <title>You You You</title>
-      <creator>Arab Strap</creator>
-    </track>
-    <track>
-      <title>Mary Boone</title>
-      <creator>Vampire Weekend</creator>
-    </track>
-    <track>
-      <title>Für Hildegard von Bingen</title>
-      <creator>Devendra Banhart</creator>
-    </track>
-    <track>
-      <title>A.D.D. Life</title>
-      <creator>So So Glos</creator>
-    </track>
-    <track>
-      <title>Dr. Stone</title>
-      <creator>The Leaves</creator>
-    </track>
-    <track>
-      <title>Tongue</title>
-      <creator>Fontaines D.C.</creator>
-    </track>
-    <track>
-      <title>AWM</title>
-      <creator>Spiral Stairs</creator>
-    </track>
-    <track>
-      <title>Get Away From Me (I Think I'll Love You Soon)</title>
-      <creator>Julia Jacklin</creator>
-    </track>
-    <track>
-      <title>Month Of Sundays</title>
-      <creator>Metronomy</creator>
-    </track>
-    <track>
-      <title>Change Your Mind</title>
-      <creator>Bully</creator>
-    </track>
-    <track>
-      <title>Johnny</title>
-      <creator>Sofi Tukker</creator>
-    </track>
-    <track>
-      <title>Back to Nature</title>
-      <creator>Clinic</creator>
-    </track>
-    <track>
-      <title>Sunny Love Song</title>
-      <creator>Bob Mould</creator>
-    </track>
-    <track>
-      <title>No One's Ready</title>
-      <creator>Dinosaur Jr.</creator>
-    </track>
-    <track>
-      <title>Daisy</title>
-      <creator>Fang Island</creator>
-    </track>
-    <track>
-      <title>Boys Who Rape (Should All Be Destroyed)</title>
-      <creator>The Raveonettes</creator>
-    </track>
-    <track>
-      <title>Crippling Self Doubt And A General Lack Of Self Confidence</title>
-      <creator>Courtney Barnett</creator>
-    </track>
-    <track>
-      <title>Shame and Fortune</title>
-      <creator>Yeah Yeah Yeahs</creator>
-    </track>
-    <track>
-      <title>The Death Of Indie (Tedit)</title>
-      <creator>Art d'Ecco</creator>
-    </track>
-    <track>
-      <title>I Miss You Beau Velasco</title>
-      <creator>The Death Set</creator>
-    </track>
-    <track>
-      <title>Foreverrr</title>
-      <creator>Computerwife</creator>
-    </track>
-    <track>
-      <title>Manipulator</title>
-      <creator>Ty Segall</creator>
-    </track>
-    <track>
-      <title>The Puppet</title>
-      <creator>Echo &amp; the Bunnymen</creator>
-    </track>
-    <track>
-      <title>Never Cry Wolf (ft. Reva DeVito)</title>
-      <creator>Dark Time Sunshine</creator>
-    </track>
-    <track>
-      <title>Demon Dance</title>
-      <creator>Surfer Blood</creator>
-    </track>
-    <track>
-      <title>blocking a scene you can't remember</title>
-      <creator>PISS</creator>
-    </track>
-    <track>
-      <title>Hey Man (Now You're Really Living)</title>
-      <creator>Eels</creator>
-    </track>
-    <track>
-      <title>What's The Rumpus?</title>
-      <creator>Jack White</creator>
-    </track>
-    <track>
-      <title>Fight Them Back</title>
-      <creator>Steve Mason</creator>
-    </track>
-    <track>
-      <title>Easy To See</title>
-      <creator>Erasers</creator>
-    </track>
-    <track>
-      <title>Whammy-O</title>
-      <creator>The Go! Team</creator>
-    </track>
-    <track>
-      <title>No More Kings</title>
-      <creator>Artichoke</creator>
-    </track>
-    <track>
-      <title>Under The Bed</title>
-      <creator>Salad Boys</creator>
-    </track>
-    <track>
-      <title>Memphis, Texas</title>
-      <creator>The Afghan Whigs</creator>
-    </track>
-    <track>
-      <title>White Wall</title>
-      <creator>Plague Vendor</creator>
-    </track>
-    <track>
-      <title>Second Skin</title>
-      <creator>The Chameleons</creator>
-    </track>
-    <track>
-      <title>Terminal Amusements</title>
-      <creator>Drakulas</creator>
-    </track>
-    <track>
-      <title>Snakeskin</title>
-      <creator>Deerhunter</creator>
-    </track>
-    <track>
-      <title>If I Had The Hand Of God</title>
-      <creator>Julia Jacklin</creator>
-    </track>
-    <track>
-      <title>Come On</title>
-      <creator>I'm From Barcelona</creator>
-    </track>
-    <track>
-      <title>Alogia</title>
-      <creator>Gilla Band</creator>
-    </track>
-    <track>
-      <title>So Serious</title>
-      <creator>Polite Sleeper</creator>
-    </track>
-    <track>
-      <title>Let It Play</title>
-      <creator>Cyann &amp; BEN</creator>
-    </track>
-    <track>
-      <title>Circumference</title>
-      <creator>Working Men's Club</creator>
-    </track>
-    <track>
-      <title>Turquoise Tandem Cycle</title>
-      <creator>Jason Crest</creator>
-    </track>
-    <track>
-      <title>Bottomless Pit</title>
-      <creator>TVOD</creator>
-    </track>
-    <track>
-      <title>Mystify</title>
-      <creator>INXS</creator>
-    </track>
-    <track>
-      <title>Mona Lisa (Time Edit)</title>
-      <creator>Wishy</creator>
-    </track>
-    <track>
-      <title>Wild Man On The Loose</title>
-      <creator>Dave Alvin and Phil Alvin</creator>
-    </track>
-    <track>
-      <title>Oh My</title>
-      <creator>Mellowdrone</creator>
-    </track>
-    <track>
-      <title>Silence</title>
-      <creator>Galore</creator>
-    </track>
-    <track>
-      <title>Bombing Out</title>
-      <creator>Jack White</creator>
-    </track>
-    <track>
-      <title>Like a Movie</title>
-      <creator>BACKHOUSE</creator>
-    </track>
-    <track>
-      <title>Helen of Troy</title>
-      <creator>OMD</creator>
-    </track>
-    <track>
-      <title>You Didn't Know</title>
-      <creator>Computerwife</creator>
-    </track>
-    <track>
-      <title>See Saw</title>
-      <creator>Edie Sedgwick</creator>
-    </track>
-    <track>
-      <title>Mad As Hell</title>
-      <creator>U.S. Girls</creator>
-    </track>
-    <track>
-      <title>The Freest Man</title>
-      <creator>Tilly And The Wall</creator>
-    </track>
-    <track>
-      <title>3 Umbrellas</title>
-      <creator>Avey Tare</creator>
-    </track>
-    <track>
-      <title>Incubation</title>
-      <creator>Joy Division</creator>
-    </track>
-    <track>
-      <title>Fare Thee Well, Miss Carousel</title>
-      <creator>The Lemonheads</creator>
-    </track>
-    <track>
-      <title>Dishes In The Dark</title>
-      <creator>Sink Tapes</creator>
-    </track>
-    <track>
-      <title>All Smiles Over Here :)</title>
-      <creator>The Garden</creator>
-    </track>
-    <track>
-      <title>Friends</title>
-      <creator>Levitation Room</creator>
-    </track>
-    <track>
-      <title>Loner</title>
-      <creator>Boyhood</creator>
-    </track>
-    <track>
-      <title>Feel the Fuzz</title>
-      <creator>Adam Camm</creator>
-    </track>
-    <track>
-      <title>I hope my dreams will reach you</title>
-      <creator>The Cat's Miaow</creator>
-    </track>
-    <track>
-      <title>Miasma Sky</title>
-      <creator>Baths</creator>
-    </track>
-    <track>
-      <title>Lovin' Man</title>
-      <creator>The Lower 48</creator>
-    </track>
-    <track>
-      <title>you are freaking out</title>
-      <creator>CLIFFFS</creator>
-    </track>
-    <track>
-      <title>Endless Love</title>
-      <creator>Thao &amp; The Get Down Stay Down</creator>
-    </track>
-    <track>
-      <title>Time Speeds</title>
-      <creator>The Aerotrope Guild</creator>
-    </track>
-    <track>
-      <title>Yr Op-Ed Won’t Get You Into Heaven Anymore</title>
-      <creator>Lex Walton</creator>
-    </track>
-    <track>
-      <title>Hammer In My Skull</title>
-      <creator>Emetrex</creator>
-    </track>
-    <track>
-      <title>Bone Machine</title>
-      <creator>Pixies</creator>
-    </track>
-    <track>
-      <title>Connect The Dots</title>
-      <creator>Moaning</creator>
-    </track>
-    <track>
-      <title>The Dog Hour</title>
-      <creator>The Fallout Trust</creator>
-    </track>
-    <track>
-      <title>Be a Man</title>
-      <creator>Arab Strap</creator>
-    </track>
-    <track>
-      <title>Magical Touch</title>
-      <creator>The Wans</creator>
-    </track>
-    <track>
-      <title>Waiting For Fisher</title>
-      <creator>Gurriers</creator>
-    </track>
-    <track>
-      <title>Vase</title>
-      <creator>Miike Snow</creator>
     </track>
   </trackList>
 </playlist>
