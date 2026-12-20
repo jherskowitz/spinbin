@@ -3,8 +3,32 @@
   <info>https://bagelradio.com/</info>
   <creator>bagelradio.com</creator>
   <image>https://jherskowitz.github.io/spinbin/logos/bagelradio.svg</image>
-  <date>2026-12-19T15:19:43+00:00</date>
+  <date>2026-12-20T15:31:12+00:00</date>
   <trackList>
+    <track>
+      <title>The Worst Among Us (feat. Jason Williamson)</title>
+      <creator>Dead Pioneers</creator>
+    </track>
+    <track>
+      <title>Alogia</title>
+      <creator>Gilla Band</creator>
+    </track>
+    <track>
+      <title>NOT TODAY</title>
+      <creator>Kim Gordon</creator>
+    </track>
+    <track>
+      <title>Be a Man</title>
+      <creator>Arab Strap</creator>
+    </track>
+    <track>
+      <title>Nothing Happens Twice</title>
+      <creator>Gurriers</creator>
+    </track>
+    <track>
+      <title>Bottomless Pit</title>
+      <creator>TVOD</creator>
+    </track>
     <track>
       <title>Evie</title>
       <creator>Holy Fuck</creator>
@@ -126,26 +150,6 @@
       <creator>Yard Act</creator>
     </track>
     <track>
-      <title>Thunderbolt II</title>
-      <creator>The Crooked Stuff</creator>
-    </track>
-    <track>
-      <title>The Gift</title>
-      <creator>The Early Years</creator>
-    </track>
-    <track>
-      <title>Soft Cover</title>
-      <creator>Widowspeak</creator>
-    </track>
-    <track>
-      <title>We Outlast Them All</title>
-      <creator>Guided By Voices</creator>
-    </track>
-    <track>
-      <title>More Bad Miles Of Road</title>
-      <creator>Little Barrie</creator>
-    </track>
-    <track>
       <title>Spook the Market</title>
       <creator>Chaepter</creator>
     </track>
@@ -190,14 +194,6 @@
       <creator>Outer Shapes</creator>
     </track>
     <track>
-      <title>House of I</title>
-      <creator>The Afghan Whigs</creator>
-    </track>
-    <track>
-      <title>Sunset</title>
-      <creator>Hollow Star</creator>
-    </track>
-    <track>
       <title>This Is Not Heaven</title>
       <creator>Lowsunday</creator>
     </track>
@@ -230,10 +226,6 @@
       <creator>The Black Drumset</creator>
     </track>
     <track>
-      <title>Void</title>
-      <creator>TANGIENTS</creator>
-    </track>
-    <track>
       <title>3 Hits</title>
       <creator>Two-Man Giant Squid</creator>
     </track>
@@ -244,18 +236,6 @@
     <track>
       <title>County Fair Gold</title>
       <creator>King Ropes</creator>
-    </track>
-    <track>
-      <title>Tears Are</title>
-      <creator>The Orielles</creator>
-    </track>
-    <track>
-      <title>Hard Drive, Ontario</title>
-      <creator>Kiwi Jr.</creator>
-    </track>
-    <track>
-      <title>Take it Away</title>
-      <creator>Shaky</creator>
     </track>
     <track>
       <title>idle hours</title>
@@ -802,32 +782,52 @@
       <creator>Cola</creator>
     </track>
     <track>
-      <title>The Worst Among Us (feat. Jason Williamson)</title>
-      <creator>Dead Pioneers</creator>
+      <title>Thunderbolt II</title>
+      <creator>The Crooked Stuff</creator>
     </track>
     <track>
-      <title>Alogia</title>
-      <creator>Gilla Band</creator>
+      <title>The Gift</title>
+      <creator>The Early Years</creator>
     </track>
     <track>
-      <title>NOT TODAY</title>
-      <creator>Kim Gordon</creator>
+      <title>Soft Cover</title>
+      <creator>Widowspeak</creator>
     </track>
     <track>
-      <title>Be a Man</title>
-      <creator>Arab Strap</creator>
+      <title>We Outlast Them All</title>
+      <creator>Guided By Voices</creator>
     </track>
     <track>
-      <title>Nothing Happens Twice</title>
-      <creator>Gurriers</creator>
-    </track>
-    <track>
-      <title>Bottomless Pit</title>
-      <creator>TVOD</creator>
+      <title>More Bad Miles Of Road</title>
+      <creator>Little Barrie</creator>
     </track>
     <track>
       <title>Mean To Be Mean</title>
       <creator>Swansea Sound</creator>
+    </track>
+    <track>
+      <title>House of I</title>
+      <creator>The Afghan Whigs</creator>
+    </track>
+    <track>
+      <title>Sunset</title>
+      <creator>Hollow Star</creator>
+    </track>
+    <track>
+      <title>Void</title>
+      <creator>TANGIENTS</creator>
+    </track>
+    <track>
+      <title>Tears Are</title>
+      <creator>The Orielles</creator>
+    </track>
+    <track>
+      <title>Hard Drive, Ontario</title>
+      <creator>Kiwi Jr.</creator>
+    </track>
+    <track>
+      <title>Take it Away</title>
+      <creator>Shaky</creator>
     </track>
     <track>
       <title>The Rain Felt Kind</title>
