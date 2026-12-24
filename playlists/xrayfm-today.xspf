@@ -3,8 +3,643 @@
   <info>https://xray.fm/playlist</info>
   <creator>xray.fm</creator>
   <image>https://jherskowitz.github.io/spinbin/logos/xrayfm.svg</image>
-  <date>2026-12-23T16:59:05+00:00</date>
+  <date>2026-12-24T16:59:04+00:00</date>
   <trackList>
+    <track>
+      <title>Tied To You</title>
+      <creator>The Gentle Spring</creator>
+      <album>Tied To You - Single</album>
+    </track>
+    <track>
+      <title>Tumble Baby</title>
+      <creator>Whitmer Thomas</creator>
+      <album>Green Room Blues</album>
+    </track>
+    <track>
+      <title>Todo Puede Cambiar</title>
+      <creator>Trish Toledo</creator>
+      <album>Todo Puede Cambiar - Single</album>
+    </track>
+    <track>
+      <title>This Song</title>
+      <creator>Sour Worm</creator>
+      <album>Fly</album>
+    </track>
+    <track>
+      <title>Sentimental You</title>
+      <creator>Smallie</creator>
+      <album>Sentimental You - Single</album>
+    </track>
+    <track>
+      <title>Taxidermy (feat. Q-Tip)</title>
+      <creator>Roc Marciano</creator>
+      <album>Mount Marci II</album>
+    </track>
+    <track>
+      <title>Marvel</title>
+      <creator>Riverside</creator>
+      <album>Taste</album>
+    </track>
+    <track>
+      <title>Song About Love</title>
+      <creator>Reuben &amp; The Dark</creator>
+      <album>If You Know Me You Know My Brother</album>
+    </track>
+    <track>
+      <title>Just As Well (Live At Power Station)</title>
+      <creator>Panda Bear</creator>
+      <album>PB Band Live 25 At Power Station</album>
+    </track>
+    <track>
+      <title>Justine</title>
+      <creator>Morphine</creator>
+      <album>Cocoon</album>
+    </track>
+    <track>
+      <title>Calling You</title>
+      <creator>Mireal</creator>
+      <album>Picking Memories</album>
+    </track>
+    <track>
+      <title>Holding Back Secrets</title>
+      <creator>Junior Boys</creator>
+      <album>Holding Back Secrets - Single</album>
+    </track>
+    <track>
+      <title>On &amp; On</title>
+      <creator>Joyer</creator>
+      <album>On &amp; On - Single</album>
+    </track>
+    <track>
+      <title>Suffering</title>
+      <creator>Jonas De Kesel</creator>
+      <album>Ouroboros</album>
+    </track>
+    <track>
+      <title>Fragile Assertion</title>
+      <creator>James Barrett</creator>
+      <album>Now That I've Seen The Light</album>
+    </track>
+    <track>
+      <title>Mind Moves On</title>
+      <creator>Helado Negro &amp; Sō Percussion</creator>
+      <album>Mind Moves On - Single</album>
+    </track>
+    <track>
+      <title>Baby On The Radio Forever</title>
+      <creator>Erasure</creator>
+      <album>Baby On The Radio Forever - Single</album>
+    </track>
+    <track>
+      <title>Avalanche</title>
+      <creator>Eaten By Trees</creator>
+      <album>Avalanche - Single</album>
+    </track>
+    <track>
+      <title>Crudo (feat. Nathan Haines)</title>
+      <creator>Dublon</creator>
+      <album>Sweet Nothings - Single</album>
+    </track>
+    <track>
+      <title>No Answer</title>
+      <creator>Dirty Fences</creator>
+      <album>Off The Rockers</album>
+    </track>
+    <track>
+      <title>Frown</title>
+      <creator>Diane Marie Kloba</creator>
+      <album>For The Dreamers</album>
+    </track>
+    <track>
+      <title>Swingin' Party</title>
+      <creator>Dean Johnson</creator>
+      <album>Swingin' Party - Single</album>
+    </track>
+    <track>
+      <title>Smile More</title>
+      <creator>Crystal Eyes</creator>
+      <album>Secret Oscillator</album>
+    </track>
+    <track>
+      <title>Beltane</title>
+      <creator>The Conspiracy</creator>
+      <album>Beltane - Single</album>
+    </track>
+    <track>
+      <title>(What's So Funny 'Bout) Peace, Love, &amp; Understanding</title>
+      <creator>Cheekface</creator>
+      <album>Secondhand Suckers: The Covers</album>
+    </track>
+    <track>
+      <title>Girl At The Door</title>
+      <creator>Brimheim Girl</creator>
+      <album>At The Door - Single</album>
+    </track>
+    <track>
+      <title>Labor Of Lust</title>
+      <creator>Book/Spirit</creator>
+      <album>Catastrophizer</album>
+    </track>
+    <track>
+      <title>Cry With Me</title>
+      <creator>Bonny Doon</creator>
+      <album>Cry With Me - Single</album>
+    </track>
+    <track>
+      <title>Wrecked</title>
+      <creator>Bliss Abyss</creator>
+      <album>Bliss Abyss</album>
+    </track>
+    <track>
+      <title>Spiracle</title>
+      <creator>Black Moth Super Rainbow &amp; The Octopus Project</creator>
+      <album>Spiracle - Single</album>
+    </track>
+    <track>
+      <title>Go Down To The Water</title>
+      <creator>Billy Bragg &amp; Wilco</creator>
+      <album>Mermaid Avenue: The Complete Sessions</album>
+    </track>
+    <track>
+      <title>Secret World</title>
+      <creator>Bathrobe</creator>
+      <album>Secret World - Single</album>
+    </track>
+    <track>
+      <title>Caught (Demo)</title>
+      <creator>Anna Domino</creator>
+      <album>East &amp; West + Singles &amp; Demos</album>
+    </track>
+    <track>
+      <title>Deck The Halls</title>
+      <creator>Rob Halford</creator>
+      <album>Celestial</album>
+    </track>
+    <track>
+      <title>Dead Christmas</title>
+      <creator>Monster Magnet</creator>
+      <album>Dopes To Infinity</album>
+    </track>
+    <track>
+      <title>Black Winter Day</title>
+      <creator>Amorphis</creator>
+      <album>Tales From the Thousand Lakes</album>
+    </track>
+    <track>
+      <title>Awaiting The Winter Frost</title>
+      <creator>Sentenced</creator>
+      <album>North From Here</album>
+    </track>
+    <track>
+      <title>No Presents For Christmas</title>
+      <creator>King Diamond</creator>
+      <album>A Dangerous Meeting</album>
+    </track>
+    <track>
+      <title>Christmas With The Devil</title>
+      <creator>Spinal Tap</creator>
+      <album>single A-side</album>
+    </track>
+    <track>
+      <title>Holiday</title>
+      <creator>Scorpions</creator>
+      <album>Lovedrive</album>
+    </track>
+    <track>
+      <title>Riverbottom Nightmare Band</title>
+      <creator>Paul Williams</creator>
+      <album>Jim Henson's Emmet Otter's Jug Band Christmas</album>
+    </track>
+    <track>
+      <title>Winter</title>
+      <creator>Judas Priest</creator>
+      <album>Rocka Rolla (50th Anniversary Edition)</album>
+    </track>
+    <track>
+      <title>Winter And My Soul</title>
+      <creator>Grand Funk Railroad</creator>
+      <album>Grand Funk</album>
+    </track>
+    <track>
+      <title>Christmas</title>
+      <creator>The Who</creator>
+      <album>Tommy</album>
+    </track>
+    <track>
+      <title>Vagrant Winter</title>
+      <creator>Bob Seger &amp; The Last Heard</creator>
+      <album>single A-side</album>
+    </track>
+    <track>
+      <title>Christmas Time (Is Here Again)</title>
+      <creator>The Beatles</creator>
+      <album>Free As A Bird single</album>
+    </track>
+    <track>
+      <title>Don't Believe In Christmas</title>
+      <creator>The Sonics</creator>
+      <album>Have Love Will Control</album>
+    </track>
+    <track>
+      <title>Christmas / Sarajevo 12/24</title>
+      <creator>Trans-Siberian Orchestra</creator>
+      <album>Christmas Eve and Other Stor</album>
+    </track>
+    <track>
+      <title>ma ma minta makan</title>
+      <creator>benyamin suaeb</creator>
+      <album>funky kromong</album>
+    </track>
+    <track>
+      <title>in the midnight hour</title>
+      <creator>gary wilson</creator>
+      <album>forgotten lovers</album>
+    </track>
+    <track>
+      <title>silicone on sapphire</title>
+      <creator>the clash</creator>
+      <album>sandinista</album>
+    </track>
+    <track>
+      <title>lunch hour pops</title>
+      <creator>Broadcast</creator>
+      <album>ha ha sound</album>
+    </track>
+    <track>
+      <title>beautiful flyaway</title>
+      <creator>alice cooper</creator>
+      <album>easy action</album>
+    </track>
+    <track>
+      <title>dreams of you</title>
+      <creator>cindy lee</creator>
+      <album>diamond jubilee</album>
+    </track>
+    <track>
+      <title>china my china</title>
+      <creator>brian eno</creator>
+      <album>taking tiger by mountain (by strategy)</album>
+    </track>
+    <track>
+      <title>egomaniac's kis</title>
+      <creator>DNA</creator>
+      <album>no new york</album>
+    </track>
+    <track>
+      <title>pop orbite</title>
+      <creator>chico magnetic band</creator>
+      <album>chico magnetic band</album>
+    </track>
+    <track>
+      <title>i spend all day waiting for night</title>
+      <creator>andre 3000</creator>
+      <album>7 piano sketches</album>
+    </track>
+    <track>
+      <title>Sing Swan Song</title>
+      <creator>Can</creator>
+      <album>Ege Bamyasi</album>
+    </track>
+    <track>
+      <title>late night</title>
+      <creator>syd barrett</creator>
+      <album>the madcap laughs</album>
+    </track>
+    <track>
+      <title>ocean</title>
+      <creator>the velvet underground</creator>
+      <album>peel slowly and see</album>
+    </track>
+    <track>
+      <title>Little Red Lights</title>
+      <creator>Todd Rundgren</creator>
+      <album>Something / Anything</album>
+    </track>
+    <track>
+      <title>babe</title>
+      <creator>u.s. maple</creator>
+      <album>acre thrills</album>
+    </track>
+    <track>
+      <title>you'll have to go sideways</title>
+      <creator>the soft boys</creator>
+      <album>underwater moonlight</album>
+    </track>
+    <track>
+      <title>Some Other December</title>
+      <creator>The Evergreen Trio</creator>
+      <album>The Evergreen Trio</album>
+    </track>
+    <track>
+      <title>Wintertime</title>
+      <creator>The Brightest Comet</creator>
+      <album>Demo</album>
+    </track>
+    <track>
+      <title>Snowed Skyline</title>
+      <creator>Proudentall</creator>
+      <album>Snowed Skyline / Island</album>
+    </track>
+    <track>
+      <title>Sugar Snow</title>
+      <creator>Dahlia Seed</creator>
+      <album>Survived By</album>
+    </track>
+    <track>
+      <title>The Gin Mills</title>
+      <creator>The Sonora Pine</creator>
+      <album>The Sonora Pine</album>
+    </track>
+    <track>
+      <title>My Neighbourhood</title>
+      <creator>Toboggan</creator>
+      <album>Picket Fences</album>
+    </track>
+    <track>
+      <title>Wintermitts</title>
+      <creator>Julie Doiron</creator>
+      <album>Heart And Crime</album>
+    </track>
+    <track>
+      <title>Now It's Coming Back</title>
+      <creator>Duster</creator>
+      <album>Contemporary Movement</album>
+    </track>
+    <track>
+      <title>&amp;Serenading</title>
+      <creator>Mineral</creator>
+      <album>EndSerenading</album>
+    </track>
+    <track>
+      <title>I've Forgotten How To Live</title>
+      <creator>Hood</creator>
+      <album>Lee Faust's Million Piece Orchestra</album>
+    </track>
+    <track>
+      <title>Area Of The Triangle</title>
+      <creator>September</creator>
+      <album>Erasmia Pulcella</album>
+    </track>
+    <track>
+      <title>Christmas Card</title>
+      <creator>Jimmy Eat World</creator>
+      <album>Jimmy Eat World / Blueprint</album>
+    </track>
+    <track>
+      <title>All We've Seen</title>
+      <creator>Empress</creator>
+      <album>Empress</album>
+    </track>
+    <track>
+      <title>Amarga Navidad</title>
+      <creator>Los Lobos</creator>
+      <album>Llego Navidad</album>
+    </track>
+    <track>
+      <title>Running Shoes</title>
+      <creator>Ivan Ave</creator>
+      <album>Every Eye</album>
+    </track>
+    <track>
+      <title>Auld Lang Sine Wave</title>
+      <creator>Nation of Language</creator>
+      <album>Auld Lang Sine Wave</album>
+    </track>
+    <track>
+      <title>Government Health Warning</title>
+      <creator>The Legendary Pink Dots</creator>
+      <album>X-Mas Card for Outerspace</album>
+    </track>
+    <track>
+      <title>Time For Love</title>
+      <creator>The Yuletime Lifters</creator>
+      <album>Time For Love</album>
+    </track>
+    <track>
+      <title>Jiving Sister Fanny</title>
+      <creator>Rolling Stones</creator>
+      <album>Metamorphosis</album>
+    </track>
+    <track>
+      <title>The World Is a Ghetto</title>
+      <creator>War</creator>
+      <album>The World Is a Ghetto</album>
+    </track>
+    <track>
+      <title>Peace In the Valley</title>
+      <creator>Johnny Cash</creator>
+      <album>Johnny Cash At San Quentin</album>
+    </track>
+    <track>
+      <title>Hello Walls</title>
+      <creator>Willie Nelson</creator>
+      <album>Country Special</album>
+    </track>
+    <track>
+      <title>No 1</title>
+      <creator>Jake Xerxes Fussell</creator>
+      <album>The Old beloved Path</album>
+    </track>
+    <track>
+      <title>Help Stamp Out Loneliness</title>
+      <creator>Nancy Sinatra</creator>
+      <album>Country My Way</album>
+    </track>
+    <track>
+      <title>Pretty Paper</title>
+      <creator>Willy Nelson</creator>
+      <album>Pretty Paper</album>
+    </track>
+    <track>
+      <title>My Favorite Things</title>
+      <creator>Kenny Burrell</creator>
+      <album>Have Yourself A Soulful Little Christmas</album>
+    </track>
+    <track>
+      <title>Everybody Knows</title>
+      <creator>Steve Lawrence</creator>
+      <album>Everybody Knows</album>
+    </track>
+    <track>
+      <title>Rose Rogue</title>
+      <creator>St Germaine</creator>
+      <album>Tourist</album>
+    </track>
+    <track>
+      <title>How High The Moon</title>
+      <creator>Perspectives in Percussion</creator>
+      <album>Volume III</album>
+    </track>
+    <track>
+      <title>Holiday Road</title>
+      <creator>Lindsey Buckingham</creator>
+      <album>National Lampoon's Christmas Vacation</album>
+    </track>
+    <track>
+      <title>Why Do I Sleep</title>
+      <creator>Popol Vuh</creator>
+      <album>Agape-Agape</album>
+    </track>
+    <track>
+      <title>Happy Xmas (War Is Over)</title>
+      <creator>John Lennon and the Plastic Ono Band</creator>
+      <album>single</album>
+    </track>
+    <track>
+      <title>Santa Claus Is Back In Town</title>
+      <creator>Elvis Presley</creator>
+      <album>Elvis' Christmas Album</album>
+    </track>
+    <track>
+      <title>Sleigh Ride</title>
+      <creator>The Ronettes</creator>
+      <album>A Christmas Gift For You From Phil Spector</album>
+    </track>
+    <track>
+      <title>Silent Night</title>
+      <creator>Dr. John</creator>
+      <album>single</album>
+    </track>
+    <track>
+      <title>Do They Know It's Christmas?</title>
+      <creator>Band Aid</creator>
+      <album>single</album>
+    </track>
+    <track>
+      <title>Little Drummer Boy</title>
+      <creator>The Dandy Warhols</creator>
+      <album>single</album>
+    </track>
+    <track>
+      <title>Wonderful Christmastime</title>
+      <creator>The Shins</creator>
+      <album>Holidays Rule</album>
+    </track>
+    <track>
+      <title>Christmas, Why You Gotta Do Me Like This</title>
+      <creator>Eels</creator>
+      <album>single</album>
+    </track>
+    <track>
+      <title>So Much Wine</title>
+      <creator>Phoebe Bridgers</creator>
+      <album>single</album>
+    </track>
+    <track>
+      <title>You're All I Want For Christmas</title>
+      <creator>Dean &amp; Britta</creator>
+      <album>A Peace of Us</album>
+    </track>
+    <track>
+      <title>Have Yourself A Merry Little Christmas</title>
+      <creator>Frank Sinatra</creator>
+      <album>A Jolly Christmas</album>
+    </track>
+    <track>
+      <title>Last Christmas</title>
+      <creator>Wham!</creator>
+      <album>single</album>
+    </track>
+    <track>
+      <title>Santa Claus Is Coming To Town</title>
+      <creator>Jackson 5</creator>
+      <album>Christmas Album</album>
+    </track>
+    <track>
+      <title>Fairytale of New York</title>
+      <creator>The Pogues</creator>
+      <album>If I Should Fall from Grace with God</album>
+    </track>
+    <track>
+      <title>i’m a music girl</title>
+      <creator>flung</creator>
+      <album>-</album>
+    </track>
+    <track>
+      <title>I’m not jimmy</title>
+      <creator>john vanderslice</creator>
+      <album>-</album>
+    </track>
+    <track>
+      <title>Life's a Gas</title>
+      <creator>T. Rex</creator>
+      <album>Electric Warrior</album>
+    </track>
+    <track>
+      <title>You in Rehab</title>
+      <creator>Snocaps</creator>
+      <album>Snocaps</album>
+    </track>
+    <track>
+      <title>All the Rage</title>
+      <creator>The Salt Collective</creator>
+      <album>A Brief History of Blindness</album>
+    </track>
+    <track>
+      <title>Maudy La Lune</title>
+      <creator>Bill Fay</creator>
+      <album>From The Bottom of an Old Grandfather Clock</album>
+    </track>
+    <track>
+      <title>Alex Bell</title>
+      <creator>Guided By Voices</creator>
+      <album>single</album>
+    </track>
+    <track>
+      <title>Queen of Globes and Mirrors</title>
+      <creator>Sharp Pins</creator>
+      <album>Balloon Balloon Balloon</album>
+    </track>
+    <track>
+      <title>Down On Me</title>
+      <creator>Good Flying BIrds</creator>
+      <album>Talulah's Tape</album>
+    </track>
+    <track>
+      <title>Jesus Christ</title>
+      <creator>Alex Chilton</creator>
+      <album>Bach's Bottom</album>
+    </track>
+    <track>
+      <title>Inverness</title>
+      <creator>The Loud Family</creator>
+      <album>Plants and Birds and Rocks and Things</album>
+    </track>
+    <track>
+      <title>Can't Get There From Here</title>
+      <creator>R.E.M.</creator>
+      <album>Fables of the Reconstruction</album>
+    </track>
+    <track>
+      <title>Barstool Blues</title>
+      <creator>Neil Young</creator>
+      <album>Zuma</album>
+    </track>
+    <track>
+      <title>I Can't Stand It</title>
+      <creator>Lou Reed</creator>
+      <album>Lou Reed</album>
+    </track>
+    <track>
+      <title>Free Four</title>
+      <creator>Pink Floyd</creator>
+      <album>Obscured by Clouds</album>
+    </track>
+    <track>
+      <title>The Rover</title>
+      <creator>Led Zeppelin</creator>
+      <album>Physical Graffiti</album>
+    </track>
+    <track>
+      <title>Hunter of the Darkness</title>
+      <creator>Zuider Zee</creator>
+      <album>Zeenith</album>
+    </track>
+    <track>
+      <title>New Christmas Hymn</title>
+      <creator>The Minus 5</creator>
+      <album>Dear December</album>
+    </track>
     <track>
       <title>The Diamond Sea</title>
       <creator>Sonic Youth</creator>
@@ -184,411 +819,6 @@
       <title>Seitsemäs taivas</title>
       <creator>Lau Nau</creator>
       <album>Aphrilis</album>
-    </track>
-    <track>
-      <title>Winter</title>
-      <creator>Grey Parade</creator>
-      <album>The Reason</album>
-    </track>
-    <track>
-      <title>Winter Kills</title>
-      <creator>Yazoo</creator>
-      <album>Upstairs At Eric's</album>
-    </track>
-    <track>
-      <title>Winter Part 1</title>
-      <creator>The Fall</creator>
-      <album>Hex Induction Hour</album>
-    </track>
-    <track>
-      <title>Winter</title>
-      <creator>The Sound</creator>
-      <album>Shock Of Daylight</album>
-    </track>
-    <track>
-      <title>Sketch For Winter</title>
-      <creator>The Durutti Column</creator>
-      <album>The Return Of The Durutti Column</album>
-    </track>
-    <track>
-      <title>Winter</title>
-      <creator>The Cure</creator>
-      <album>Pillbox Tales 1977-1979</album>
-    </track>
-    <track>
-      <title>Smiling In Winter</title>
-      <creator>Spoons</creator>
-      <album>Arias &amp; Symphonies</album>
-    </track>
-    <track>
-      <title>Hazy Shade Of Winter</title>
-      <creator>The Bangles</creator>
-      <album>Less Than Zero</album>
-    </track>
-    <track>
-      <title>Wilder Winter</title>
-      <creator>SYPH</creator>
-      <album>Harbeitslose</album>
-    </track>
-    <track>
-      <title>Winter</title>
-      <creator>Stockholm Monsters</creator>
-      <album>Alma Mater</album>
-    </track>
-    <track>
-      <title>Winter Song</title>
-      <creator>Nico</creator>
-      <album>Chelsea Girl</album>
-    </track>
-    <track>
-      <title>Big Winter</title>
-      <creator>Home And Garden</creator>
-      <album>History And Geography</album>
-    </track>
-    <track>
-      <title>Monkey In Winter</title>
-      <creator>The Colour Field</creator>
-      <album>Deception</album>
-    </track>
-    <track>
-      <title>Winter</title>
-      <creator>Asylum Party</creator>
-      <album>Border Line</album>
-    </track>
-    <track>
-      <title>(The Spiraling Of Winter Ghosts)</title>
-      <creator>David Sylvian/Holger Czukay</creator>
-      <album>Plight &amp; Premonition</album>
-    </track>
-    <track>
-      <title>Terror</title>
-      <creator>Death SS</creator>
-      <album>-</album>
-    </track>
-    <track>
-      <title>Behind The Wheel</title>
-      <creator>Vampire</creator>
-      <album>3 Track EP</album>
-    </track>
-    <track>
-      <title>Defile</title>
-      <creator>Slant</creator>
-      <album>Vol. 2</album>
-    </track>
-    <track>
-      <title>Alskade USA</title>
-      <creator>Totalitar</creator>
-      <album>Totalitar</album>
-    </track>
-    <track>
-      <title>(It's Our) Last Xmas feat. LuLu</title>
-      <creator>LOTION</creator>
-      <album>single</album>
-    </track>
-    <track>
-      <title>Deadly Mistake</title>
-      <creator>Baby Killer</creator>
-      <album>Baby Killer</album>
-    </track>
-    <track>
-      <title>Mr. Freeze</title>
-      <creator>Dr. Know</creator>
-      <album>Plug-In Jesus</album>
-    </track>
-    <track>
-      <title>Delirium Carnival</title>
-      <creator>Deviated Instinct</creator>
-      <album>Guttural Breath</album>
-    </track>
-    <track>
-      <title>Jaglamner Dig</title>
-      <creator>Radsla</creator>
-      <album>-</album>
-    </track>
-    <track>
-      <title>Death Dealer</title>
-      <creator>Concrete Sox</creator>
-      <album>Discharged</album>
-    </track>
-    <track>
-      <title>Fuck Christmas</title>
-      <creator>Fear</creator>
-      <album>The Record</album>
-    </track>
-    <track>
-      <title>Death Row Eyes</title>
-      <creator>Pain Teens</creator>
-      <album>Death Row Eyes</album>
-    </track>
-    <track>
-      <title>Another Boring Lecture</title>
-      <creator>Sleepwalkers R.I.P.</creator>
-      <album>PDX</album>
-    </track>
-    <track>
-      <title>Nihilism</title>
-      <creator>VX Gas Attack</creator>
-      <album>Political Subterfuge</album>
-    </track>
-    <track>
-      <title>Nowhere To Hide</title>
-      <creator>Nightfeeder</creator>
-      <album>live @ Black Water</album>
-    </track>
-    <track>
-      <title>Suicidal Intuition</title>
-      <creator>Deceased Fasciculation</creator>
-      <album>single</album>
-    </track>
-    <track>
-      <title>Too Cool For Christmas</title>
-      <creator>Murray Kitschmas</creator>
-      <album>single</album>
-    </track>
-    <track>
-      <title>Urban Alienation</title>
-      <creator>Frenzy</creator>
-      <album>Beyond The Edge of Madness</album>
-    </track>
-    <track>
-      <title>Omens of Doom</title>
-      <creator>Axefear</creator>
-      <album>Terminal Filth split</album>
-    </track>
-    <track>
-      <title>Teenage Nights</title>
-      <creator>The Nice Boys</creator>
-      <album>The Nice Boys</album>
-    </track>
-    <track>
-      <title>Santa Claus is Back in Town</title>
-      <creator>Poison Idea</creator>
-      <album>single</album>
-    </track>
-    <track>
-      <title>One Christmas Catalogue</title>
-      <creator>Captain Sensible</creator>
-      <album>New Wave Christmas</album>
-    </track>
-    <track>
-      <title>Merry Something To You</title>
-      <creator>Devo</creator>
-      <album>Gift Wrapped, Vol. II: Snowed In</album>
-    </track>
-    <track>
-      <title>Santa Clause</title>
-      <creator>Throwing Muses</creator>
-      <album>Hunkpapa</album>
-    </track>
-    <track>
-      <title>Rudolph, The Red Nosed Reindeer</title>
-      <creator>The Smithereens</creator>
-      <album>Christmas Rock</album>
-    </track>
-    <track>
-      <title>She Won't Be Home</title>
-      <creator>Erasure</creator>
-      <album>Crackers International</album>
-    </track>
-    <track>
-      <title>It Doesn't Often Snow At Christmas - The Petshop Boys</title>
-      <creator>The Petshop Boys</creator>
-      <album>Christmas EP</album>
-    </track>
-    <track>
-      <title>Blue Christmas</title>
-      <creator>LowSunday</creator>
-      <album>lowsunday</album>
-    </track>
-    <track>
-      <title>Carol of the Bells</title>
-      <creator>This Ascension</creator>
-      <album>Excelsis</album>
-    </track>
-    <track>
-      <title>Christmas Ghosts</title>
-      <creator>The Raveonettes</creator>
-      <album>Wishing You a Rave Christmas</album>
-    </track>
-    <track>
-      <title>Christmas (Baby Please Come Home)</title>
-      <creator>Whimsical</creator>
-      <album>Christmas (baby please come home)</album>
-    </track>
-    <track>
-      <title>Through the Snowy Trees</title>
-      <creator>Autumns Grey Solace</creator>
-      <album>noel</album>
-    </track>
-    <track>
-      <title>Frosty the Snowman</title>
-      <creator>Cocteau Twins</creator>
-      <album>Snow</album>
-    </track>
-    <track>
-      <title>Welcome Christmas</title>
-      <creator>Love Spirals Downwards (Suzanne Perry)</creator>
-      <album>Excelsis</album>
-    </track>
-    <track>
-      <title>Ice</title>
-      <creator>Shellyan Orphan</creator>
-      <album>Acoustic Christmas</album>
-    </track>
-    <track>
-      <title>2000 Miles</title>
-      <creator>Deary</creator>
-      <album>2000 Miles</album>
-    </track>
-    <track>
-      <title>Happy Xmas (War Is Over)</title>
-      <creator>Cranes</creator>
-      <album>O Come All Ye Faithful: Rock for Choice</album>
-    </track>
-    <track>
-      <title>Christmas Time Is Here</title>
-      <creator>Starflyer 59</creator>
-      <album>Happy Christmas Volume 4</album>
-    </track>
-    <track>
-      <title>Sand and Line</title>
-      <creator>Monica Richards</creator>
-      <album>Hiraeth</album>
-    </track>
-    <track>
-      <title>Tell Her To Come Home</title>
-      <creator>Little Mack with Sun Ra and His Arkestra</creator>
-      <album>Singles</album>
-    </track>
-    <track>
-      <title>Here We Come a Caroling</title>
-      <creator>Ray Conniff</creator>
-      <album>A Gift of Christmas Favorites</album>
-    </track>
-    <track>
-      <title>Goodnight</title>
-      <creator>The Beatles</creator>
-      <album>White Album</album>
-    </track>
-    <track>
-      <title>Blue Hawaii</title>
-      <creator>Santo &amp; Johnny</creator>
-      <album>Hawaii</album>
-    </track>
-    <track>
-      <title>I've Got The World On A String</title>
-      <creator>Sarah Vaughn</creator>
-      <album>How Long Has This Been Going On?</album>
-    </track>
-    <track>
-      <title>Song of the Sea</title>
-      <creator>Emahoy Tsegué-Maryam Guèbrou</creator>
-      <album>Emahoy Tsegué-Maryam Guèbrou</album>
-    </track>
-    <track>
-      <title>After You</title>
-      <creator>Bill Evans</creator>
-      <album>Conversations</album>
-    </track>
-    <track>
-      <title>Blue In Green</title>
-      <creator>Miles Davis</creator>
-      <album>Kind of Blue</album>
-    </track>
-    <track>
-      <title>Radio Fun</title>
-      <creator>The Zeros</creator>
-      <album>Hungry 7"</album>
-    </track>
-    <track>
-      <title>I Remember</title>
-      <creator>Ambulance</creator>
-      <album>It's All Up To You 7"</album>
-    </track>
-    <track>
-      <title>Teenage News</title>
-      <creator>The Criminals</creator>
-      <album>Bowery Butterflies LP</album>
-    </track>
-    <track>
-      <title>Back From The Dead</title>
-      <creator>James King</creator>
-      <album>Back From The Dead 7"</album>
-    </track>
-    <track>
-      <title>Rockin' On The Bowery</title>
-      <creator>Startoon</creator>
-      <album>Rockin' On The Bowery 7"</album>
-    </track>
-    <track>
-      <title>Guys Like Me</title>
-      <creator>Johnny &amp; The Distractions</creator>
-      <album>Guys Like Me 7"</album>
-    </track>
-    <track>
-      <title>Spend A Little Love On Me</title>
-      <creator>The Romantics</creator>
-      <album>Strictly Personal LP</album>
-    </track>
-    <track>
-      <title>One Weekend</title>
-      <creator>Dr. Feelgood</creator>
-      <album>Down By The Jetty LP</album>
-    </track>
-    <track>
-      <title>Blame It On Rock N Roll</title>
-      <creator>Mark Shaffer Band</creator>
-      <album>American Boy LP</album>
-    </track>
-    <track>
-      <title>Bowery Boys</title>
-      <creator>The Wipers</creator>
-      <album>Nome Noma 7"</album>
-    </track>
-    <track>
-      <title>Tu Ne Me Dois Rien</title>
-      <creator>Syndrome 81</creator>
-      <album>Loubards Sensibles 7"</album>
-    </track>
-    <track>
-      <title>You Don't Live Here Anymore</title>
-      <creator>The Fans</creator>
-      <album>You Don't Live Here Anymore LP</album>
-    </track>
-    <track>
-      <title>Capital City</title>
-      <creator>Sema 4</creator>
-      <album>In Memory Of...LP</album>
-    </track>
-    <track>
-      <title>Missing You</title>
-      <creator>Teacher's Pet</creator>
-      <album>Heroes Of The Night LP</album>
-    </track>
-    <track>
-      <title>You Don't Break My Heart</title>
-      <creator>The Maniacs</creator>
-      <album>Live At The Vortex Vol. 1 LP</album>
-    </track>
-    <track>
-      <title>You Better Be Right</title>
-      <creator>Battered Wives</creator>
-      <album>Battered Wives LP</album>
-    </track>
-    <track>
-      <title>Girl's In Action</title>
-      <creator>The Invaders</creator>
-      <album>Girl's In Action 7"</album>
-    </track>
-    <track>
-      <title>Certain Sound</title>
-      <creator>The Swingers</creator>
-      <album>Certain Sound 7"</album>
-    </track>
-    <track>
-      <title>38-36</title>
-      <creator>The Normal</creator>
-      <album>So Bad So Sad</album>
     </track>
   </trackList>
 </playlist>
