@@ -3,8 +3,648 @@
   <info>https://xray.fm/playlist</info>
   <creator>xray.fm</creator>
   <image>https://jherskowitz.github.io/spinbin/logos/xrayfm.svg</image>
-  <date>2027-01-01T17:54:16+00:00</date>
+  <date>2027-01-02T16:44:09+00:00</date>
   <trackList>
+    <track>
+      <title>"Poinciana"</title>
+      <creator>Henry Mancini</creator>
+      <album>THE VERSATILE HENRY MANCINI</album>
+    </track>
+    <track>
+      <title>"Arabesque"</title>
+      <creator>Henry Mancini</creator>
+      <album>ARABESQUE ost</album>
+    </track>
+    <track>
+      <title>“The Inspector Clouseau Theme” from The Pink Panther Strikes Again 1976</title>
+      <creator>Henry Mancini</creator>
+      <album>HENRY MANCINI Music from the Films of Blake Edwards, Film Composers Series, Volume IV</album>
+    </track>
+    <track>
+      <title>“Background To Murder” 1958</title>
+      <creator>Henry Mancini</creator>
+      <album>TOUCH OF EVIL ost</album>
+    </track>
+    <track>
+      <title>“The Party” (Vocal) feat. The Party Poops</title>
+      <creator>Henry Mancini</creator>
+      <album>THE PARTY ost</album>
+    </track>
+    <track>
+      <title>”The Pink Panther Theme” from The Pink Panther 1963</title>
+      <creator>Henry Mancini</creator>
+      <album>HENRY MANCINI Music from the Films of Blake Edwards, Film Composers Series, Volume IV</album>
+    </track>
+    <track>
+      <title>“Experiment In Terror” 1962</title>
+      <creator>Henry Mancini</creator>
+      <album>MUSIC FROM THE FILMS</album>
+    </track>
+    <track>
+      <title>"Warm Up"</title>
+      <creator>Henry Mancini</creator>
+      <album>VISIONS OF EIGHT ost</album>
+    </track>
+    <track>
+      <title>"Happy Barefoot Boy"</title>
+      <creator>Henry Mancini</creator>
+      <album>TWO FOR THE ROAD ost</album>
+    </track>
+    <track>
+      <title>"Goofin' At The Coffee House"</title>
+      <creator>Henry Mancini</creator>
+      <album>PETER GUNN More Music ost</album>
+    </track>
+    <track>
+      <title>"Send A Little Love My Way"</title>
+      <creator>Henry Mancini</creator>
+      <album>OKLAHOMA CRUDE ost</album>
+    </track>
+    <track>
+      <title>"Baby Elephant Walk"</title>
+      <creator>Henry Mancini</creator>
+      <album>HATARI ost</album>
+    </track>
+    <track>
+      <title>“Moon River Cha Cha” from Breakfast At Tiffany’s 1961</title>
+      <creator>Henry Mancini</creator>
+      <album>BREAKFAST AT TIFFANY’S ost</album>
+    </track>
+    <track>
+      <title>"Push The Button, Max!"</title>
+      <creator>Henry Mancini</creator>
+      <album>THE GREAT RACE ost</album>
+    </track>
+    <track>
+      <title>"Mr. Lucky" from the CBS TV Series</title>
+      <creator>Henry Mancini</creator>
+      <album>MR. LUCKY ost</album>
+    </track>
+    <track>
+      <title>“Charade (Main Title)” from the film 1963</title>
+      <creator>Henry Mancini</creator>
+      <album>CHARADE ost</album>
+    </track>
+    <track>
+      <title>Family Affair</title>
+      <creator>MFSB</creator>
+      <album>MFSB</album>
+    </track>
+    <track>
+      <title>People Power</title>
+      <creator>Billy Paul</creator>
+      <album>When Love Is New</album>
+    </track>
+    <track>
+      <title>Wake Up Everybody</title>
+      <creator>Harold Melvin and The Bluenotes</creator>
+      <album>Wake Up Everybody</album>
+    </track>
+    <track>
+      <title>Save The Children</title>
+      <creator>Intruders</creator>
+      <album>Save The Children</album>
+    </track>
+    <track>
+      <title>Old People</title>
+      <creator>Archie Bell and The Drells</creator>
+      <album>Single</album>
+    </track>
+    <track>
+      <title>Love Train</title>
+      <creator>The O'Jays</creator>
+      <album>Backstabbers</album>
+    </track>
+    <track>
+      <title>Peace, Holy Peace</title>
+      <creator>Billy Paul</creator>
+      <album>War of The Gods</album>
+    </track>
+    <track>
+      <title>At Peace With Woman</title>
+      <creator>The Jones Sisters</creator>
+      <album>At Peace With Woman</album>
+    </track>
+    <track>
+      <title>Year of Decision</title>
+      <creator>The Three Degrees</creator>
+      <album>The Three Degrees</album>
+    </track>
+    <track>
+      <title>Now Is The Time To Do It</title>
+      <creator>Tedy Pendergrass</creator>
+      <album>Let's Clean Up The Ghetto</album>
+    </track>
+    <track>
+      <title>Ooh Child</title>
+      <creator>Dee Dee Sharp Gamble</creator>
+      <album>Let's Clean Up The Ghetto</album>
+    </track>
+    <track>
+      <title>Let's Clean Up The Ghetto</title>
+      <creator>The Philadelphia International All Stars</creator>
+      <album>Let's Clean Up The Ghetto</album>
+    </track>
+    <track>
+      <title>Trade Winds</title>
+      <creator>Lou Rawls</creator>
+      <album>When You Hear Lou, You've Heard It All</album>
+    </track>
+    <track>
+      <title>Oh Yeah</title>
+      <creator>Rottin Razkalz</creator>
+      <album>Oh Yeah</album>
+    </track>
+    <track>
+      <title>Keep It Real</title>
+      <creator>Jamal</creator>
+      <album>Keep It Real</album>
+    </track>
+    <track>
+      <title>Get Lifted</title>
+      <creator>Keith Murray</creator>
+      <album>Get Listed</album>
+    </track>
+    <track>
+      <title>Get Lifted</title>
+      <creator>Keith Murray</creator>
+      <album>Get Listed</album>
+    </track>
+    <track>
+      <title>Wasn't For Me ft. Wynne</title>
+      <creator>Mal London</creator>
+      <album>Wasn't For Me</album>
+    </track>
+    <track>
+      <title>Blow For Blow</title>
+      <creator>Tee Grizzley &amp; J. Cole</creator>
+      <album>Blow For Blow</album>
+    </track>
+    <track>
+      <title>Bad Girl</title>
+      <creator>Wynne</creator>
+      <album>Bad Girl</album>
+    </track>
+    <track>
+      <title>Caught Up In My Head</title>
+      <creator>LaRussell, Wanderlust &amp; Michael Prince</creator>
+      <album>Velour</album>
+    </track>
+    <track>
+      <title>sakim</title>
+      <creator>Dom Guyot, mrld</creator>
+      <album>sakim</album>
+    </track>
+    <track>
+      <title>GNOME</title>
+      <creator>YUSII</creator>
+      <album>Quiet Fire</album>
+    </track>
+    <track>
+      <title>Closer</title>
+      <creator>Kenichiro Nishihara, Michael Kaneko</creator>
+      <album>OJAZ</album>
+    </track>
+    <track>
+      <title>LOVE AGAIN</title>
+      <creator>Denise Julia</creator>
+      <album>LOVE AGAIN</album>
+    </track>
+    <track>
+      <title>Feel It Too</title>
+      <creator>Min Jiwoon</creator>
+      <album>Feel It Too</album>
+    </track>
+    <track>
+      <title>chăm chỉ vui vẻ</title>
+      <creator>Willistic</creator>
+      <album>chăm chỉ vui vẻ</album>
+    </track>
+    <track>
+      <title>Lưu Ly</title>
+      <creator>MONO, Triple D</creator>
+      <album>MỸ DIỆU CA</album>
+    </track>
+    <track>
+      <title>SWIM</title>
+      <creator>BTS</creator>
+      <album>ARIRANG</album>
+    </track>
+    <track>
+      <title>Dark Side</title>
+      <creator>Diamond Narakorn</creator>
+      <album>Dark Side</album>
+    </track>
+    <track>
+      <title>Makatonang</title>
+      <creator>MMD</creator>
+      <album>Makatonang</album>
+    </track>
+    <track>
+      <title>Di Na</title>
+      <creator>Earl Agustin</creator>
+      <album>Di Na</album>
+    </track>
+    <track>
+      <title>Bad Girl</title>
+      <creator>LAY</creator>
+      <album>Bad Girl</album>
+    </track>
+    <track>
+      <title>My Boy</title>
+      <creator>TEEKS</creator>
+      <album>My Boy</album>
+    </track>
+    <track>
+      <title>Who's Been Loving You</title>
+      <creator>Celine Wanyi</creator>
+      <album>Who's Been Loving You</album>
+    </track>
+    <track>
+      <title>Haru Haru</title>
+      <creator>JINBO the SuperFreak, JINex</creator>
+      <album>Haru Haru</album>
+    </track>
+    <track>
+      <title>Tokyo Neon</title>
+      <creator>CHANGMO</creator>
+      <album>MONOLITH</album>
+    </track>
+    <track>
+      <title>One Hot Love</title>
+      <creator>Makoto Matsushita (松下誠)</creator>
+      <album>First Light</album>
+    </track>
+    <track>
+      <title>Stand Up</title>
+      <creator>Force</creator>
+      <album>بيروت سيتي بوب (Beirut City Pop)</album>
+    </track>
+    <track>
+      <title>第一次接觸</title>
+      <creator>Pauline Lan (藍心湄)</creator>
+      <album>濃粧搖滾</album>
+    </track>
+    <track>
+      <title>Tentación</title>
+      <creator>Dulce</creator>
+      <album>Salvaje</album>
+    </track>
+    <track>
+      <title>頬に紅い恋</title>
+      <creator>Nadja</creator>
+      <album>月日星</album>
+    </track>
+    <track>
+      <title>Club Cannibal</title>
+      <creator>Ashra</creator>
+      <album>Correlations</album>
+    </track>
+    <track>
+      <title>Atmosphrique</title>
+      <creator>Metro Area</creator>
+      <album>Metro Area</album>
+    </track>
+    <track>
+      <title>Party</title>
+      <creator>Harari</creator>
+      <album>Heatwave</album>
+    </track>
+    <track>
+      <title>Disparue</title>
+      <creator>Jean-Pierre Mader</creator>
+      <album>Disparue</album>
+    </track>
+    <track>
+      <title>Devenn</title>
+      <creator>Pierre Edouard Decimus</creator>
+      <album>Digital Zandoli</album>
+    </track>
+    <track>
+      <title>Loving Pauper</title>
+      <creator>Pat Kelly</creator>
+      <album>Sings Classical Hits Galore</album>
+    </track>
+    <track>
+      <title>Set Adrift On Memory Bliss</title>
+      <creator>PM Dawn</creator>
+      <album>Of the Heart, of the Soul and of the Cross: The Utopian Experience</album>
+    </track>
+    <track>
+      <title>Goodbye Transfer</title>
+      <creator>SPARKLING☆CHERRY</creator>
+      <album>Windy</album>
+    </track>
+    <track>
+      <title>Enlightenment</title>
+      <creator>Sun Ra</creator>
+      <album>Jazz In Silhouette</album>
+    </track>
+    <track>
+      <title>De Cara A La Pared</title>
+      <creator>Lhasa De Sela</creator>
+      <album>La Llorona</album>
+    </track>
+    <track>
+      <title>Canoas Do Tejo</title>
+      <creator>Carlos Do Carmo</creator>
+      <album>The Rough Guide To Fado (A Tale Of Two Cities: Passion &amp; Elegance)</album>
+    </track>
+    <track>
+      <title>Fumando Espero</title>
+      <creator>Nina Miranda</creator>
+      <album>Tango! By The World's Best Female Tango Singers</album>
+    </track>
+    <track>
+      <title>Oh Madonna (You Stole My Pants)</title>
+      <creator>Bingo Gazingo</creator>
+      <album>Bingo Gazingo</album>
+    </track>
+    <track>
+      <title>That's The Way Of The World</title>
+      <creator>Earth, Wind, &amp; Fire</creator>
+      <album>That's The Way Of The World</album>
+    </track>
+    <track>
+      <title>One Day</title>
+      <creator>Tabby Thomas</creator>
+      <album>Southern Funkin' - Louisiana Funk &amp; Soul 1967-1975</album>
+    </track>
+    <track>
+      <title>I Gave Up All I Had</title>
+      <creator>Ted Hawkins</creator>
+      <album>Watch Your Step</album>
+    </track>
+    <track>
+      <title>Everybody's Talkin' Bout You Now</title>
+      <creator>Steve Tudanger</creator>
+      <album>Everybody's Talkin' Bout You Now</album>
+    </track>
+    <track>
+      <title>Hey Baby (They're Playing Our Song)</title>
+      <creator>The Buckinghams</creator>
+      <album>The Complete Hit Singles</album>
+    </track>
+    <track>
+      <title>Bear Creek Stomp/Hello Stranger</title>
+      <creator>Tommy Hancock &amp; The Supernatural Family Band</creator>
+      <album>At The Little Bear (Evergreen Colorado 1975)</album>
+    </track>
+    <track>
+      <title>If I Needed You</title>
+      <creator>Townes Van Zandt</creator>
+      <album>The Late Great Townes Van Zandt</album>
+    </track>
+    <track>
+      <title>Cod Liver Oil &amp; The Orange Juice</title>
+      <creator>Hamish Imlach</creator>
+      <album>Hamish Imlach</album>
+    </track>
+    <track>
+      <title>The Girl On The Billboard</title>
+      <creator>Del Reeves</creator>
+      <album>Sings Girl On The Billboard</album>
+    </track>
+    <track>
+      <title>Lady Lessons</title>
+      <creator>Donna Douglas &amp; Nancy Kulp</creator>
+      <album>The Beverly Hillbillies</album>
+    </track>
+    <track>
+      <title>Columbus Stockade Blues</title>
+      <creator>Walter Haynes with the Merry Melody Singers</creator>
+      <album>Steel Guitar Sounds</album>
+    </track>
+    <track>
+      <title>I Got My Mojo Working</title>
+      <creator>Alexis Korner’s Blues Incorporated</creator>
+      <album>R &amp; B From The Marquee</album>
+    </track>
+    <track>
+      <title>The Boogie Twist</title>
+      <creator>Cal Valentine &amp; The Texas Rockers</creator>
+      <album>Move On! (Vernacular Dances Off The Dance Track)</album>
+    </track>
+    <track>
+      <title>El Barbero De Sevilla (Largo Al Factotum) (Rossini)</title>
+      <creator>Trio Raisner</creator>
+      <album>Armonicas En Hi-Fi</album>
+    </track>
+    <track>
+      <title>Teenager In Love</title>
+      <creator>Dion &amp; The Belmonts</creator>
+      <album>Turn Me Loose: The Songs Of Pomus &amp; Shuman</album>
+    </track>
+    <track>
+      <title>Fine, Fine Baby</title>
+      <creator>The Romeos</creator>
+      <album>All Night Boogie: The Great Atlantic Vocal Groups, Vol. 2</album>
+    </track>
+    <track>
+      <title>Black Denim Trousers &amp; Motorcycle Boots</title>
+      <creator>The Cheers</creator>
+      <album>Shut Down: The Best Of The Hot Rod Hits</album>
+    </track>
+    <track>
+      <title>I'll Never Get Out Of This World Alive</title>
+      <creator>Hank Williams</creator>
+      <album>The Complete Hank Williams</album>
+    </track>
+    <track>
+      <title>The Tennessee Waltz</title>
+      <creator>Patti Page</creator>
+      <album>The Very Best Of Patti Page</album>
+    </track>
+    <track>
+      <title>Moon's Tune</title>
+      <creator>Moon Mullican</creator>
+      <album>Roots Of Rockabilly Volume 1: 1950</album>
+    </track>
+    <track>
+      <title>You Brought A New Kind Of Love To Me</title>
+      <creator>Maurice Chevalier</creator>
+      <album>Mr. Paree, Himself</album>
+    </track>
+    <track>
+      <title>Canned Heat Blues</title>
+      <creator>Tommy Johnson</creator>
+      <album>Complete Recorded Works In Chronological Order (1928-1929)</album>
+    </track>
+    <track>
+      <title>Go Down Moses</title>
+      <creator>Roland Hayes</creator>
+      <album>Negro Spirituals: The Concert Tradition 1909 - 1948_</album>
+    </track>
+    <track>
+      <title>Ec-Stacy</title>
+      <creator>Jess Stacy</creator>
+      <album>The Commodore Story</album>
+    </track>
+    <track>
+      <title>Ode To Me</title>
+      <creator>Born Too Late</creator>
+      <album>Lost Tapes Etc.</album>
+    </track>
+    <track>
+      <title>Coffee</title>
+      <creator>Maz</creator>
+      <album>Loveandpain EP</album>
+    </track>
+    <track>
+      <title>Bad Dream</title>
+      <creator>Flower Face</creator>
+      <album>Bad Dream / Better The Devil</album>
+    </track>
+    <track>
+      <title>Hot Young Death</title>
+      <creator>Yoke Lore</creator>
+      <album>Kisses + Fists</album>
+    </track>
+    <track>
+      <title>Everything On Fire</title>
+      <creator>Maia Toakley</creator>
+      <album>Everything On Fire</album>
+    </track>
+    <track>
+      <title>Kira Kira</title>
+      <creator>Mei Semones</creator>
+      <album>Howl</album>
+    </track>
+    <track>
+      <title>Don't Wait</title>
+      <creator>Strongboi</creator>
+      <album>Don't Wait</album>
+    </track>
+    <track>
+      <title>French Manicure</title>
+      <creator>Baby Berzerk</creator>
+      <album>Psycho Dance Sleaze</album>
+    </track>
+    <track>
+      <title>Christmas Eve</title>
+      <creator>Kate Nash</creator>
+      <album>Cailín</album>
+    </track>
+    <track>
+      <title>Sylvia</title>
+      <creator>Laura Gibson</creator>
+      <album>single</album>
+    </track>
+    <track>
+      <title>Sad Songs</title>
+      <creator>Mamalarky</creator>
+      <album>Hover</album>
+    </track>
+    <track>
+      <title>Waiting</title>
+      <creator>Soda Jinx</creator>
+      <album>Ruin</album>
+    </track>
+    <track>
+      <title>Bottle</title>
+      <creator>Remi Wolf</creator>
+      <album>Mud</album>
+    </track>
+    <track>
+      <title>Overdrive</title>
+      <creator>Imperial Teen</creator>
+      <album>All Over You</album>
+    </track>
+    <track>
+      <title>Danny</title>
+      <creator>Stef Chura</creator>
+      <album>Dancing Alone On The Concrete</album>
+    </track>
+    <track>
+      <title>Not Me</title>
+      <creator>Squirrel Flower</creator>
+      <album>Say A Prayer To The Gods Of Getting Going</album>
+    </track>
+    <track>
+      <title>Get Away From Me (I Think I'll Love You Soon)</title>
+      <creator>Julia Jacklin</creator>
+      <album>The Gem</album>
+    </track>
+    <track>
+      <title>Blue Around You</title>
+      <creator>Babehoven</creator>
+      <album>Blue Around You</album>
+    </track>
+    <track>
+      <title>Jane Ate The Apple Seed</title>
+      <creator>Artificial Go</creator>
+      <album>Triple Ones 7"</album>
+    </track>
+    <track>
+      <title>Learn to Fly</title>
+      <creator>Juliana Hatfield</creator>
+      <album>single</album>
+    </track>
+    <track>
+      <title>Hot Slob</title>
+      <creator>Sylvan Esso</creator>
+      <album>Ow</album>
+    </track>
+    <track>
+      <title>New Muscles</title>
+      <creator>mary in the junkyard</creator>
+      <album>Role Model Hermit</album>
+    </track>
+    <track>
+      <title>MFT</title>
+      <creator>Cheekface</creator>
+      <album>Podium</album>
+    </track>
+    <track>
+      <title>Venus in the Zinnia (ft. H. Hawkline)</title>
+      <creator>Aldous Harding</creator>
+      <album>Train On The Island</album>
+    </track>
+    <track>
+      <title>Big Storm</title>
+      <creator>Jesca Hoop</creator>
+      <album>Long Wave Home</album>
+    </track>
+    <track>
+      <title>Sorry I Was Yours (feat. Conor Oberst)</title>
+      <creator>Maria Taylor</creator>
+      <album>Story's End</album>
+    </track>
+    <track>
+      <title>Cool Job</title>
+      <creator>Telehealth</creator>
+      <album>Green World Image</album>
+    </track>
+    <track>
+      <title>I Want To Believe</title>
+      <creator>The Blazing Sun</creator>
+      <album>single</album>
+    </track>
+    <track>
+      <title>The Springtime Reminds Me Of...</title>
+      <creator>Touch Girl Apple Blossom</creator>
+      <album>Graceful</album>
+    </track>
+    <track>
+      <title>Talkback</title>
+      <creator>Robber Robber</creator>
+      <album>Two Wheels Move The Soul</album>
+    </track>
+    <track>
+      <title>Site Unseen (featuring Waxahatchee)</title>
+      <creator>Courtney Barnett</creator>
+      <album>Creature Of Habit</album>
+    </track>
+    <track>
+      <title>Dead End</title>
+      <creator>Snail Mail</creator>
+      <album>Ricochet</album>
+    </track>
+    <track>
+      <title>Cut Glass Hammer</title>
+      <creator>Memorials</creator>
+      <album>All Clouds Bring Not Rain</album>
+    </track>
     <track>
       <title>Guest Mix</title>
       <creator>Samizdat</creator>
@@ -354,536 +994,6 @@
       <title>The Gem and Mineral Show</title>
       <creator>Jess Willamson</creator>
       <album>A Mile South of Heaven</album>
-    </track>
-    <track>
-      <title>New York Star</title>
-      <creator>Why Bonnie</creator>
-      <album>New York Star - Single</album>
-    </track>
-    <track>
-      <title>Tranquil Memories (Memories Of Rodney James)</title>
-      <creator>Tomoki Sanders</creator>
-      <album>Tranquil Memories (Memories Of Rodney James) - Single</album>
-    </track>
-    <track>
-      <title>Wasted Life</title>
-      <creator>The Slow Show</creator>
-      <album>Wasted Life - Single</album>
-    </track>
-    <track>
-      <title>Wait &amp; See</title>
-      <creator>Sir Robert Orange Peel</creator>
-      <album>More Haste Less Speed</album>
-    </track>
-    <track>
-      <title>Roofsong</title>
-      <creator>Sallow Friend</creator>
-      <album>Roofsong - Single</album>
-    </track>
-    <track>
-      <title>In Your Dreams Inc. (553 Street, Somewhere, IA.)</title>
-      <creator>Rubber Stamp Ensemble</creator>
-      <album>Vol. 1</album>
-    </track>
-    <track>
-      <title>Glymur</title>
-      <creator>Rachel Fenlon &amp; Matthias McIntire</creator>
-      <album>Sing Nature Alive From My Insides</album>
-    </track>
-    <track>
-      <title>The Shadows Took Shape</title>
-      <creator>The Paradox</creator>
-      <album>The Shadows Took Shape</album>
-    </track>
-    <track>
-      <title>Rain Keeps Falling (From My Eyes)</title>
-      <creator>No Tears</creator>
-      <album>Rain Keeps Falling (From My Eyes) - Single</album>
-    </track>
-    <track>
-      <title>Moon Babe</title>
-      <creator>Meiv</creator>
-      <album>Moon Babe - Single</album>
-    </track>
-    <track>
-      <title>To Disappear Your Mind</title>
-      <creator>Matt Holubowski</creator>
-      <album>To Disappear Your Mind - Single</album>
-    </track>
-    <track>
-      <title>Joy</title>
-      <creator>Knifeplay</creator>
-      <album>Joy - Single</album>
-    </track>
-    <track>
-      <title>8 Ball</title>
-      <creator>Kiko &amp; The Scrolls</creator>
-      <album>8 Ball - Single</album>
-    </track>
-    <track>
-      <title>Comfortable Love (Version)</title>
-      <creator>Keaton Henson</creator>
-      <album>Versions</album>
-    </track>
-    <track>
-      <title>Down Down Down</title>
-      <creator>KC Craine &amp; Tin Compass</creator>
-      <album>Baby On The Radio Forever - Single</album>
-    </track>
-    <track>
-      <title>Blue Sun</title>
-      <creator>Jocelyn Morlock, Vancouver Symphony Orchestra, Otto Tausk</creator>
-      <album>Night, Herself</album>
-    </track>
-    <track>
-      <title>Moment</title>
-      <creator>Ifulki</creator>
-      <album>Something Greater EP</album>
-    </track>
-    <track>
-      <title>One Little Man</title>
-      <creator>Greenwood, Curlee &amp; Clyde</creator>
-      <album>One Time, One Place</album>
-    </track>
-    <track>
-      <title>Every Teardrop Cried</title>
-      <creator>The Flaming Lips</creator>
-      <album>Every Teardrop Cried - Single</album>
-    </track>
-    <track>
-      <title>Feel The Real (feat. Beck)</title>
-      <creator>Fcukers</creator>
-      <album>Ö.2</album>
-    </track>
-    <track>
-      <title>Of Water &amp; Stone</title>
-      <creator>Farshid Samandari</creator>
-      <album>Phoenix Cycle</album>
-    </track>
-    <track>
-      <title>Guy Low</title>
-      <creator>Clea Vincent</creator>
-      <album>Guy Low - Single</album>
-    </track>
-    <track>
-      <title>Moon Rider</title>
-      <creator>Ada + Alien Orchestra</creator>
-      <album>Moon Rider - Single</album>
-    </track>
-    <track>
-      <title>The Three Little Pigs (intro)</title>
-      <creator>Cheech &amp; Chong</creator>
-      <album>Wedding Album</album>
-    </track>
-    <track>
-      <title>Dirty Glow</title>
-      <creator>Rose Kemp</creator>
-      <album>Unholy Majesty</album>
-    </track>
-    <track>
-      <title>Dirty Black Summer</title>
-      <creator>Danzig</creator>
-      <album>Danzig III: How The Gods Kill</album>
-    </track>
-    <track>
-      <title>Dirt</title>
-      <creator>Alice In Chains</creator>
-      <album>Dirt</album>
-    </track>
-    <track>
-      <title>Lovin' You's A Dirty Job</title>
-      <creator>Ratt</creator>
-      <album>Detonator</album>
-    </track>
-    <track>
-      <title>Dirty Dog</title>
-      <creator>ZZ Top</creator>
-      <album>Eliminator</album>
-    </track>
-    <track>
-      <title>Dirty Movies</title>
-      <creator>Van Halen</creator>
-      <album>Fair Warning</album>
-    </track>
-    <track>
-      <title>Dirty Love</title>
-      <creator>Motorhead</creator>
-      <album>single b-side</album>
-    </track>
-    <track>
-      <title>Dirty Livin'</title>
-      <creator>Kiss</creator>
-      <album>Dynasty</album>
-    </track>
-    <track>
-      <title>Dirty Women (alternate outtake)</title>
-      <creator>Black Sabbath</creator>
-      <album>Technical Ecstasy: Super Deluxe</album>
-    </track>
-    <track>
-      <title>Dirty Eyes (remaster)</title>
-      <creator>AC/DC</creator>
-      <album>Volts</album>
-    </track>
-    <track>
-      <title>Dirt</title>
-      <creator>The Stooges</creator>
-      <album>Funhouse</album>
-    </track>
-    <track>
-      <title>Dirty Trip excerpt (New 2025 Analog Mix)</title>
-      <creator>Air</creator>
-      <album>Virgin Suicides Redux (25th Anniversary Edition)</album>
-    </track>
-    <track>
-      <title>au pays des marveilles de juliet</title>
-      <creator>Yves Simon</creator>
-      <album>au pays des merveilles de juliet</album>
-    </track>
-    <track>
-      <title>mao mao</title>
-      <creator>the starlights</creator>
-      <album>jean-pierre massiera - midnight massiera</album>
-    </track>
-    <track>
-      <title>the beat song</title>
-      <creator>creme soda</creator>
-      <album>Tricky Zingers</album>
-    </track>
-    <track>
-      <title>planet caravan</title>
-      <creator>black sabbath</creator>
-      <album>paranoid</album>
-    </track>
-    <track>
-      <title>kinky lover</title>
-      <creator>chrome</creator>
-      <album>the visitation</album>
-    </track>
-    <track>
-      <title>keep on keepin on</title>
-      <creator>curtis mayfield</creator>
-      <album>live at the beat club</album>
-    </track>
-    <track>
-      <title>gone</title>
-      <creator>bob seger system</creator>
-      <album>Ramblin' Gamblin' Man</album>
-    </track>
-    <track>
-      <title>le metaphore</title>
-      <creator>jacques dutronic</creator>
-      <album>jacques dutronic</album>
-    </track>
-    <track>
-      <title>are you dizzy</title>
-      <creator>monument</creator>
-      <album>vol. 1</album>
-    </track>
-    <track>
-      <title>I'm not made of iron</title>
-      <creator>Chrissy Zebby Tembo</creator>
-      <album>welcome to zamrock - vol.2</album>
-    </track>
-    <track>
-      <title>house of fear</title>
-      <creator>ngozi family</creator>
-      <album>45,000 volts</album>
-    </track>
-    <track>
-      <title>funky music</title>
-      <creator>the basement</creator>
-      <album>local customs: pressed at boddie</album>
-    </track>
-    <track>
-      <title>the lost mother land (part 1)</title>
-      <creator>the apryl fool</creator>
-      <album>Ongaku 70: Vintage Psychedelia in Japa</album>
-    </track>
-    <track>
-      <title>ten thousand words in a cardboard box</title>
-      <creator>twink</creator>
-      <album>think pink</album>
-    </track>
-    <track>
-      <title>heaer me</title>
-      <creator>golden wing</creator>
-      <album>those shocking shaking days</album>
-    </track>
-    <track>
-      <title>Weeds In A Concrete Garden</title>
-      <creator>Kyds Vs Columbus</creator>
-      <album>Uproot the Shrub, Future Development Education</album>
-    </track>
-    <track>
-      <title>Last Moon</title>
-      <creator>Netzeah</creator>
-      <album>Purple Nights and Burning Lights</album>
-    </track>
-    <track>
-      <title>Pop Song</title>
-      <creator>Harlequin Babies</creator>
-      <album>The Divider EP</album>
-    </track>
-    <track>
-      <title>You've Got To Think Like A Lion And Go After The Weakest In The Herd</title>
-      <creator>We Fly Our Kites At Night</creator>
-      <album>Demo</album>
-    </track>
-    <track>
-      <title>Untitled</title>
-      <creator>Jimmy Eat World</creator>
-      <album>Jimmy Eat World / Blueprint</album>
-    </track>
-    <track>
-      <title>Between Rivers And Oceans</title>
-      <creator>I Am Drawn</creator>
-      <album>-</album>
-    </track>
-    <track>
-      <title>Hella Youth Anthem</title>
-      <creator>Speak</creator>
-      <album>Demo</album>
-    </track>
-    <track>
-      <title>I Can't Be Sexist, I Read Heartattack</title>
-      <creator>Financial Panther</creator>
-      <album>Demo</album>
-    </track>
-    <track>
-      <title>Finally, It's Over</title>
-      <creator>Chula</creator>
-      <album>Chula</album>
-    </track>
-    <track>
-      <title>Age Of Anxiety</title>
-      <creator>Sea Of Cortez</creator>
-      <album>Age Of Anxiety</album>
-    </track>
-    <track>
-      <title>Untitled</title>
-      <creator>Jeremin</creator>
-      <album>Jeremin</album>
-    </track>
-    <track>
-      <title>Why I'm Not An Ellen Jamesian</title>
-      <creator>The Levines</creator>
-      <album>Radical Reconstructive Surgery</album>
-    </track>
-    <track>
-      <title>Hair And Eyes</title>
-      <creator>Andherson</creator>
-      <album>This Great Cobalt Moment 7"</album>
-    </track>
-    <track>
-      <title>The Reality Of The Matter</title>
-      <creator>The Juniper Strain</creator>
-      <album>The Juniper Strain</album>
-    </track>
-    <track>
-      <title>Disillusioned In Harlem</title>
-      <creator>Bullyrag</creator>
-      <album>My Heroes Have Always Killed Cowboys 7"</album>
-    </track>
-    <track>
-      <title>Narrow</title>
-      <creator>Langston</creator>
-      <album>Langston 7"</album>
-    </track>
-    <track>
-      <title>Run A Red Light</title>
-      <creator>Everything But The Girl</creator>
-      <album>Fuse</album>
-    </track>
-    <track>
-      <title>Movements (Chapter III)</title>
-      <creator>Leon Vynehall</creator>
-      <album>Nothing Is Still</album>
-    </track>
-    <track>
-      <title>Noon</title>
-      <creator>Tarwater</creator>
-      <album>Animals, Suns &amp; Atoms</album>
-    </track>
-    <track>
-      <title>Animals</title>
-      <creator>Laurie Anderson</creator>
-      <album>Live at Town Hall New York City September 19-20, 2001</album>
-    </track>
-    <track>
-      <title>Down from Dover</title>
-      <creator>Dolly Parton</creator>
-      <album>Live at Sevier County High School 1979</album>
-    </track>
-    <track>
-      <title>The Walk To Vern's Tattoo Parlor</title>
-      <creator>Willy Vlautin &amp; Paul Brainard</creator>
-      <album>Northline</album>
-    </track>
-    <track>
-      <title>Everything I Own</title>
-      <creator>Inner Circle</creator>
-      <album>The Best of Inner Circle</album>
-    </track>
-    <track>
-      <title>Take It Easy</title>
-      <creator>Horace Andy</creator>
-      <album>Exclusively</album>
-    </track>
-    <track>
-      <title>Climb (feat. Vinia Mojica)</title>
-      <creator>Mos Def</creator>
-      <album>Black On Both Sides</album>
-    </track>
-    <track>
-      <title>When We Get By</title>
-      <creator>D'Angelo</creator>
-      <album>Brown Sugar</album>
-    </track>
-    <track>
-      <title>My One And Only Love</title>
-      <creator>Sting</creator>
-      <album>Leaving Las Vegas OST</album>
-    </track>
-    <track>
-      <title>The Maker</title>
-      <creator>Willie Nelson</creator>
-      <album>Teatro</album>
-    </track>
-    <track>
-      <title>Elvis Presley Blues</title>
-      <creator>Gillian Welch</creator>
-      <album>Time (The Revelator)</album>
-    </track>
-    <track>
-      <title>Devoted To You</title>
-      <creator>The Everly Brothers</creator>
-      <album>The Very Best of the Everly Brothers</album>
-    </track>
-    <track>
-      <title>Christmas Blues</title>
-      <creator>Willie Nelson</creator>
-      <album>Pretty Paper</album>
-    </track>
-    <track>
-      <title>A Strange Vice</title>
-      <creator>Federale</creator>
-      <album>Love &amp; Other Lies</album>
-    </track>
-    <track>
-      <title>The Girls On Savile Row</title>
-      <creator>The Only Living Boys</creator>
-      <album>First Album Demos</album>
-    </track>
-    <track>
-      <title>Ride Lonesome</title>
-      <creator>Beck</creator>
-      <album>Ride Lonesome</album>
-    </track>
-    <track>
-      <title>Katerina</title>
-      <creator>Nico Avery</creator>
-      <album>Good Grief</album>
-    </track>
-    <track>
-      <title>Kiss Off</title>
-      <creator>The Dandy Warhols</creator>
-      <album>Pin Ups</album>
-    </track>
-    <track>
-      <title>Stay In Your Lane</title>
-      <creator>Courtney Barnett</creator>
-      <album>Creature Of Habit</album>
-    </track>
-    <track>
-      <title>Riptides</title>
-      <creator>Death Cab For Cutie</creator>
-      <album>I Built You A Tower</album>
-    </track>
-    <track>
-      <title>Marianne</title>
-      <creator>Fontaines D.C.</creator>
-      <album>Dopamine Chamber</album>
-    </track>
-    <track>
-      <title>Hot Slob</title>
-      <creator>Sylvan Esso</creator>
-      <album>OW</album>
-    </track>
-    <track>
-      <title>23</title>
-      <creator>Lime Garden</creator>
-      <album>Maybe Not Tonight</album>
-    </track>
-    <track>
-      <title>Picking Dragons' Pockets</title>
-      <creator>Modest Mouse</creator>
-      <album>An Eraser and a Maze</album>
-    </track>
-    <track>
-      <title>Disappear Here</title>
-      <creator>Art d'Ecco</creator>
-      <album>Scheele's Green</album>
-    </track>
-    <track>
-      <title>Malibu By Midnight</title>
-      <creator>Family Worship Center</creator>
-      <album>Only Visiting</album>
-    </track>
-    <track>
-      <title>Mr.. Radio</title>
-      <creator>Star Chamber</creator>
-      <album>Mr. Radio</album>
-    </track>
-    <track>
-      <title>cannibal</title>
-      <creator>months</creator>
-      <album>months months months</album>
-    </track>
-    <track>
-      <title>chestnut</title>
-      <creator>this is lorelei</creator>
-      <album>chestnut and dust in the wine</album>
-    </track>
-    <track>
-      <title>disorder - live at alexandra place</title>
-      <creator>new order</creator>
-      <album>education, entertainment, recreation live</album>
-    </track>
-    <track>
-      <title>suspens - dur club remix</title>
-      <creator>la securitie, dur club</creator>
-      <album>stay safe! remixed</album>
-    </track>
-    <track>
-      <title>homosapien</title>
-      <creator>pete shelley</creator>
-      <album>-</album>
-    </track>
-    <track>
-      <title>sonik rug</title>
-      <creator>motrik</creator>
-      <album>moon: the cosmic electrics of motrik</album>
-    </track>
-    <track>
-      <title>shattered shine</title>
-      <creator>crystal stilts</creator>
-      <album>crystal stilts ep</album>
-    </track>
-    <track>
-      <title>forces at work</title>
-      <creator>the feelies</creator>
-      <album>crazy rhythms</album>
-    </track>
-    <track>
-      <title>dusseldorf</title>
-      <creator>la dusselldorf</creator>
-      <album>-</album>
-    </track>
-    <track>
-      <title>music for neighbors</title>
-      <creator>the trypes</creator>
-      <album>-</album>
     </track>
   </trackList>
 </playlist>
